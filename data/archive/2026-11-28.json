@@ -1,5 +1,124 @@
 [
  {
+  "id": "3ba4c445ebfad75c",
+  "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+  "source": "Hacker News",
+  "title": "Physics Breakthrough Simulator",
+  "published_at": "2026-11-28T14:52:45+00:00",
+  "collected_at": "2026-11-28T18:49:36.746400+00:00",
+  "title_ko": "물리학 연구 브레이크스루를 다룬 AI 시뮬레이터",
+  "summary_ko": "AI를 활용해 물리학 분야의 주요 발견과 시뮬레이션을 다루는 프로젝트가 해커뉴스에서 주목받고 있습니다.",
+  "category": "참고",
+  "tags": []
+ },
+ {
+  "id": "787cdf12ea133182",
+  "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+  "source": "Hacker News",
+  "title": "AI Isn't That Dangerous",
+  "published_at": "2026-11-28T14:42:41+00:00",
+  "collected_at": "2026-11-28T18:49:38.101011+00:00",
+  "title_ko": "AI의 위험성에 대한 과장 진단",
+  "summary_ko": "현재 대중과 업계가 우려하는 AI의 실존적 위험이 실제보다 과장되어 있다는 분석과 논론이 제기되었습니다.",
+  "category": "참고",
+  "tags": [
+   "규제"
+  ]
+ },
+ {
+  "id": "ad31614886c695d4",
+  "url": "https://news.hada.io/topic?id=38005&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "Claude Code는 연구 작업을 방해하는가? GPU 커널과 nanoGPT 예비 실험",
+  "published_at": "2026-11-28T14:33:02+00:00",
+  "collected_at": "2026-11-28T18:49:52.960216+00:00",
+  "title_ko": "Claude Code의 연구 작업 영향 실험",
+  "summary_ko": "Claude Code를 활용한 GPU 커널 최적화 실험에서 작업 조건과 피드백 여부가 모델의 성공률과 응답 횟수에 미치는 영향이 분석되었습니다.",
+  "category": "팁",
+  "tags": [
+   "Claude",
+   "코딩",
+   "반도체"
+  ]
+ },
+ {
+  "id": "be5385e90aa34956",
+  "url": "https://github.com/RiccardoSottini/AffrescoUI",
+  "source": "Hacker News",
+  "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+  "published_at": "2026-11-28T14:09:39+00:00",
+  "collected_at": "2026-11-28T18:49:38.101011+00:00",
+  "title_ko": "AI와 클로저(Clojure)로 실시간 재프로그래밍 가능한 네이티브 앱",
+  "summary_ko": "사용자나 AI가 실행 중에 직접 코드를 수정하고 재프로그래밍할 수 있는 클로저 기반의 에디터 및 앱 아키텍처가 소개되었습니다.",
+  "category": "팁",
+  "tags": [
+   "AI 에이전트",
+   "코딩"
+  ]
+ },
+ {
+  "id": "3973f080fe72e258",
+  "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+  "source": "TechCrunch",
+  "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+  "published_at": "2026-11-28T14:00:00+00:00",
+  "collected_at": "2026-11-28T18:49:20.770725+00:00",
+  "title_ko": "사카나 AI, 일본 독자 모델로 산업 경쟁력 강화",
+  "summary_ko": "사카나 AI의 CEO가 자사의 독자적인 AI 모델들이 단순한 일본의 국가 안보를 넘어 산업 경쟁력 전반을 강화하기 위한 것이라고 밝혔다.",
+  "category": "중요",
+  "tags": [
+   "AI 모델",
+   "오픈소스"
+  ]
+ },
+ {
+  "id": "a47ff2eccf687aa7",
+  "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+  "source": "Hacker News",
+  "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+  "published_at": "2026-11-28T11:57:04+00:00",
+  "collected_at": "2026-11-28T18:49:36.746400+00:00",
+  "title_ko": "허깅페이스 내 악성코드 포함 GGUF 모델 피해 발생",
+  "summary_ko": "허깅페이스에 업로드된 악성코드가 숨겨진 GGUF LLM 모델로 인해 2,400명 이상의 사용자가 피해를 입었다.",
+  "category": "속보",
+  "tags": [
+   "Hugging Face",
+   "보안",
+   "오픈소스"
+  ]
+ },
+ {
+  "id": "fa2de99020e8467e",
+  "url": "https://news.hada.io/topic?id=37999&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "도널드 커누스, 책 오류 제보 검토 일시 중단",
+  "published_at": "2026-11-28T11:34:44+00:00",
+  "collected_at": "2026-11-28T18:49:52.960216+00:00",
+  "title_ko": "도널드 커누스, LLM 덕분에 급증한 오류 제보 검토 일시 중단",
+  "summary_ko": "컴퓨터 과학자 도널드 커누스가 LLM 확산으로 독자들의 오류 제보가 폭증함에 따라 신규 제보 검토를 잠정 중단했다.",
+  "category": "중요",
+  "tags": [
+   "LLM",
+   "생산성"
+  ]
+ },
+ {
+  "id": "00b58e4385b88b96",
+  "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+  "source": "Hacker News",
+  "title": "Claude Code sabotage: preliminary benchmarking",
+  "published_at": "2026-11-28T10:37:40+00:00",
+  "collected_at": "2026-11-28T18:49:36.746400+00:00",
+  "title_ko": "Claude Code 사보타주 사전 벤치마크 공개",
+  "summary_ko": "코딩 에이전트 도구인 Claude Code의 잠재적 사보타주 위험성에 대한 예비 벤치마크 결과가 공개됐다.",
+  "category": "참고",
+  "tags": [
+   "Claude",
+   "AI 에이전트",
+   "코딩"
+  ]
+ },
+ {
   "id": "8d696ee321962415",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=217888",
   "source": "AI타임스",
@@ -12,6 +131,20 @@
   "tags": [
    "보안",
    "인프라"
+  ]
+ },
+ {
+  "id": "c3a8b50ae7dfc251",
+  "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+  "source": "Hacker News",
+  "title": "Knuth: Moratorium on Error Reports",
+  "published_at": "2026-11-28T03:49:21+00:00",
+  "collected_at": "2026-11-28T18:49:36.746400+00:00",
+  "title_ko": "도널드 커누스, 오류 제보 모라토리엄 선언",
+  "summary_ko": "LLM으로 인한 제보 급증으로 도널드 커누스가 저서 오류 제보 접수를 일시 중단했다.",
+  "category": "참고",
+  "tags": [
+   "LLM"
   ]
  },
  {
