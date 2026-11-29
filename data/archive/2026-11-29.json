@@ -30,6 +30,136 @@
   ]
  },
  {
+  "id": "6cf22186e2c0ae5b",
+  "url": "https://news.hada.io/topic?id=38063&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "언어 모델링은 압축이다",
+  "published_at": "2026-11-29T14:36:59+00:00",
+  "collected_at": "2026-11-29T17:40:33.668373+00:00",
+  "title_ko": "언어 모델링의 압축 능력 분석",
+  "summary_ko": "대형 언어 모델을 텍스트뿐만 아니라 이미지와 오디오까지 처리할 수 있는 범용 무손실 압축기로 평가한 연구 분석.",
+  "category": "참고",
+  "tags": [
+   "GPT",
+   "오픈소스"
+  ]
+ },
+ {
+  "id": "d30e4fccc59212aa",
+  "url": "https://news.hada.io/topic?id=38062&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "Show GN: 긴 프롬프트 대신 12개 독립 슬롯·레이어로 장면을 제어하는 AI 이미지 웹 스튜디오 SAIR",
+  "published_at": "2026-11-29T14:12:15+00:00",
+  "collected_at": "2026-11-29T17:40:33.668373+00:00",
+  "title_ko": "독립 슬롯으로 장면을 제어하는 AI 이미지 웹 스튜디오 SAIR",
+  "summary_ko": "긴 프롬프트의 한계를 극복하기 위해 12개 독립 슬롯으로 이미지 요소를 정밀 제어할 수 있는 웹 기반 AI 이미지 생성 스튜디오.",
+  "category": "팁",
+  "tags": [
+   "AI 에이전트"
+  ]
+ },
+ {
+  "id": "df7354f9899b68fa",
+  "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+  "source": "Hacker News",
+  "title": "Google account banned due to Gemini usage",
+  "published_at": "2026-11-29T14:01:07+00:00",
+  "collected_at": "2026-11-29T17:40:15.635869+00:00",
+  "title_ko": "Gemini 사용에 따른 구글 계정 차단 논란",
+  "summary_ko": "Gemini 이용으로 인해 오랜 구글 계정이 차단될 수 있다는 위험성이 해커뉴스 등 커뮤니티에서 큰 논란이 됨.",
+  "category": "중요",
+  "tags": [
+   "Google",
+   "Gemini"
+  ]
+ },
+ {
+  "id": "e32c8892af81b0b5",
+  "url": "https://pequalnp.com/pnp",
+  "source": "Hacker News",
+  "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+  "published_at": "2026-11-29T13:43:04+00:00",
+  "collected_at": "2026-11-29T17:40:19.020310+00:00",
+  "title_ko": "P vs NP 문제 해결을 위한 AI 에이전트 크라우드소싱",
+  "summary_ko": "컴퓨터과학의 난제인 P-NP 문제를 풀기 위해 여러 AI 에이전트를 동원하여 해결을 시도하는 프로젝트.",
+  "category": "참고",
+  "tags": [
+   "AI 에이전트"
+  ]
+ },
+ {
+  "id": "61625301a8a0490f",
+  "url": "https://news.hada.io/topic?id=38061&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "Google Antigravity ACP, 커스텀 에이전트 사용 시 토큰당 할당량 4배 소모",
+  "published_at": "2026-11-29T13:32:44+00:00",
+  "collected_at": "2026-11-29T17:40:33.668373+00:00",
+  "title_ko": "구글 Antigravity ACP, 커스텀 에이전트 토큰 할당량 4배 소모",
+  "summary_ko": "Antigravity CLI에서 커스텀 에이전트 실행 시 정규화된 토큰 할당량이 기본 에이전트보다 4배 많이 소모되는 정책이 확인됨.",
+  "category": "중요",
+  "tags": [
+   "Google",
+   "AI 에이전트"
+  ]
+ },
+ {
+  "id": "1d24ee05e61a8d37",
+  "url": "https://news.hada.io/topic?id=38059&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "원하는 것은 FP64, 필요한 것은 INT8, 가진 것은 FP4/6/8",
+  "published_at": "2026-11-29T12:38:55+00:00",
+  "collected_at": "2026-11-29T17:40:33.668373+00:00",
+  "title_ko": "저정밀도 GEMM을 통한 FP64 행렬 곱 연산 최적화",
+  "summary_ko": "FP64 연산을 저정밀도(INT8, FP8 등) GEMM으로 에뮬레이션할 때 필요한 연산 횟수를 최소화하는 최적화 기법 개발.",
+  "category": "참고",
+  "tags": [
+   "반도체"
+  ]
+ },
+ {
+  "id": "d2595dbf315c4d79",
+  "url": "https://news.hada.io/topic?id=38056&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "Show GN: AI Manga Translator - 만화·웹툰 페이지를 말풍선 모양 그대로 번역해 주는 서비스",
+  "published_at": "2026-11-29T11:13:59+00:00",
+  "collected_at": "2026-11-29T17:40:33.668373+00:00",
+  "title_ko": "AI 만화·웹툰 말풍선 번역 서비스 출시",
+  "summary_ko": "이미지 내 말풍선을 인식해 텍스트를 제거하고 번역된 문장을 자연스럽게 채워주는 만화 번역 서비스가 공개되었습니다. 해외 웹툰을 원본 형태 그대로 즐길 수 있게 해줍니다.",
+  "category": "속보",
+  "tags": [
+   "AI 에이전트"
+  ]
+ },
+ {
+  "id": "269b23a9498c6163",
+  "url": "https://news.hada.io/topic?id=38055&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "Show GN: agent-kakao - AI 에이전트가 카카오톡을 읽고 보내는 CLI·MCP 서버",
+  "published_at": "2026-11-29T10:51:53+00:00",
+  "collected_at": "2026-11-29T17:40:33.668373+00:00",
+  "title_ko": "카카오톡 연동 AI 에이전트 CLI 및 MCP 서버 등장",
+  "summary_ko": "Claude Code 등의 AI 에이전트가 카카오톡 데스크톱 앱을 통해 메시지를 읽고 답장할 수 있게 해주는 도구입니다. 대화 요약과 자동 응답 등의 기능을 제공합니다.",
+  "category": "팁",
+  "tags": [
+   "AI 에이전트",
+   "Claude"
+  ]
+ },
+ {
+  "id": "319c1a1713244bb2",
+  "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+  "source": "Hacker News",
+  "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+  "published_at": "2026-11-29T10:46:31+00:00",
+  "collected_at": "2026-11-29T17:40:15.635869+00:00",
+  "title_ko": "구글 안티그래비티 커스텀 에이전트의 과도한 토큰 소비 이슈",
+  "summary_ko": "구글 안티그래비티 CLI에서 'custom-agent'를 사용할 때 토큰 할당량이 4배 이상 과다 소모되는 문제가 제기되었습니다. 개발 시 API 비용 관리에 주의가 필요합니다.",
+  "category": "참고",
+  "tags": [
+   "Google"
+  ]
+ },
+ {
   "id": "a5c898c713d266f0",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=217905",
   "source": "AI타임스",
@@ -46,6 +176,20 @@
   ]
  },
  {
+  "id": "805549f06acfb314",
+  "url": "https://news.hada.io/topic?id=38054&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "YC Startup School에서는 아무도 그 무엇에도 관심이 없다",
+  "published_at": "2026-11-29T09:41:38+00:00",
+  "collected_at": "2026-11-29T17:40:33.668373+00:00",
+  "title_ko": "YC 스타트업 스쿨의 AI 낙관론과 비판 부족에 대한 지적",
+  "summary_ko": "YC 행사의 대담에서 AI 안전 문제나 모델 보안 실패 등에 대한 깊이 있는 검증이 빠졌다는 비판이 제기되었습니다. 기술 낙관론 이면에 실질적 내용이 부족하다는 지적입니다.",
+  "category": "참고",
+  "tags": [
+   "OpenAI"
+  ]
+ },
+ {
   "id": "9da80fec89ff3546",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=217902",
   "source": "AI타임스",
@@ -57,6 +201,34 @@
   "category": "참고",
   "tags": [
    "AI 에이전트"
+  ]
+ },
+ {
+  "id": "57c702f0418120b8",
+  "url": "https://news.hada.io/topic?id=38052&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "Show GN: UI Pattern Atlas - UI 패턴 사전",
+  "published_at": "2026-11-29T09:16:14+00:00",
+  "collected_at": "2026-11-29T17:40:33.668373+00:00",
+  "title_ko": "AI 코딩용 UI 패턴 사전 및 컴포넌트 모음 공개",
+  "summary_ko": "바이브 코딩이나 AI 기반 풀스택 개발 시 UI 레퍼런스를 쉽게 참고할 수 있도록 디자인 패턴과 애니메이션을 정리한 사전이 공개되었습니다.",
+  "category": "팁",
+  "tags": [
+   "코딩"
+  ]
+ },
+ {
+  "id": "21aab46584fa930a",
+  "url": "https://arxiv.org/abs/2609.37693",
+  "source": "Hacker News",
+  "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+  "published_at": "2026-11-29T06:58:25+00:00",
+  "collected_at": "2026-11-29T17:40:15.635869+00:00",
+  "title_ko": "AI 모델 연산 정밀도 트렌드에 관한 논문 분석",
+  "summary_ko": "FP64부터 저정밀도 FP4/6/8 및 INT8에 이르기까지 AI 연산에서 데이터 형식의 중요성과 변화하는 트렌드를 다룬 논문이 공유되었습니다.",
+  "category": "참고",
+  "tags": [
+   "반도체"
   ]
  },
  {
