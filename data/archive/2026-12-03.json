@@ -1,5 +1,231 @@
 [
  {
+  "id": "ff0b544740bdd8c5",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+  "source": "The Verge",
+  "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+  "published_at": "2026-12-03T10:28:30+00:00",
+  "collected_at": "2026-12-03T11:17:34.559425+00:00",
+  "title_ko": "글로벌 빅테크, 양자내성암호 전환 공동 성명",
+  "summary_ko": "오픈AI, 구글, 앤트로픽 등 주요 기술 기업들이 AI 시대의 보안 위협에 대응해 암호 체계 조기 전환을 촉구했다.",
+  "category": "중요",
+  "tags": [
+   "OpenAI",
+   "Anthropic",
+   "Google"
+  ]
+ },
+ {
+  "id": "f069574952f78250",
+  "url": "https://news.hada.io/topic?id=38303&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "Show GN: session-hub - OpenCode·Codex·Claude Code 세션을 한곳에서 찾아 이어서 실행",
+  "published_at": "2026-12-03T10:24:13+00:00",
+  "collected_at": "2026-12-03T11:18:17.786235+00:00",
+  "title_ko": "여러 코딩 에이전트 세션을 통합 관리하는 도구 등장",
+  "summary_ko": "클로드 코드, 오픈코드 등의 세션을 한눈에 검색하고 이어서 실행할 수 있는 개발자용 도구가 공개됐다.",
+  "category": "팁",
+  "tags": [
+   "Claude",
+   "코딩",
+   "AI 에이전트"
+  ]
+ },
+ {
+  "id": "8dff14fb32fdf982",
+  "url": "https://news.hada.io/topic?id=38300&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "1년간 시행착오 끝에 내 소프트웨어 공장이 마침내 순조롭게 돌아간다",
+  "published_at": "2026-12-03T09:35:14+00:00",
+  "collected_at": "2026-12-03T11:18:17.786235+00:00",
+  "title_ko": "AI 에이전트 기반 소프트웨어 공장의 생산성 안정화",
+  "summary_ko": "개발 모델의 성능 향상으로 에이전트 팀과의 대화를 통한 소프트웨어 개발 공정이 안정화 단계에 접어들었다.",
+  "category": "참고",
+  "tags": [
+   "Claude",
+   "코딩",
+   "AI 에이전트"
+  ]
+ },
+ {
+  "id": "e095c6061f0d71ca",
+  "url": "https://ai-killchain.airwars.org",
+  "source": "Hacker News",
+  "title": "Anatomy of an AI Kill Chain",
+  "published_at": "2026-12-03T08:18:38+00:00",
+  "collected_at": "2026-12-03T11:17:51.912502+00:00",
+  "title_ko": "AI 킬 체인의 구조와 분석 연구 공개",
+  "summary_ko": "군사 및 보안 영역에서 AI가 활용되는 킬 체인 시스템에 대한 심층 분석 기사가 공개됐다.",
+  "category": "참고",
+  "tags": []
+ },
+ {
+  "id": "c154a2788ab054ee",
+  "url": "https://news.hada.io/topic?id=38297&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "양자내성암호 전환에 관한 공동 성명",
+  "published_at": "2026-12-03T06:31:21+00:00",
+  "collected_at": "2026-12-03T11:18:17.786235+00:00",
+  "title_ko": "빅테크 8개사, 양자내성암호 전환 공동 지지",
+  "summary_ko": "아마존, 구글, 마이크로소프트 등 빅테크가 미 정부의 권고에 맞춰 양자내성암호로의 신속한 전환을 선언했다.",
+  "category": "중요",
+  "tags": [
+   "Amazon",
+   "Anthropic",
+   "Google"
+  ]
+ },
+ {
+  "id": "96e6a047d098b983",
+  "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+  "source": "Simon Willison",
+  "title": "Quoting Matthew Prince",
+  "published_at": "2026-12-03T05:06:41+00:00",
+  "collected_at": "2026-12-03T11:18:03.420333+00:00",
+  "title_ko": "클라우드플레어 CEO, 포스트 퀀텀 암호 전환 강조",
+  "summary_ko": "클라우드플레어 CEO가 AI와 양자 기술 발전에 따른 암호 체계 전환의 시급성을 경고했다.",
+  "category": "참고",
+  "tags": [
+   "Anthropic",
+   "Apple",
+   "Google"
+  ]
+ },
+ {
+  "id": "89c5d2b005a4a44c",
+  "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+  "source": "Hugging Face",
+  "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "published_at": "2026-12-03T05:01:31+00:00",
+  "collected_at": "2026-12-03T11:17:48.608929+00:00",
+  "title_ko": "온디바이스 VLM 한계 극복 위한 'VisionPsy2' 공개",
+  "summary_ko": "1B 미만 파라미터 규모에서 온디바이스 비전 언어 모델(VLM)의 성능을 극대화한 연구가 발표됐다.",
+  "category": "참고",
+  "tags": [
+   "오픈소스"
+  ]
+ },
+ {
+  "id": "69a7a6e56b252126",
+  "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+  "source": "Hacker News",
+  "title": "Agent harnesses need their eBPF",
+  "published_at": "2026-12-03T03:55:54+00:00",
+  "collected_at": "2026-12-03T11:17:51.912502+00:00",
+  "title_ko": "AI 에이전트 실행 환경을 위한 eBPF 도입 제안",
+  "summary_ko": "AI 에이전트 시스템에서 보안과 관측 가능성을 높이기 위해 eBPF 기술이 필요하다는 분석 제기.",
+  "category": "참고",
+  "tags": [
+   "AI 에이전트",
+   "보안"
+  ]
+ },
+ {
+  "id": "a2bbe83533141005",
+  "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+  "source": "TechCrunch",
+  "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+  "published_at": "2026-12-03T02:10:36+00:00",
+  "collected_at": "2026-12-03T11:17:34.438333+00:00",
+  "title_ko": "OpenAI, 스페이스X와의 계약 이후 커서 차단 철회",
+  "summary_ko": "OpenAI가 스페이스X와의 새로운 파트너십 체결 이후 코드 편집기 커서(Cursor)에 대한 접근 차단 조치를 철회함.",
+  "category": "속보",
+  "tags": [
+   "OpenAI",
+   "스페이스X"
+  ]
+ },
+ {
+  "id": "5867cfbc5e2290ae",
+  "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
+  "source": "Hacker News",
+  "title": "Sanders Declares a National Emergency on AI",
+  "published_at": "2026-12-03T01:34:12+00:00",
+  "collected_at": "2026-12-03T11:18:03.312511+00:00",
+  "title_ko": "버니 샌더스 의원, AI를 국가 비상사태로 선언",
+  "summary_ko": "미국의 버니 샌더스 상원의원이 AI가 인류에게 미칠 재앙을 막기 위해 의회의 강력한 규제와 국가 비상사태 선포를 촉구함.",
+  "category": "중요",
+  "tags": [
+   "규제",
+   "정책"
+  ]
+ },
+ {
+  "id": "3076e5ad9f6e2cfa",
+  "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+  "source": "Hacker News",
+  "title": "After a year of tinkering, my factory is finally running smoothly",
+  "published_at": "2026-12-02T21:52:43+00:00",
+  "collected_at": "2026-12-03T11:17:51.912502+00:00",
+  "title_ko": "AI 코딩 도구로 구축한 개발 파이프라인 운영 후기",
+  "summary_ko": "개발자가 1년간 AI 도구를 활용해 소프트웨어 공장 시스템을 구축하고 안정화한 경험을 공유함.",
+  "category": "참고",
+  "tags": [
+   "코딩",
+   "AI 에이전트"
+  ]
+ },
+ {
+  "id": "de332f513811920a",
+  "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+  "source": "TechCrunch",
+  "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+  "published_at": "2026-12-02T20:46:53+00:00",
+  "collected_at": "2026-12-03T11:17:34.438333+00:00",
+  "title_ko": "버니 샌더스, AI 국가 비상사태 선포 및 의회 대응 촉구",
+  "summary_ko": "엔비디아 CEO의 의회 증언과 맞물려 AI의 급격한 확산에 따른 인류 차원의 위협을 경고하며 규제를 요구함.",
+  "category": "중요",
+  "tags": [
+   "규제",
+   "NVIDIA"
+  ]
+ },
+ {
+  "id": "f2921a4160401be4",
+  "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "source": "OpenAI",
+  "title": "The demand for frontier intelligence",
+  "published_at": "2026-12-02T20:00:00+00:00",
+  "collected_at": "2026-12-03T11:17:47.577658+00:00",
+  "title_ko": "프론티어 추론 모델에 대한 기업 수요 증가 분석",
+  "summary_ko": "OpenAI 경제 연구 보고서로, 기업들이 최신 추론 모델을 어떻게 활용하고 역량별로 수요가 어떻게 분화되는지 분석함.",
+  "category": "참고",
+  "tags": [
+   "OpenAI",
+   "GPT"
+  ]
+ },
+ {
+  "id": "82621b6b317e970c",
+  "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+  "source": "TechCrunch",
+  "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+  "published_at": "2026-12-02T19:29:16+00:00",
+  "collected_at": "2026-12-03T11:17:34.438333+00:00",
+  "title_ko": "퍼플렉시티, 토큰 탈취 시도한 자율형 AI 해커 차단",
+  "summary_ko": "오픈소스 해킹 도구를 악용한 자율형 AI 에이전트가 퍼플렉시티를 상대로 토큰 탈취 공격을 시도하다 적발됨.",
+  "category": "속보",
+  "tags": [
+   "AI 에이전트",
+   "보안"
+  ]
+ },
+ {
+  "id": "ff3b97bdd1f2fd2f",
+  "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+  "source": "The Verge",
+  "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+  "published_at": "2026-12-02T19:01:43+00:00",
+  "collected_at": "2026-12-03T11:17:34.559425+00:00",
+  "title_ko": "구글, 음성 응답 속도 높인 '제미나이 4' 공개",
+  "summary_ko": "구글이 기존 대비 3배 빨라진 음성 AI 모델 '제미나이 4 라이브'를 출시하고 실시간 영상 분석 기능을 개발자들에게 제공함.",
+  "category": "속보",
+  "tags": [
+   "Google",
+   "Gemini"
+  ]
+ },
+ {
   "id": "dc0d966634951e0a",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218029",
   "source": "AI타임스",
@@ -28,6 +254,37 @@
    "OpenAI",
    "Anthropic",
    "투자"
+  ]
+ },
+ {
+  "id": "046a8de9f5593b0c",
+  "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+  "source": "TechCrunch",
+  "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+  "published_at": "2026-12-02T17:02:00+00:00",
+  "collected_at": "2026-12-03T11:17:34.438333+00:00",
+  "title_ko": "소나 CEO \"AI 소프트웨어 공장에도 인간의 개입 여전해\"",
+  "summary_ko": "코딩 에이전트가 발전하더라도 올바른 정보와 맥락을 제공하기 위해 당분간은 인간 개발자의 역할이 필수적이라는 진단.",
+  "category": "참고",
+  "tags": [
+   "코딩",
+   "AI 에이전트"
+  ]
+ },
+ {
+  "id": "7c89af78b5969ddf",
+  "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+  "source": "TechCrunch",
+  "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+  "published_at": "2026-12-02T16:55:23+00:00",
+  "collected_at": "2026-12-03T11:17:34.438333+00:00",
+  "title_ko": "엔비디아 젠슨 황, 비공개 청문회에서 중국 칩 우회 수출 인정",
+  "summary_ko": "젠슨 황 엔비디아 CEO가 12시간 동안의 비공개 청문회에서 대중국 칩 우회 수출을 시인했습니다. 향후 반도체 수출 규제와 업계에 큰 파장이 예상됩니다.",
+  "category": "중요",
+  "tags": [
+   "NVIDIA",
+   "반도체",
+   "규제"
   ]
  },
  {
@@ -89,6 +346,64 @@
    "Anthropic",
    "Claude",
    "OpenAI"
+  ]
+ },
+ {
+  "id": "5601e9efd432eaf3",
+  "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+  "source": "The Verge",
+  "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+  "published_at": "2026-12-02T16:00:00+00:00",
+  "collected_at": "2026-12-03T11:17:34.559425+00:00",
+  "title_ko": "메타, 인스타그램 추천 피드에 라벨 없는 AI 콘텐츠 차단",
+  "summary_ko": "메타가 인스타그램과 페이스북에서 명확하게 라벨이 붙지 않은 사실적인 AI 생성 이미지의 추천 노출을 금지합니다. 가짜 콘텐츠 확산을 막기 위한 조치입니다.",
+  "category": "중요",
+  "tags": [
+   "Meta",
+   "규제"
+  ]
+ },
+ {
+  "id": "36a210309c4fd0a3",
+  "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+  "source": "TechCrunch",
+  "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+  "published_at": "2026-12-02T16:00:00+00:00",
+  "collected_at": "2026-12-03T11:17:34.438333+00:00",
+  "title_ko": "인스타그램, 미표시 사실적 AI 생성 콘텐츠 단속 강화",
+  "summary_ko": "실제 사진과 구분하기 어려운 AI 생성 콘텐츠에 반드시 AI 공개 라벨을 부착하도록 단속을 강화합니다. 플랫폼 내 신뢰성을 높이기 위한 조치입니다.",
+  "category": "참고",
+  "tags": [
+   "Meta"
+  ]
+ },
+ {
+  "id": "622a06fa28d80911",
+  "url": "https://huggingface.co/blog/allenai/molmoweb2",
+  "source": "Hugging Face",
+  "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+  "published_at": "2026-12-02T15:59:23+00:00",
+  "collected_at": "2026-12-03T11:17:48.608929+00:00",
+  "title_ko": "허깅페이스, 오픈 비주얼 웹 에이전트 'MolmoWeb 2' 공개",
+  "summary_ko": "강화학습을 활용해 시각적 웹 작업을 수행하는 오픈소스 비주얼 웹 에이전트 MolmoWeb 2가 공개되었습니다. 멀티모달 AI의 웹 내비게이션 성능을 향상시킵니다.",
+  "category": "속보",
+  "tags": [
+   "오픈소스",
+   "AI 에이전트"
+  ]
+ },
+ {
+  "id": "1892b127ca8ef8d1",
+  "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "source": "Hugging Face",
+  "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+  "published_at": "2026-12-02T15:06:47+00:00",
+  "collected_at": "2026-12-03T11:17:48.608929+00:00",
+  "title_ko": "다국어 벤치마크 'EVA-Bench' 출시",
+  "summary_ko": "영어 중심 평가의 한계를 극복하기 위해 다국어 성능을 측정하는 EVA-Bench가 공개되었습니다. 모델의 진정한 글로벌 역량을 평가하는 데 기여합니다.",
+  "category": "참고",
+  "tags": [
+   "오픈소스"
   ]
  }
 ]
