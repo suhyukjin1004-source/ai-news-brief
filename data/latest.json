@@ -1,8 +1,264 @@
 {
- "updated_at": "2026-12-04T16:53:16.575869+00:00",
+ "updated_at": "2026-12-04T23:48:44.783750+00:00",
  "generator": "gemini/gemini-3.5-flash-lite",
  "count": 200,
  "items": [
+  {
+   "id": "c7b309ef481b15bd",
+   "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+   "source": "Simon Willison",
+   "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+   "published_at": "2026-12-04T23:34:10+00:00",
+   "collected_at": "2026-12-04T23:48:14.901990+00:00",
+   "title_ko": "웹에서 실행되는 데이터셋 분석 도구",
+   "summary_ko": "WebAssembly와 Pyodide를 활용해 서버 없이 브라우저 환경에서 직접 파이썬 웹 앱인 Datasette를 구동하는 방법을 소개합니다.",
+   "category": "팁",
+   "tags": [
+    "WebAssembly",
+    "오픈소스"
+   ]
+  },
+  {
+   "id": "bcc3977251dcf186",
+   "url": "https://news.hada.io/topic?id=38393&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Mistral Crash Dynamics, 일명 Crashtral - 차량 정면충돌을 예측하는 물리 파운데이션 모델",
+   "published_at": "2026-12-04T22:50:09+00:00",
+   "collected_at": "2026-12-04T23:48:29.316085+00:00",
+   "title_ko": "차량 정면충돌 예측 물리 AI 모델 공개",
+   "summary_ko": "Mistral이 차량 충돌 시뮬레이션을 수 초 내에 고정밀로 예측하는 물리 파운데이션 모델 Crashtral을 프리뷰로 공개했습니다.",
+   "category": "속보",
+   "tags": [
+    "Mistral",
+    "AI"
+   ]
+  },
+  {
+   "id": "7d1a797195562d09",
+   "url": "https://news.hada.io/topic?id=38391&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "FLUX 3.1 Image - 3초 이미지 생성과 정밀 편집을 지원하는 모델",
+   "published_at": "2026-12-04T22:44:09+00:00",
+   "collected_at": "2026-12-04T23:48:29.316085+00:00",
+   "title_ko": "고속 이미지 생성 및 편집 모델 공개",
+   "summary_ko": "Black Forest Labs가 3초 만에 이미지를 생성하고 마스크 기반 정밀 편집을 지원하는 FLUX 3.1 Image를 공개했습니다.",
+   "category": "속보",
+   "tags": [
+    "AI"
+   ]
+  },
+  {
+   "id": "552772799c139148",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "source": "TechCrunch",
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "published_at": "2026-12-04T22:07:35+00:00",
+   "collected_at": "2026-12-04T23:48:00.544102+00:00",
+   "title_ko": "TSMC, 애리조나 공장에 1,000억 달러 추가 투자",
+   "summary_ko": "반도체 수요 급증에 대응하기 위해 TSMC가 미국 애리조나 공장에 대규모 추가 투자를 단행합니다.",
+   "category": "중요",
+   "tags": [
+    "반도체",
+    "투자"
+   ]
+  },
+  {
+   "id": "835dd2342623faa3",
+   "url": "https://news.hada.io/topic?id=38389&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Claude, 오래된 탈옥 공격에 여전히 취약",
+   "published_at": "2026-12-04T21:37:06+00:00",
+   "collected_at": "2026-12-04T23:48:29.316085+00:00",
+   "title_ko": "Claude, 기존 탈옥 공격 취약점 여전히 노출",
+   "summary_ko": "보안 연구원 재시험 결과 Anthropic의 Claude가 이전 탈옥 프롬프트와 에이전트 보안 취약점에 여전히 취약한 것으로 나타났습니다.",
+   "category": "중요",
+   "tags": [
+    "Anthropic",
+    "Claude",
+    "규제"
+   ]
+  },
+  {
+   "id": "de80ce686baebf16",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "source": "TechCrunch",
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "published_at": "2026-12-04T21:02:42+00:00",
+   "collected_at": "2026-12-04T23:48:00.544102+00:00",
+   "title_ko": "OpenAI, 독립 평가진 활동 제한 논란",
+   "summary_ko": "OpenAI가 내부에서 활동하는 독립 AI 안전성 평가진들의 활동을 제한하고 있어 불만이 제기되고 있습니다.",
+   "category": "중요",
+   "tags": [
+    "OpenAI",
+    "규제"
+   ]
+  },
+  {
+   "id": "c1ff065b4777ed63",
+   "url": "https://news.hada.io/topic?id=38386&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "CleanYourTV: Android TV와 Google TV의 광고와 불필요한 앱 제거",
+   "published_at": "2026-12-04T20:36:14+00:00",
+   "collected_at": "2026-12-04T23:48:29.316085+00:00",
+   "title_ko": "AI 코딩 어시스턴트로 안드로이드 TV 광고 제거",
+   "summary_ko": "Claude Code 등의 코딩 어시스턴트를 활용해 안드로이드 TV의 광고와 불필요한 앱을 안전하게 비활성화하는 도구가 소개되었습니다.",
+   "category": "팁",
+   "tags": [
+    "Claude",
+    "AI 에이전트",
+    "오픈소스"
+   ]
+  },
+  {
+   "id": "2b685abe8140334b",
+   "url": "https://news.hada.io/topic?id=38385&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "소프트웨어의 미래는 오픈소스다",
+   "published_at": "2026-12-04T19:43:12+00:00",
+   "collected_at": "2026-12-04T23:48:29.316085+00:00",
+   "title_ko": "AI 시대 소프트웨어 개발의 핵심은 오픈소스",
+   "summary_ko": "AI로 유사 제품 양산이 쉬워진 시대에 사용자 검증과 커뮤니티 협업이 가능한 오픈소스의 중요성이 더욱 커지고 있습니다.",
+   "category": "참고",
+   "tags": [
+    "오픈소스",
+    "AI"
+   ]
+  },
+  {
+   "id": "fcbb656cf93d2000",
+   "url": "https://news.hada.io/topic?id=38384&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "OpenAI 매출 목표 미달 우려에 기술주 매도세 확산",
+   "published_at": "2026-12-04T19:40:12+00:00",
+   "collected_at": "2026-12-04T23:48:29.316085+00:00",
+   "title_ko": "OpenAI 매출 목표 미달로 기술주 매도세 확산",
+   "summary_ko": "OpenAI의 최신 모델 출시 부진과 매출 목표 미달 소식으로 인해 글로벌 증시에 기술주 매도세가 확산되었습니다.",
+   "category": "중요",
+   "tags": [
+    "OpenAI",
+    "GPT",
+    "투자"
+   ]
+  },
+  {
+   "id": "1a7d0172129d17eb",
+   "url": "https://github.com/needlestack/lest-c64",
+   "source": "Hacker News",
+   "title": "C64 3D first person game written in assembly by an LLM",
+   "published_at": "2026-12-04T19:33:25+00:00",
+   "collected_at": "2026-12-04T23:48:14.764599+00:00",
+   "title_ko": "LL로 작성된 C64 3D 1인칭 게임",
+   "summary_ko": "LLM을 활용해 어셈블리 언어로 코모도어 64용 3D 1인칭 게임을 구현한 프로젝트가 공개되었습니다.",
+   "category": "참고",
+   "tags": [
+    "LLM",
+    "코딩",
+    "오픈소스"
+   ]
+  },
+  {
+   "id": "3267369d65391175",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "source": "Hacker News",
+   "title": "Measuring model capabilities for pacing the frontier",
+   "published_at": "2026-12-04T19:32:35+00:00",
+   "collected_at": "2026-12-04T23:48:14.521405+00:00",
+   "title_ko": "앤트로픽의 AI 모델 역량 측정 연구",
+   "summary_ko": "앤트로픽이 AI 모델의 발전 속도와 한계를 측정하고 통제하기 위한 연구 결과를 발표했습니다.",
+   "category": "중요",
+   "tags": [
+    "Anthropic",
+    "Claude"
+   ]
+  },
+  {
+   "id": "7bbc7bca5d173b65",
+   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "source": "TechCrunch",
+   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "published_at": "2026-12-04T18:52:15+00:00",
+   "collected_at": "2026-12-04T23:48:00.544102+00:00",
+   "title_ko": "젠슨 황의 의회 청문회 증언과 엔비디아 논란",
+   "summary_ko": "미국 의회에서 칩 밀수 관련 해명을 위해 나선 젠슨 황의 증언이 오히려 정치적 논란을 키웠습니다.",
+   "category": "중요",
+   "tags": [
+    "NVIDIA",
+    "규제"
+   ]
+  },
+  {
+   "id": "0c039545bb56cf51",
+   "url": "https://simonwillison.net/2026/Dec/4/november/",
+   "source": "Simon Willison",
+   "title": "November sponsors-only newsletter",
+   "published_at": "2026-12-04T18:48:52+00:00",
+   "collected_at": "2026-12-04T23:48:14.901990+00:00",
+   "title_ko": "사이먼 윌슨의 11월 AI 뉴스레터",
+   "summary_ko": "LLM 변곡점, 코딩 에이전트 등 최신 AI 트렌드를 다룬 월간 뉴스레터입니다.",
+   "category": "참고",
+   "tags": [
+    "LLM",
+    "AI 에이전트",
+    "Claude"
+   ]
+  },
+  {
+   "id": "c9a187e1339f965e",
+   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "source": "The Verge",
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "published_at": "2026-12-04T18:45:03+00:00",
+   "collected_at": "2026-12-04T23:48:00.633616+00:00",
+   "title_ko": "트럼프 대통령의 젠슨 황 관련 발언",
+   "summary_ko": "트럼프 대통령이 상원 청문회를 마친 젠슨 황 엔비디아 CEO를 옹호하는 발언을 내놓았습니다.",
+   "category": "참고",
+   "tags": [
+    "NVIDIA"
+   ]
+  },
+  {
+   "id": "977b13d55e777f24",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "source": "Hacker News",
+   "title": "Claude still falls for old jailbreak exploits",
+   "published_at": "2026-12-04T18:03:19+00:00",
+   "collected_at": "2026-12-04T23:48:14.521405+00:00",
+   "title_ko": "클로드의 여전한 탈옥 취약점 노출",
+   "summary_ko": "앤트로픽의 AI 모델 클로드가 여전히 과거의 탈옥 공격에 취약하다는 보안 분석이 나왔습니다.",
+   "category": "중요",
+   "tags": [
+    "Anthropic",
+    "Claude"
+   ]
+  },
+  {
+   "id": "1b5edfa0d41799c7",
+   "url": "https://ritmps.github.io/chumps/",
+   "source": "Hacker News",
+   "title": "Open Source Volumetric Capture",
+   "published_at": "2026-12-04T18:01:59+00:00",
+   "collected_at": "2026-12-04T23:48:14.521405+00:00",
+   "title_ko": "오픈소스 볼륨 캡처 기술 공개",
+   "summary_ko": "3D 공간 데이터 생성을 위한 오픈소스 볼륨 캡처 프로젝트가 공개되었습니다.",
+   "category": "참고",
+   "tags": [
+    "오픈소스"
+   ]
+  },
+  {
+   "id": "b6acdc14dbd72a08",
+   "url": "https://news.hada.io/topic?id=38380&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "AI는 NSA가 2015년부터 알고 있던 암호 공격을 재발견했을까?",
+   "published_at": "2026-12-04T17:38:22+00:00",
+   "collected_at": "2026-12-04T23:48:29.316085+00:00",
+   "title_ko": "AI는 NSA의 과거 암호 공격을 재발견했나",
+   "summary_ko": "LLM이 과거 NSA가 인지했던 타원곡선 암호의 취약점을 다시 발견했을 수 있다는 가설이 제기되었습니다.",
+   "category": "참고",
+   "tags": [
+    "LLM"
+   ]
+  },
   {
    "id": "81d203af9ad5cf6d",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218111",
@@ -2734,263 +2990,6 @@
    "tags": [
     "네이버",
     "AI 에이전트"
-   ]
-  },
-  {
-   "id": "55ddde73d91cda0e",
-   "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-   "source": "TechCrunch",
-   "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-   "published_at": "2026-11-30T13:47:50+00:00",
-   "collected_at": "2026-12-01T10:40:32.670367+00:00",
-   "title_ko": "아마존, 마이크로소프트·구글 대항할 AI 네이티브 문서 도구 출시",
-   "summary_ko": "AWS가 문서, 시트, 슬라이드 전반에 능동적으로 개입하는 AI 에이전트 'Quick'을 탑재한 업무용 도구를 선보였습니다. 빅테크 간 오피스 AI 경쟁이 심화되고 있습니다.",
-   "category": "중요",
-   "tags": [
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "94c388684a1bb45d",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217930",
-   "source": "AI타임스",
-   "title": "젠슨 황, 1일 하원·3일 상원 출석...중국 AI 칩 유출 집중 추궁",
-   "published_at": "2026-11-30T13:47:17+00:00",
-   "collected_at": "2026-11-30T07:56:06.965828+00:00",
-   "title_ko": "젠슨 황 엔비디아 CEO, 미 의회 출석해 중국 칩 유출 의혹 소명",
-   "summary_ko": "젠슨 황 엔비디아 CEO가 미 의회에 출석해 첨단 AI 반도체의 대중국 우회 유출 의혹과 관련해 집중적인 질의를 받는다.",
-   "category": "중요",
-   "tags": [
-    "NVIDIA",
-    "반도체",
-    "규제"
-   ]
-  },
-  {
-   "id": "83c7218541034cf4",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217927",
-   "source": "AI타임스",
-   "title": "백악관 \"AI 칩 중국 유출 확인되면 추가 수출 통제…차세대 칩도 엄격 심사\"",
-   "published_at": "2026-11-30T13:33:24+00:00",
-   "collected_at": "2026-11-30T07:56:06.965828+00:00",
-   "title_ko": "백악관, \"AI 칩 중국 유출 확인 시 추가 수출 통제 및 심사 강화\"",
-   "summary_ko": "미국 백악관이 최첨단 AI 반도체의 대중국 우회 유출이나 원격 접근이 확인될 경우 추가적인 수출 통제 강화와 엄격한 심사를 예고했다.",
-   "category": "중요",
-   "tags": [
-    "반도체",
-    "규제"
-   ]
-  },
-  {
-   "id": "bbed7fd1ae0a7fcc",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217928",
-   "source": "AI타임스",
-   "title": "국토부, AI로 도시문제 해결할 인재 육성…4개 대학 선정",
-   "published_at": "2026-11-30T13:23:10+00:00",
-   "collected_at": "2026-11-30T07:56:08.043975+00:00",
-   "title_ko": "국토부, AI로 도시 문제 해결할 석박사급 혁신 인재 양성",
-   "summary_ko": "국토교통부가 AI 기반 도시 문제 해결 인재 육성을 위해 부산대, KAIST 등 4개 대학을 선정하고 본격적인 지원에 나선다.",
-   "category": "참고",
-   "tags": [
-    "인재양성",
-    "스마트시티"
-   ]
-  },
-  {
-   "id": "abbe133e01f2eb53",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217914",
-   "source": "AI타임스",
-   "title": "드래프타입 \"AI·공간 데이터로 옥외광고 혁신…광고계 팔란티어 될 것\"",
-   "published_at": "2026-11-30T13:16:41+00:00",
-   "collected_at": "2026-11-30T07:56:06.965828+00:00",
-   "title_ko": "드래프타입, AI 기반 공간 데이터로 옥외광고 혁신 추진",
-   "summary_ko": "드래프타입이 이동 경로와 공간 데이터를 분석하는 AI 솔루션을 통해 옥외광고의 기획부터 성과 측정을 지원하며 시장 혁신을 노린다.",
-   "category": "참고",
-   "tags": [
-    "데이터",
-    "마케팅"
-   ]
-  },
-  {
-   "id": "da5a83b4dd2ebd8f",
-   "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-   "source": "The Verge",
-   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-   "published_at": "2026-11-30T13:14:30+00:00",
-   "collected_at": "2026-11-30T21:13:04.025206+00:00",
-   "title_ko": "아마존, 마이크로소프트와 구글에 대항할 AI 오피스 앱 출시",
-   "summary_ko": "AWS가 문서, 스프레드시트, 슬라이드 작업을 지원하는 클라우드 기반 AI 오피스 도구를 공개했습니다. 인간과 에이전트의 협업에 초점을 맞추었습니다.",
-   "category": "속보",
-   "tags": [
-    "AWS",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "7faeeba5a7701fde",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217935",
-   "source": "AI타임스",
-   "title": "삼성전자, 사진 촬영 후 각도 바꾸는 AI 기능 개발",
-   "published_at": "2026-11-30T13:06:16+00:00",
-   "collected_at": "2026-11-30T07:56:06.965828+00:00",
-   "title_ko": "삼성전자, 촬영 후 각도와 원근감 재구성하는 AI 편집 기능 개발",
-   "summary_ko": "삼성전자가 갤럭시 AI의 '원 UI 9.5'를 통해 촬영 완료된 사진의 공간과 각도를 자유롭게 바꿀 수 있는 '리컴포즈' 기능을 개발 중이다.",
-   "category": "속보",
-   "tags": [
-    "Galaxy AI",
-    "삼성전자"
-   ]
-  },
-  {
-   "id": "b627dad8f3a79d80",
-   "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-   "source": "MIT Tech Review",
-   "title": "Greater Zurich: A frontier lab for physical AI",
-   "published_at": "2026-11-30T13:00:00+00:00",
-   "collected_at": "2026-11-30T21:13:16.407623+00:00",
-   "title_ko": "스위스 취리히의 로봇 촉각 기술 스타트업 'Enact Intelligence' 투자 유치",
-   "summary_ko": "로봇에게 촉각을 부여해 물체를 안전하게 쥐는 기술을 개발하는 스타트업이 얀 LeCun 등의 지원 속에 시드 투자를 유치했습니다.",
-   "category": "참고",
-   "tags": [
-    "로보틱스",
-    "투자"
-   ]
-  },
-  {
-   "id": "75c3eb91469ab2b3",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217933",
-   "source": "AI타임스",
-   "title": "일본 기업, AI 사이버 공격 급증에 비상…인구당 공격 건수 미국 추월",
-   "published_at": "2026-11-30T12:28:36+00:00",
-   "collected_at": "2026-11-30T07:56:06.965828+00:00",
-   "title_ko": "일본 기업, AI 발전 따른 고도화된 사이버 공격에 비상",
-   "summary_ko": "AI 기술을 악용한 사이버 공격이 급증하면서 일본 기업들의 개인정보 유출 피해가 커지고 인구당 공격 건수가 미국을 추월했다.",
-   "category": "참고",
-   "tags": [
-    "보안",
-    "사이버공격"
-   ]
-  },
-  {
-   "id": "5b2b5f48e6b22756",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217931",
-   "source": "AI타임스",
-   "title": "AI 데이터센터 붐에 미국 산업계 비상…인력난·방산 타격·도심 진출",
-   "published_at": "2026-11-30T12:11:05+00:00",
-   "collected_at": "2026-11-30T07:56:06.965828+00:00",
-   "title_ko": "AI 데이터센터 붐에 따른 미국 산업계 인력난 및 갈등",
-   "summary_ko": "미국의 급격한 AI 데이터센터 건설로 숙련공 부족 현상이 심화되어 주택 건설과 방위산업까지 타격을 입고 있습니다. 인프라 수요 급증이 전체 산업계로 부작용을 확산시키고 있음을 보여줍니다.",
-   "category": "중요",
-   "tags": [
-    "반도체",
-    "투자"
-   ]
-  },
-  {
-   "id": "2d86b09a426266b3",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217924",
-   "source": "AI타임스",
-   "title": "와포, AI 브라우저 '스노피' 출시...웹 업무 자동화·코딩 지원",
-   "published_at": "2026-11-30T11:20:26+00:00",
-   "collected_at": "2026-11-30T07:56:06.965828+00:00",
-   "title_ko": "와포, 웹 자동화 및 코딩 지원 AI 브라우저 '스노피' 출시",
-   "summary_ko": "와포가 자연어 명령으로 검색부터 쇼핑, 문서 작성, 코딩까지 수행하는 AI 에이전트 브라우저를 선보였습니다. 다양한 LLM 연동을 지원해 사용자 편의성을 높였습니다.",
-   "category": "속보",
-   "tags": [
-    "AI 에이전트",
-    "GPT",
-    "Claude"
-   ]
-  },
-  {
-   "id": "3032eb2f1af83c2c",
-   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-   "source": "Hugging Face",
-   "title": "Edge AI in wonderland",
-   "published_at": "2026-11-30T11:16:32+00:00",
-   "collected_at": "2026-11-30T21:13:17.920303+00:00",
-   "title_ko": "엣지 AI의 현재와 발전 방향을 다룬 분석",
-   "summary_ko": "리소스가 제한된 환경에서 동작하는 엣지 AI 기술의 트렌드와 전망을 다룹니다.",
-   "category": "참고",
-   "tags": [
-    "엣지 AI",
-    "오픈소스"
-   ]
-  },
-  {
-   "id": "04b1b170786e834f",
-   "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-   "source": "MIT Tech Review",
-   "title": "AI learns from us. How can we learn from AI?",
-   "published_at": "2026-11-30T10:00:00+00:00",
-   "collected_at": "2026-11-30T21:13:16.407623+00:00",
-   "title_ko": "AI가 과학에 미치는 영향과 예측 혁명에 관한 도서 발간",
-   "summary_ko": "AI가 근본적으로 과학을 어떻게 변화시키고 있는지, 그리고 우리가 AI로부터 무엇을 배울 수 있는지 탐구하는 신간 도서가 소개되었습니다.",
-   "category": "참고",
-   "tags": [
-    "과학",
-    "머신러닝"
-   ]
-  },
-  {
-   "id": "56ed04547c658dca",
-   "url": "https://openai.com/business/customer-stories/netomi-2026",
-   "source": "OpenAI",
-   "title": "Netomi unlocks the agentic web for the enterprise",
-   "published_at": "2026-11-30T08:00:00+00:00",
-   "collected_at": "2026-11-30T21:13:17.009487+00:00",
-   "title_ko": "네토미, 오픈아이(OpenAI) 기반 기업용 에이전트 웹 솔루션 공개",
-   "summary_ko": "네토미가 OpenAI의 최첨단 인공지능을 활용해 고객 맞춤형 디지털 경험을 제공하는 에이전트 스튜디오를 선보였습니다.",
-   "category": "참고",
-   "tags": [
-    "OpenAI",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "6288c574f951789e",
-   "url": "https://news.hada.io/topic?id=38111&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "NVIDIA, 4분기 게이밍 GPU 공급 20~30% 추가 감축설",
-   "published_at": "2026-11-30T06:32:52+00:00",
-   "collected_at": "2026-11-30T07:56:08.266466+00:00",
-   "title_ko": "엔비디아, 4분기 게이밍 GPU 공급 추가 감축설",
-   "summary_ko": "엔비디아가 협력사에 4분기 게이밍 GPU 할당량을 추가로 축소할 것이라는 전망이 나왔습니다. AI 연산용 반도체 수요 집중이 게이밍 하드웨어 시장에 영향을 미치고 있습니다.",
-   "category": "중요",
-   "tags": [
-    "NVIDIA",
-    "반도체"
-   ]
-  },
-  {
-   "id": "77ffd36ab5c1b9b6",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217915",
-   "source": "AI타임스",
-   "title": "삼성전자, CES서 첫 휴머노이드 공개…로봇 손에 폴더블 기술",
-   "published_at": "2026-11-30T06:23:32+00:00",
-   "collected_at": "2026-11-29T23:58:29.882323+00:00",
-   "title_ko": "삼성전자, CES 2027서 첫 휴머노이드 공개 예정",
-   "summary_ko": "삼성전자가 자체 개발한 첫 휴머노이드 로봇 시제품을 내년 1월 CES에서 공개할 계획입니다. 폴더블폰 제조 기술을 로봇 손에 적용해 정교한 조작이 가능하도록 했습니다.",
-   "category": "중요",
-   "tags": [
-    "로보틱스",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "b3fd6a9972f9974e",
-   "url": "https://news.hada.io/topic?id=38110&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "Show GN: cq - 연구실 GPU 여러 대를 Claude 대화 하나로 돌리는 실험 도구",
-   "published_at": "2026-11-30T06:19:45+00:00",
-   "collected_at": "2026-11-30T07:56:08.266466+00:00",
-   "title_ko": "Claude 대화로 여러 연구실 GPU를 제어하는 실험 도구 'cq'",
-   "summary_ko": "여러 대의 연구실 PC와 GPU를 Claude와의 대화 한 마디로 제어하고 실험을 자동 실행할 수 있는 도구가 소개되었습니다. 연구실 실무 효율성을 높여주는 유용한 오픈소스 도구입니다.",
-   "category": "팁",
-   "tags": [
-    "Claude",
-    "AI 에이전트",
-    "오픈소스"
    ]
   }
  ]

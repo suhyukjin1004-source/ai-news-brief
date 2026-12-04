@@ -1,5 +1,261 @@
 [
  {
+  "id": "c7b309ef481b15bd",
+  "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+  "source": "Simon Willison",
+  "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+  "published_at": "2026-12-04T23:34:10+00:00",
+  "collected_at": "2026-12-04T23:48:14.901990+00:00",
+  "title_ko": "웹에서 실행되는 데이터셋 분석 도구",
+  "summary_ko": "WebAssembly와 Pyodide를 활용해 서버 없이 브라우저 환경에서 직접 파이썬 웹 앱인 Datasette를 구동하는 방법을 소개합니다.",
+  "category": "팁",
+  "tags": [
+   "WebAssembly",
+   "오픈소스"
+  ]
+ },
+ {
+  "id": "bcc3977251dcf186",
+  "url": "https://news.hada.io/topic?id=38393&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "Mistral Crash Dynamics, 일명 Crashtral - 차량 정면충돌을 예측하는 물리 파운데이션 모델",
+  "published_at": "2026-12-04T22:50:09+00:00",
+  "collected_at": "2026-12-04T23:48:29.316085+00:00",
+  "title_ko": "차량 정면충돌 예측 물리 AI 모델 공개",
+  "summary_ko": "Mistral이 차량 충돌 시뮬레이션을 수 초 내에 고정밀로 예측하는 물리 파운데이션 모델 Crashtral을 프리뷰로 공개했습니다.",
+  "category": "속보",
+  "tags": [
+   "Mistral",
+   "AI"
+  ]
+ },
+ {
+  "id": "7d1a797195562d09",
+  "url": "https://news.hada.io/topic?id=38391&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "FLUX 3.1 Image - 3초 이미지 생성과 정밀 편집을 지원하는 모델",
+  "published_at": "2026-12-04T22:44:09+00:00",
+  "collected_at": "2026-12-04T23:48:29.316085+00:00",
+  "title_ko": "고속 이미지 생성 및 편집 모델 공개",
+  "summary_ko": "Black Forest Labs가 3초 만에 이미지를 생성하고 마스크 기반 정밀 편집을 지원하는 FLUX 3.1 Image를 공개했습니다.",
+  "category": "속보",
+  "tags": [
+   "AI"
+  ]
+ },
+ {
+  "id": "552772799c139148",
+  "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+  "source": "TechCrunch",
+  "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+  "published_at": "2026-12-04T22:07:35+00:00",
+  "collected_at": "2026-12-04T23:48:00.544102+00:00",
+  "title_ko": "TSMC, 애리조나 공장에 1,000억 달러 추가 투자",
+  "summary_ko": "반도체 수요 급증에 대응하기 위해 TSMC가 미국 애리조나 공장에 대규모 추가 투자를 단행합니다.",
+  "category": "중요",
+  "tags": [
+   "반도체",
+   "투자"
+  ]
+ },
+ {
+  "id": "835dd2342623faa3",
+  "url": "https://news.hada.io/topic?id=38389&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "Claude, 오래된 탈옥 공격에 여전히 취약",
+  "published_at": "2026-12-04T21:37:06+00:00",
+  "collected_at": "2026-12-04T23:48:29.316085+00:00",
+  "title_ko": "Claude, 기존 탈옥 공격 취약점 여전히 노출",
+  "summary_ko": "보안 연구원 재시험 결과 Anthropic의 Claude가 이전 탈옥 프롬프트와 에이전트 보안 취약점에 여전히 취약한 것으로 나타났습니다.",
+  "category": "중요",
+  "tags": [
+   "Anthropic",
+   "Claude",
+   "규제"
+  ]
+ },
+ {
+  "id": "de80ce686baebf16",
+  "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+  "source": "TechCrunch",
+  "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+  "published_at": "2026-12-04T21:02:42+00:00",
+  "collected_at": "2026-12-04T23:48:00.544102+00:00",
+  "title_ko": "OpenAI, 독립 평가진 활동 제한 논란",
+  "summary_ko": "OpenAI가 내부에서 활동하는 독립 AI 안전성 평가진들의 활동을 제한하고 있어 불만이 제기되고 있습니다.",
+  "category": "중요",
+  "tags": [
+   "OpenAI",
+   "규제"
+  ]
+ },
+ {
+  "id": "c1ff065b4777ed63",
+  "url": "https://news.hada.io/topic?id=38386&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "CleanYourTV: Android TV와 Google TV의 광고와 불필요한 앱 제거",
+  "published_at": "2026-12-04T20:36:14+00:00",
+  "collected_at": "2026-12-04T23:48:29.316085+00:00",
+  "title_ko": "AI 코딩 어시스턴트로 안드로이드 TV 광고 제거",
+  "summary_ko": "Claude Code 등의 코딩 어시스턴트를 활용해 안드로이드 TV의 광고와 불필요한 앱을 안전하게 비활성화하는 도구가 소개되었습니다.",
+  "category": "팁",
+  "tags": [
+   "Claude",
+   "AI 에이전트",
+   "오픈소스"
+  ]
+ },
+ {
+  "id": "2b685abe8140334b",
+  "url": "https://news.hada.io/topic?id=38385&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "소프트웨어의 미래는 오픈소스다",
+  "published_at": "2026-12-04T19:43:12+00:00",
+  "collected_at": "2026-12-04T23:48:29.316085+00:00",
+  "title_ko": "AI 시대 소프트웨어 개발의 핵심은 오픈소스",
+  "summary_ko": "AI로 유사 제품 양산이 쉬워진 시대에 사용자 검증과 커뮤니티 협업이 가능한 오픈소스의 중요성이 더욱 커지고 있습니다.",
+  "category": "참고",
+  "tags": [
+   "오픈소스",
+   "AI"
+  ]
+ },
+ {
+  "id": "fcbb656cf93d2000",
+  "url": "https://news.hada.io/topic?id=38384&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "OpenAI 매출 목표 미달 우려에 기술주 매도세 확산",
+  "published_at": "2026-12-04T19:40:12+00:00",
+  "collected_at": "2026-12-04T23:48:29.316085+00:00",
+  "title_ko": "OpenAI 매출 목표 미달로 기술주 매도세 확산",
+  "summary_ko": "OpenAI의 최신 모델 출시 부진과 매출 목표 미달 소식으로 인해 글로벌 증시에 기술주 매도세가 확산되었습니다.",
+  "category": "중요",
+  "tags": [
+   "OpenAI",
+   "GPT",
+   "투자"
+  ]
+ },
+ {
+  "id": "1a7d0172129d17eb",
+  "url": "https://github.com/needlestack/lest-c64",
+  "source": "Hacker News",
+  "title": "C64 3D first person game written in assembly by an LLM",
+  "published_at": "2026-12-04T19:33:25+00:00",
+  "collected_at": "2026-12-04T23:48:14.764599+00:00",
+  "title_ko": "LL로 작성된 C64 3D 1인칭 게임",
+  "summary_ko": "LLM을 활용해 어셈블리 언어로 코모도어 64용 3D 1인칭 게임을 구현한 프로젝트가 공개되었습니다.",
+  "category": "참고",
+  "tags": [
+   "LLM",
+   "코딩",
+   "오픈소스"
+  ]
+ },
+ {
+  "id": "3267369d65391175",
+  "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "source": "Hacker News",
+  "title": "Measuring model capabilities for pacing the frontier",
+  "published_at": "2026-12-04T19:32:35+00:00",
+  "collected_at": "2026-12-04T23:48:14.521405+00:00",
+  "title_ko": "앤트로픽의 AI 모델 역량 측정 연구",
+  "summary_ko": "앤트로픽이 AI 모델의 발전 속도와 한계를 측정하고 통제하기 위한 연구 결과를 발표했습니다.",
+  "category": "중요",
+  "tags": [
+   "Anthropic",
+   "Claude"
+  ]
+ },
+ {
+  "id": "7bbc7bca5d173b65",
+  "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+  "source": "TechCrunch",
+  "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+  "published_at": "2026-12-04T18:52:15+00:00",
+  "collected_at": "2026-12-04T23:48:00.544102+00:00",
+  "title_ko": "젠슨 황의 의회 청문회 증언과 엔비디아 논란",
+  "summary_ko": "미국 의회에서 칩 밀수 관련 해명을 위해 나선 젠슨 황의 증언이 오히려 정치적 논란을 키웠습니다.",
+  "category": "중요",
+  "tags": [
+   "NVIDIA",
+   "규제"
+  ]
+ },
+ {
+  "id": "0c039545bb56cf51",
+  "url": "https://simonwillison.net/2026/Dec/4/november/",
+  "source": "Simon Willison",
+  "title": "November sponsors-only newsletter",
+  "published_at": "2026-12-04T18:48:52+00:00",
+  "collected_at": "2026-12-04T23:48:14.901990+00:00",
+  "title_ko": "사이먼 윌슨의 11월 AI 뉴스레터",
+  "summary_ko": "LLM 변곡점, 코딩 에이전트 등 최신 AI 트렌드를 다룬 월간 뉴스레터입니다.",
+  "category": "참고",
+  "tags": [
+   "LLM",
+   "AI 에이전트",
+   "Claude"
+  ]
+ },
+ {
+  "id": "c9a187e1339f965e",
+  "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+  "source": "The Verge",
+  "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+  "published_at": "2026-12-04T18:45:03+00:00",
+  "collected_at": "2026-12-04T23:48:00.633616+00:00",
+  "title_ko": "트럼프 대통령의 젠슨 황 관련 발언",
+  "summary_ko": "트럼프 대통령이 상원 청문회를 마친 젠슨 황 엔비디아 CEO를 옹호하는 발언을 내놓았습니다.",
+  "category": "참고",
+  "tags": [
+   "NVIDIA"
+  ]
+ },
+ {
+  "id": "977b13d55e777f24",
+  "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+  "source": "Hacker News",
+  "title": "Claude still falls for old jailbreak exploits",
+  "published_at": "2026-12-04T18:03:19+00:00",
+  "collected_at": "2026-12-04T23:48:14.521405+00:00",
+  "title_ko": "클로드의 여전한 탈옥 취약점 노출",
+  "summary_ko": "앤트로픽의 AI 모델 클로드가 여전히 과거의 탈옥 공격에 취약하다는 보안 분석이 나왔습니다.",
+  "category": "중요",
+  "tags": [
+   "Anthropic",
+   "Claude"
+  ]
+ },
+ {
+  "id": "1b5edfa0d41799c7",
+  "url": "https://ritmps.github.io/chumps/",
+  "source": "Hacker News",
+  "title": "Open Source Volumetric Capture",
+  "published_at": "2026-12-04T18:01:59+00:00",
+  "collected_at": "2026-12-04T23:48:14.521405+00:00",
+  "title_ko": "오픈소스 볼륨 캡처 기술 공개",
+  "summary_ko": "3D 공간 데이터 생성을 위한 오픈소스 볼륨 캡처 프로젝트가 공개되었습니다.",
+  "category": "참고",
+  "tags": [
+   "오픈소스"
+  ]
+ },
+ {
+  "id": "b6acdc14dbd72a08",
+  "url": "https://news.hada.io/topic?id=38380&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "AI는 NSA가 2015년부터 알고 있던 암호 공격을 재발견했을까?",
+  "published_at": "2026-12-04T17:38:22+00:00",
+  "collected_at": "2026-12-04T23:48:29.316085+00:00",
+  "title_ko": "AI는 NSA의 과거 암호 공격을 재발견했나",
+  "summary_ko": "LLM이 과거 NSA가 인지했던 타원곡선 암호의 취약점을 다시 발견했을 수 있다는 가설이 제기되었습니다.",
+  "category": "참고",
+  "tags": [
+   "LLM"
+  ]
+ },
+ {
   "id": "81d203af9ad5cf6d",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218111",
   "source": "AI타임스",
