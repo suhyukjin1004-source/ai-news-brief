@@ -1,8 +1,387 @@
 {
- "updated_at": "2026-12-03T11:18:39.339175+00:00",
+ "updated_at": "2026-12-04T07:47:02.238914+00:00",
  "generator": "gemini/gemini-3.5-flash-lite",
  "count": 200,
  "items": [
+  {
+   "id": "81d203af9ad5cf6d",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218111",
+   "source": "AI타임스",
+   "title": "앤트로픽 \"삶의 만족도, AI 사용량 아닌 사용 목적과 관련\"",
+   "published_at": "2026-12-04T16:10:00+00:00",
+   "collected_at": "2026-12-04T07:46:40.314186+00:00",
+   "title_ko": "앤트로픽, AI 사용 목적과 삶의 만족도 간 상관관계 연구 발표",
+   "summary_ko": "AI 사용량보다는 목적이 삶의 만족도에 영향을 미치며, 젊은 층에서 자신감 저하가 관찰되었습니다. AI가 인간의 심리에 미치는 영향과 효용을 분석하는 데 중요한 자료입니다.",
+   "category": "참고",
+   "tags": [
+    "Anthropic",
+    "Claude"
+   ]
+  },
+  {
+   "id": "0f888a1f8075d687",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218125",
+   "source": "AI타임스",
+   "title": "블랙프라이데이 AI 쇼핑 이용 급증...에이전트 결제는 0.5% 미만",
+   "published_at": "2026-12-04T16:06:08+00:00",
+   "collected_at": "2026-12-04T07:46:40.314186+00:00",
+   "title_ko": "블랙프라이데이 AI 쇼핑 급증했으나 에이전트 결제는 미미",
+   "summary_ko": "소비자들의 AI 검색 활용은 늘었지만 직접 결제를 맡기는 비중은 1% 미만에 그쳤습니다. 에이전틱 커머스가 아직 초기 단계임을 보여줍니다.",
+   "category": "참고",
+   "tags": [
+    "AI 에이전트",
+    "투자"
+   ]
+  },
+  {
+   "id": "e21ee63642343744",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218122",
+   "source": "AI타임스",
+   "title": "파도 에너지로 AI 데이터센터 가동...태평양서 실증 추진",
+   "published_at": "2026-12-04T15:56:59+00:00",
+   "collected_at": "2026-12-04T07:46:40.314186+00:00",
+   "title_ko": "태평양 파도 에너지로 AI 데이터센터 가동 실증 추진",
+   "summary_ko": "해상 파도 발전으로 전기를 생산해 AI 연산을 수행하는 프로젝트가 상용화를 앞두고 있습니다. 데이터센터의 심각한 전력 부족 문제를 해결할 대안으로 주목받고 있습니다.",
+   "category": "중요",
+   "tags": [
+    "반도체",
+    "투자"
+   ]
+  },
+  {
+   "id": "380b24dfe642d3dd",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218123",
+   "source": "AI타임스",
+   "title": "오픈AI, 연환산 매출 500억달러서 두달째 정체...전망치 20% 하회",
+   "published_at": "2026-12-04T15:41:40+00:00",
+   "collected_at": "2026-12-04T07:46:40.314186+00:00",
+   "title_ko": "오픈AI, 연환산 매출 정체 속 재무적 부담 가중",
+   "summary_ko": "오픈AI의 연환산 매출이 두 달째 정체되며 내부 전망치를 밑돌고 있습니다. 신모델 반응 부진과 투자 유치 목표 축소로 IPO를 앞두고 재무적 압박이 커지고 있습니다.",
+   "category": "중요",
+   "tags": [
+    "OpenAI",
+    "GPT",
+    "투자"
+   ]
+  },
+  {
+   "id": "cbcb2634719f2dc6",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218119",
+   "source": "AI타임스",
+   "title": "중국, 인간과 로봇의 정서적 관계까지 규제 추진",
+   "published_at": "2026-12-04T15:21:34+00:00",
+   "collected_at": "2026-12-04T07:46:40.314186+00:00",
+   "title_ko": "중국, 휴머노이드 로봇 정서적 의존 방지 규제 추진",
+   "summary_ko": "중국 공업정보화부가 휴머노이드 로봇에 대한 과도한 정서적 애착과 의존을 막는 윤리 설계 기준 마련에 착수했습니다. AI 챗봇에 이어 로봇 분야까지 규제가 확대되고 있습니다.",
+   "category": "중요",
+   "tags": [
+    "규제",
+    "로보틱스"
+   ]
+  },
+  {
+   "id": "581ee5887e7e910a",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218107",
+   "source": "AI타임스",
+   "title": "'데빈' 개발사 코그니션, 기업가치 102조...3개월 만에 63% 상승",
+   "published_at": "2026-12-04T14:59:46+00:00",
+   "collected_at": "2026-12-04T07:46:40.314186+00:00",
+   "title_ko": "코딩 에이전트 '데빈' 개발사 코그니션, 기업가치 102조원 돌파",
+   "summary_ko": "AI 코딩 에이전트 데빈의 개발사인 코그니션이 대규모 투자를 유치하며 3개월 만에 기업가치가 급등했습니다. AI 코딩 시장의 가파른 성장세를 보여줍니다.",
+   "category": "중요",
+   "tags": [
+    "AI 에이전트",
+    "코딩",
+    "투자"
+   ]
+  },
+  {
+   "id": "e2212ea8253d8dc6",
+   "url": "https://news.hada.io/topic?id=38358&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Jensen Huang, 상원 위원회 출석에서 반항적인 태도 보여",
+   "published_at": "2026-12-04T06:32:35+00:00",
+   "collected_at": "2026-12-04T07:46:41.374268+00:00",
+   "title_ko": "젠슨 황 엔비디아 CEO, 상원 청문회서 의원들과 충돌",
+   "summary_ko": "엔비디아 젠슨 황 CEO가 상원 청문회에서 의원들의 거센 비판과 마찰을 빚었습니다. 빅테크 기업을 향한 정치권의 규제와 압박이 심화되고 있습니다.",
+   "category": "중요",
+   "tags": [
+    "NVIDIA",
+    "규제"
+   ]
+  },
+  {
+   "id": "fee9d14124392cf3",
+   "url": "https://news.hada.io/topic?id=38357&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "중기적 관점에서 AI에 ‘대비하기’",
+   "published_at": "2026-12-04T05:34:14+00:00",
+   "collected_at": "2026-12-04T07:46:41.374268+00:00",
+   "title_ko": "일상 속 AI 확산 시대에 개인 데이터 통제권 확보하기",
+   "summary_ko": "AI 서비스가 일상화되는 환경에서 디지털 정체성과 정보 소비의 주도권을 지키는 방법을 다룹니다. 자가 호스팅과 분산된 에이전트 활용이 대안으로 제시됩니다.",
+   "category": "팁",
+   "tags": [
+    "AI 에이전트"
+   ]
+  },
+  {
+   "id": "0f95fa92ee4c8daa",
+   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "source": "Hacker News",
+   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "published_at": "2026-12-04T04:14:12+00:00",
+   "collected_at": "2026-12-04T07:46:25.398156+00:00",
+   "title_ko": "오픈AI, 자금 조달 난항 속 버블 우려 고조",
+   "summary_ko": "오픈AI의 자금 조달 과정에서 어려움이 감지되며 AI 산업의 거품론이 재부각되고 있습니다. 시장의 기대치와 실제 수익성 간의 격차가 조명받고 있습니다.",
+   "category": "중요",
+   "tags": [
+    "OpenAI",
+    "투자"
+   ]
+  },
+  {
+   "id": "870243b2dcc672c2",
+   "url": "https://news.hada.io/topic?id=38350&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Qwen4-35B-A3B - 100만 토큰 컨텍스트를 지원하는 멀티모달 MoE 모델",
+   "published_at": "2026-12-04T03:40:01+00:00",
+   "collected_at": "2026-12-04T07:46:41.374268+00:00",
+   "title_ko": "알리바바, 100만 토큰 지원 멀티모달 MoE 모델 'Qwen4-35B-A3B' 공개",
+   "summary_ko": "알리바바가 긴 컨텍스트와 시각 능력을 강화한 Qwen4 모델을 공개했습니다. 장기 에이전트 작업과 복잡한 코딩 수행 능력이 향상되었습니다.",
+   "category": "속보",
+   "tags": [
+    "오픈소스",
+    "AI 에이전트",
+    "코딩"
+   ]
+  },
+  {
+   "id": "06791c28e7b035df",
+   "url": "https://news.hada.io/topic?id=38349&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "AI로 제품을 만들기 위해 빅테크를 그만두다",
+   "published_at": "2026-12-04T03:37:01+00:00",
+   "collected_at": "2026-12-04T07:46:41.374268+00:00",
+   "title_ko": "AI 코딩 도구를 활용한 1인 제품 개발 경험기",
+   "summary_ko": "비전공 엔지니어가 AI 코딩 툴을 활용해 공학 계산용 웹 제품을 개발한 사례입니다. 에이전트의 한계와 일관된 설계를 위한 제약의 중요성을 다룹니다.",
+   "category": "팁",
+   "tags": [
+    "코딩",
+    "AI 에이전트"
+   ]
+  },
+  {
+   "id": "d7c31a933606cbdf",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hacker News",
+   "title": "Qwen4-35B-A3B",
+   "published_at": "2026-12-04T02:12:12+00:00",
+   "collected_at": "2026-12-04T07:46:25.398156+00:00",
+   "title_ko": "알리바바 Qwen4-35B-A3B 모델 오픈소스 공개",
+   "summary_ko": "개발자 커뮤니티에서 알리바바의 신규 멀티모달 모델 Qwen4에 대한 분석과 관심이 집중되고 있습니다.",
+   "category": "속보",
+   "tags": [
+    "오픈소스",
+    "AI 에이전트"
+   ]
+  },
+  {
+   "id": "6adc200fb4c45f2a",
+   "url": "https://drawsolve.com/blog/building-with-ai",
+   "source": "Hacker News",
+   "title": "I quit big tech to build with AI",
+   "published_at": "2026-12-04T00:55:48+00:00",
+   "collected_at": "2026-12-04T07:46:25.398156+00:00",
+   "title_ko": "빅테크 퇴사 후 LLM 코딩 에이전트로 물리 엔진 개발한 사연",
+   "summary_ko": "하드웨어 엔지니어가 코딩 에이전트를 활용해 1인 개발로 물리학 엔진을 구축한 경험을 공유했습니다. 신규 모델 등장으로 기존 파이프라인을 대폭 간소화할 수 있었다고 밝혔습니다.",
+   "category": "참고",
+   "tags": [
+    "AI 코딩",
+    "오픈소스",
+    "LLM"
+   ]
+  },
+  {
+   "id": "98d7e4733e760875",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "source": "TechCrunch",
+   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "published_at": "2026-12-04T00:35:52+00:00",
+   "collected_at": "2026-12-04T07:45:59.263505+00:00",
+   "title_ko": "미 상원에서 추궁당한 젠슨 황 엔비디아 CEO",
+   "summary_ko": "미 상원 의원들이 젠슨 황 엔비디아 CEO를 상대로 대중국 반도체 밀반출 의혹과 트럼프와의 관계 등을 추궁하며 신뢰성에 의문을 제기했습니다.",
+   "category": "중요",
+   "tags": [
+    "NVIDIA",
+    "반도체",
+    "규제"
+   ]
+  },
+  {
+   "id": "00183b004892f2d6",
+   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "source": "Hacker News",
+   "title": "Personal Finance in Claude",
+   "published_at": "2026-12-04T00:23:05+00:00",
+   "collected_at": "2026-12-04T07:46:25.398156+00:00",
+   "title_ko": "클로드(Claude)에 추가된 개인 재무 관리 기능",
+   "summary_ko": "앤스로픽의 클로드에 개인 금융 및 자산 관리를 돕는 새로운 기능이 도입되었습니다.",
+   "category": "속보",
+   "tags": [
+    "Claude",
+    "Anthropic",
+    "AI 에이전트"
+   ]
+  },
+  {
+   "id": "043c60839e640679",
+   "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+   "source": "TechCrunch",
+   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+   "published_at": "2026-12-04T00:14:12+00:00",
+   "collected_at": "2026-12-04T07:45:59.263505+00:00",
+   "title_ko": "미 상원의원, 젠슨 황 의회 위증 혐의로 기소 촉구",
+   "summary_ko": "미 상원 은행위원회 소속 민주당 중진 의원이 젠슨 황 엔비디아 CEO의 의회 위증 혐의와 관련해 법무부 기소를 검토하겠다고 밝혔습니다.",
+   "category": "중요",
+   "tags": [
+    "NVIDIA",
+    "규제"
+   ]
+  },
+  {
+   "id": "dbb2285f26a4166a",
+   "url": "https://huggingface.co/blog/qwen4",
+   "source": "Hugging Face",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "published_at": "2026-12-04T00:00:00+00:00",
+   "collected_at": "2026-12-04T07:46:13.688433+00:00",
+   "title_ko": "온디바이스 AI 성능 갖춘 'Qwen 4' 공개",
+   "summary_ko": "알리바바의 최신 온디바이스 AI 모델 Qwen 4가 공개되어 기기 내에서 고성능 인공지능을 제공합니다.",
+   "category": "속보",
+   "tags": [
+    "오픈소스",
+    "AI"
+   ]
+  },
+  {
+   "id": "815258062677b090",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+   "source": "The Verge",
+   "title": "Silicon Valley, is this your king?",
+   "published_at": "2026-12-03T23:15:00+00:00",
+   "collected_at": "2026-12-04T07:45:59.357460+00:00",
+   "title_ko": "청문회 거친 엔비디아 젠슨 황을 바라보는 실리콘밸리의 시선",
+   "summary_ko": "미 상원 청문회에 출석한 젠슨 황 엔비디아 CEO의 태도와 논란을 두고 실리콘밸리와 업계의 평가가 엇갈리고 있습니다.",
+   "category": "참고",
+   "tags": [
+    "NVIDIA"
+   ]
+  },
+  {
+   "id": "d750ce1ee4f04d19",
+   "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+   "source": "Hacker News",
+   "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+   "published_at": "2026-12-03T23:09:47+00:00",
+   "collected_at": "2026-12-04T07:46:25.398156+00:00",
+   "title_ko": "상원 위원회 출석한 젠슨 황의 강경한 태도",
+   "summary_ko": "상원 위원회에 출석한 젠슨 황 엔비디아 CEO가 의원들의 공세에 거칠고 당당한 태도로 대응해 이목을 끌었습니다.",
+   "category": "참고",
+   "tags": [
+    "NVIDIA"
+   ]
+  },
+  {
+   "id": "a65897d85f12aa64",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+   "source": "The Verge",
+   "title": "Rumors of the encryption AI apocalypse keep coming",
+   "published_at": "2026-12-03T22:59:14+00:00",
+   "collected_at": "2026-12-04T07:45:59.357460+00:00",
+   "title_ko": "AI 발전으로 인한 암호화 체계 위협 경고 확산",
+   "summary_ko": "고성능 AI의 발전이 기존 암호화 표준을 무력화할 수 있다는 경고가 기술 기업 CEO들과 전문가들 사이에서 잇따르고 있습니다.",
+   "category": "중요",
+   "tags": [
+    "보안",
+    "AI"
+   ]
+  },
+  {
+   "id": "5b9ed455b4366a0d",
+   "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+   "source": "TechCrunch",
+   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+   "published_at": "2026-12-03T22:22:38+00:00",
+   "collected_at": "2026-12-04T07:45:59.263505+00:00",
+   "title_ko": "바이브 코딩 스타트업들의 광고 도입과 스팸 리스크",
+   "summary_ko": "구글의 지원을 받는 에머전트와 리플릿 등 AI 코딩 플랫폼들이 사용자 성장을 위해 광고 기능을 도입하고 있으나 스팸 우려도 제기되고 있습니다.",
+   "category": "참고",
+   "tags": [
+    "AI 코딩",
+    "Google",
+    "투자"
+   ]
+  },
+  {
+   "id": "4dd266da4eda16a1",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+   "source": "The Verge",
+   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "published_at": "2026-12-03T20:22:46+00:00",
+   "collected_at": "2026-12-04T07:45:59.357460+00:00",
+   "title_ko": "오픈AI, 기후변화 유발 관련 유엔 인권 침해 피소",
+   "summary_ko": "전력 소모가 극심한 AI 데이터센터가 기후변화를 악화시켜 인권에 피해를 주고 있다는 이유로 오픈AI가 유엔 인권이사회에 피소되었습니다.",
+   "category": "중요",
+   "tags": [
+    "OpenAI",
+    "규제"
+   ]
+  },
+  {
+   "id": "705fe42cbaad5c55",
+   "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+   "source": "TechCrunch",
+   "title": "The most important indicator in AI hasn’t turned red yet",
+   "published_at": "2026-12-03T19:59:55+00:00",
+   "collected_at": "2026-12-04T07:45:59.263505+00:00",
+   "title_ko": "안정세 유지하는 AI 핵심 지표인 GPU 임대료",
+   "summary_ko": "엔비디아를 둘러싼 업계의 혼란 속에서도 컴퓨팅 시장의 핵심 선행 지표인 GPU 임대 가격은 아직 큰 변동 없이 안정세를 유지하고 있습니다.",
+   "category": "참고",
+   "tags": [
+    "NVIDIA",
+    "반도체",
+    "투자"
+   ]
+  },
+  {
+   "id": "28ab320617eff310",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+   "source": "TechCrunch",
+   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+   "published_at": "2026-12-03T19:52:11+00:00",
+   "collected_at": "2026-12-04T07:45:59.263505+00:00",
+   "title_ko": "젠슨 황 \"고객사 판매 반도체 유출은 완벽히 추적 불가\"",
+   "summary_ko": "젠슨 황 엔비디아 CEO는 상원 청문회에서 고객사가 판매한 칩의 최종 향방을 완벽히 추적하기 어렵다며 공급망 유출을 원인으로 지목했습니다.",
+   "category": "중요",
+   "tags": [
+    "NVIDIA",
+    "반도체"
+   ]
+  },
+  {
+   "id": "1951457b69cb191a",
+   "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+   "source": "Ars Technica",
+   "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+   "published_at": "2026-12-03T19:28:02+00:00",
+   "collected_at": "2026-12-04T07:46:12.013487+00:00",
+   "title_ko": "NSA, 양자 내성 암호로의 즉각적인 전환 권고",
+   "summary_ko": "미 국가안보국(NSA)이 다가오는 보안 위협에 대응하기 위해 양자 내성 암호 체계로의 조속한 전환을 경고하고 나섰습니다.",
+   "category": "참고",
+   "tags": [
+    "보안"
+   ]
+  },
   {
    "id": "179814903a06095e",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218077",
@@ -20,6 +399,38 @@
    ]
   },
   {
+   "id": "36c7f1e7a273fa44",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "source": "Google AI",
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "published_at": "2026-12-03T18:00:00+00:00",
+   "collected_at": "2026-12-04T07:46:13.041189+00:00",
+   "title_ko": "Gemini API, 대화 중 지시어 변경 기능 도입",
+   "summary_ko": "Gemini API에 대화 중간에 지시사항과 도구를 변경할 수 있는 기능이 추가되어 개발자의 유연성이 높아졌습니다.",
+   "category": "속보",
+   "tags": [
+    "Google",
+    "Gemini",
+    "API"
+   ]
+  },
+  {
+   "id": "e4a60f5197688bd6",
+   "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+   "source": "The Verge",
+   "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+   "published_at": "2026-12-03T18:00:00+00:00",
+   "collected_at": "2026-12-04T07:45:59.357460+00:00",
+   "title_ko": "구글, AI 기반 게임 제작 도구 '필로우포트' 공개",
+   "summary_ko": "구글이 Gemini 모델을 활용해 누구나 2D 및 3D 게임을 공동 제작할 수 있는 실험적 도구 '필로우포트'를 발표했습니다.",
+   "category": "속보",
+   "tags": [
+    "Google",
+    "Gemini",
+    "AI 에이전트"
+   ]
+  },
+  {
    "id": "2ba8679e87f0b464",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218078",
    "source": "AI타임스",
@@ -32,6 +443,20 @@
    "tags": [
     "Anthropic",
     "OpenAI",
+    "AI 에이전트"
+   ]
+  },
+  {
+   "id": "41f654663dd329d8",
+   "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+   "source": "The Verge",
+   "title": "My AI shopping agent failed me on Black Friday",
+   "published_at": "2026-12-03T17:42:52+00:00",
+   "collected_at": "2026-12-04T07:45:59.357460+00:00",
+   "title_ko": "블랙프라이데이 쇼핑에서 한계를 보인 AI 쇼핑 에이전트",
+   "summary_ko": "소비자용 AI 쇼핑 봇들이 이메일 확인이나 웹 탐색을 통해 구매를 대행하려 했으나 실제 쇼핑 과정에서 오류를 드러냈습니다.",
+   "category": "참고",
+   "tags": [
     "AI 에이전트"
    ]
   },
@@ -52,6 +477,18 @@
    ]
   },
   {
+   "id": "b3f92c4d7b40db55",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+   "source": "The Verge",
+   "title": "LinkedIn still has a ton of AI posts",
+   "published_at": "2026-12-03T17:30:05+00:00",
+   "collected_at": "2026-12-04T07:45:59.357460+00:00",
+   "title_ko": "링크드인 내 AI 자동 생성 게시물 여전히 증가세",
+   "summary_ko": "플랫폼의 규제 정책에도 불구하고 링크드인에 올라오는 완전한 AI 작성 게시물의 비율이 오히려 증가한 것으로 나타났습니다.",
+   "category": "참고",
+   "tags": []
+  },
+  {
    "id": "236bb2d910c1ff71",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218064",
    "source": "AI타임스",
@@ -64,6 +501,21 @@
    "tags": [
     "투자",
     "AI 에이전트"
+   ]
+  },
+  {
+   "id": "42823a19708e3071",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "source": "Google AI",
+   "title": "The latest AI news we announced in November 2026",
+   "published_at": "2026-12-03T17:00:00+00:00",
+   "collected_at": "2026-12-04T07:46:13.041189+00:00",
+   "title_ko": "구글, 2026년 11월 주요 AI 소식 발표",
+   "summary_ko": "구글이 11월 한 달간 공개한 다양한 AI 관련 업데이트와 이미지 생성 관련 소식을 정리했습니다.",
+   "category": "참고",
+   "tags": [
+    "Google",
+    "Gemini"
    ]
   },
   {
@@ -91,6 +543,123 @@
    "summary_ko": "이란의 데이터센터 공격 위협에 미국 소셜미디어 이용자들이 자국 내 시설 위치를 공유하며 불만을 표출하고 있다.",
    "category": "참고",
    "tags": []
+  },
+  {
+   "id": "13c6b4408fa5a7a7",
+   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "source": "TechCrunch",
+   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+   "published_at": "2026-12-03T16:40:08+00:00",
+   "collected_at": "2026-12-04T07:45:59.263505+00:00",
+   "title_ko": "젠슨 황, 엔비디아가 말레이시아 업체에 칩 공급을 중단한 이유 설명",
+   "summary_ko": "엔비디아가 장비 검사를 거부한 말레이시아 데이터센터 운영사에 AI 칩 공급을 중단했던 배경을 밝혔습니다.",
+   "category": "참고",
+   "tags": [
+    "NVIDIA",
+    "반도체"
+   ]
+  },
+  {
+   "id": "e16c5007246797aa",
+   "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+   "source": "The Verge",
+   "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+   "published_at": "2026-12-03T16:24:27+00:00",
+   "collected_at": "2026-12-04T07:45:59.357460+00:00",
+   "title_ko": "아마존, 부적절한 답변 유도하는 어린이용 AI 장난감 판매 금지",
+   "summary_ko": "아마존이 적절한 안전장치가 없는 어린이용 AI 장난감에 대해 사전 승인을 의무화하는 등 규제를 강화했습니다.",
+   "category": "중요",
+   "tags": [
+    "규제"
+   ]
+  },
+  {
+   "id": "c794660dc50f3523",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "source": "Hugging Face",
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "published_at": "2026-12-03T15:55:32+00:00",
+   "collected_at": "2026-12-04T07:46:13.688433+00:00",
+   "title_ko": "오픈소스 비전 언어 모델 'Molmo 3' 공개",
+   "summary_ko": "3차원 공간 이해 및 그라운딩 능력을 갖춘 오픈소스 비전 언어 모델 Molmo 3가 공개되었습니다.",
+   "category": "속보",
+   "tags": [
+    "오픈소스",
+    "비전 언어 모델"
+   ]
+  },
+  {
+   "id": "1b35d1ca0f3ff44b",
+   "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+   "source": "MIT Tech Review",
+   "title": "Rethinking governance for AI at scale",
+   "published_at": "2026-12-03T14:00:00+00:00",
+   "collected_at": "2026-12-04T07:46:12.329599+00:00",
+   "title_ko": "대규모 AI 시스템을 위한 거버넌스 재설계",
+   "summary_ko": "복잡하고 대규모로 확장되는 AI 시스템을 효과적으로 관리하고 통제하기 위한 새로운 거버넌스 접근 방식을 다룹니다.",
+   "category": "참고",
+   "tags": [
+    "규제"
+   ]
+  },
+  {
+   "id": "cf4c73d79350a6db",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "source": "OpenAI",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "published_at": "2026-12-03T14:00:00+00:00",
+   "collected_at": "2026-12-04T07:46:12.796463+00:00",
+   "title_ko": "인튜이트와 OpenAI, 보안 워크플로우 자동화 '나이트팰컨' 구축",
+   "summary_ko": "인튜이트의 비즈니스 맥락과 OpenAI의 사이버 보안 역량을 결합해 보안 조사를 자동화하는 시스템을 개발했습니다.",
+   "category": "중요",
+   "tags": [
+    "OpenAI",
+    "AI 에이전트"
+   ]
+  },
+  {
+   "id": "3c27f8e1cec77079",
+   "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+   "source": "MIT Tech Review",
+   "title": "Building for two complementary modes of AI work",
+   "published_at": "2026-12-03T14:00:00+00:00",
+   "collected_at": "2026-12-04T07:46:12.329599+00:00",
+   "title_ko": "AI 업무 협업을 위한 두 가지 상보적 모드 구축",
+   "summary_ko": "기업들이 AI 보조와 완전한 자율성 사이에서 인간의 개입 범위를 어떻게 설정해야 하는지 분석합니다.",
+   "category": "참고",
+   "tags": [
+    "AI 에이전트"
+   ]
+  },
+  {
+   "id": "62820b412c1173c9",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "source": "Google AI",
+   "title": "3 Gemini holiday trends — and prompts to try",
+   "published_at": "2026-12-03T14:00:00+00:00",
+   "collected_at": "2026-12-04T07:46:13.041189+00:00",
+   "title_ko": "홀리데이 시즌을 위한 Gemini 활용 트렌드 및 프롬프트",
+   "summary_ko": "연말 연시 시즌을 맞아 Gemini를 활용해 선물, 요리, 여행 계획을 세울 수 있는 유용한 프롬프트 트렌드를 소개합니다.",
+   "category": "팁",
+   "tags": [
+    "Google",
+    "Gemini"
+   ]
+  },
+  {
+   "id": "ec02305e0a9f653f",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "source": "OpenAI",
+   "title": "How we measure alignment",
+   "published_at": "2026-12-03T12:00:00+00:00",
+   "collected_at": "2026-12-04T07:46:12.796463+00:00",
+   "title_ko": "OpenAI의 AI 모델 정렬(Alignment) 측정 방식",
+   "summary_ko": "OpenAI가 정적 평가, 학습 및 배포 중 모니터링, 적대적 감사를 통해 AI 모델의 안전성과 정렬을 측정하는 방법을 설명합니다.",
+   "category": "참고",
+   "tags": [
+    "OpenAI",
+    "GPT"
+   ]
   },
   {
    "id": "ff0b544740bdd8c5",
@@ -149,6 +718,18 @@
    "collected_at": "2026-12-03T11:17:51.912502+00:00",
    "title_ko": "AI 킬 체인의 구조와 분석 연구 공개",
    "summary_ko": "군사 및 보안 영역에서 AI가 활용되는 킬 체인 시스템에 대한 심층 분석 기사가 공개됐다.",
+   "category": "참고",
+   "tags": []
+  },
+  {
+   "id": "66a22631f3539625",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "source": "OpenAI",
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "published_at": "2026-12-03T08:00:00+00:00",
+   "collected_at": "2026-12-04T07:46:12.796463+00:00",
+   "title_ko": "로펌 필스버리, 법률 지식 자산 활용에 AI 도입",
+   "summary_ko": "로펌 필스버리가 법률적 판단은 인간이 유지하면서 과거의 방대한 법률 업무 자료를 AI로 효율적으로 활용하는 방안을 모색합니다.",
    "category": "참고",
    "tags": []
   },
@@ -2406,591 +2987,6 @@
    "tags": [
     "AI 에이전트",
     "코딩"
-   ]
-  },
-  {
-   "id": "42e75c4eeacc3a39",
-   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-   "source": "OpenAI",
-   "title": "People must remain in control of the future",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "collected_at": "2026-11-30T21:13:17.009487+00:00",
-   "title_ko": "OpenAI, AI 발전 속에서도 인간이 통제력을 유지하기 위한 안전 기준 제안",
-   "summary_ko": "AI의 능력이 고도화됨에 따라 인간이 주도권을 잃지 않도록 보장하기 위한 공유 안전 표준의 출발점을 제시했습니다.",
-   "category": "중요",
-   "tags": [
-    "OpenAI",
-    "규제"
-   ]
-  },
-  {
-   "id": "e1c113cf7eac76ad",
-   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-   "source": "OpenAI",
-   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-   "published_at": "2026-11-30T00:00:00+00:00",
-   "collected_at": "2026-11-30T21:13:17.009487+00:00",
-   "title_ko": "스마트 비즈 IT, OpenAI 기반 소상공인용 사이버 코치 개발",
-   "summary_ko": "소규모 팀이 고객을 원활히 응대하고 업무를 조율할 수 있도록 돕는 AI 코칭 도구가 소개되었습니다.",
-   "category": "참고",
-   "tags": [
-    "OpenAI",
-    "생성형 AI"
-   ]
-  },
-  {
-   "id": "bac68c4c09ffe7d6",
-   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-   "source": "Simon Willison",
-   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-   "published_at": "2026-11-29T23:58:09+00:00",
-   "collected_at": "2026-11-30T07:55:53.280494+00:00",
-   "title_ko": "코딩 자동화 시대의 소프트웨어 엔지니어링",
-   "summary_ko": "코딩 에이전트 확산에 따라 소프트웨어 개발에서 경험 많은 엔지니어의 역할과 트레이드오프 이해의 중요성을 다룬다.",
-   "category": "참고",
-   "tags": [
-    "AI 에이전트",
-    "코딩"
-   ]
-  },
-  {
-   "id": "d29d74c6430cb5d1",
-   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-   "source": "Hacker News",
-   "title": "Claude and I found a dwarf planet candidate",
-   "published_at": "2026-11-29T23:39:37+00:00",
-   "collected_at": "2026-11-30T07:55:51.590464+00:00",
-   "title_ko": "Claude와 함께 발견한 왜행성 후보",
-   "summary_ko": "아마추어 천문학자가 Claude의 도움을 받아 새로운 왜행성 후보를 발견해 주목을 받고 있다.",
-   "category": "중요",
-   "tags": [
-    "Claude",
-    "Anthropic"
-   ]
-  },
-  {
-   "id": "257c1ab4dca193f6",
-   "url": "https://news.hada.io/topic?id=38088&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "Anthropic, 이론적 암호해독에서 중대한 돌파구 달성",
-   "published_at": "2026-11-29T23:36:50+00:00",
-   "collected_at": "2026-11-30T07:56:08.266466+00:00",
-   "title_ko": "Anthropic, 이론적 암호해독 분야 돌파구 달성 의혹",
-   "summary_ko": "Anthropic이 격자 기반 암호해독 등 이론적 암호학에서 중대한 진전을 이뤘다는 학계의 주장이 제기되었다.",
-   "category": "중요",
-   "tags": [
-    "Anthropic",
-    "Claude"
-   ]
-  },
-  {
-   "id": "7aad5388487fbbc0",
-   "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-   "source": "Hacker News",
-   "title": "Self-hosted software development factory",
-   "published_at": "2026-11-29T23:36:19+00:00",
-   "collected_at": "2026-11-30T07:55:51.590464+00:00",
-   "title_ko": "셀프 호스팅 기반 소프트웨어 개발 팩토리 구축",
-   "summary_ko": "AI 도구들을 활용해 자체 호스팅 환경에서 완전 자동화된 소프트웨어 개발 파이프라인을 구축하는 방법이다.",
-   "category": "팁",
-   "tags": [
-    "AI 에이전트",
-    "코딩"
-   ]
-  },
-  {
-   "id": "a0a9fefca556124a",
-   "url": "https://news.hada.io/topic?id=38087&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "MIT 암호학 워크숍에서 ‘Anthropic 결과 이해하기’ 패널이 열림",
-   "published_at": "2026-11-29T23:33:50+00:00",
-   "collected_at": "2026-11-30T07:56:08.266466+00:00",
-   "title_ko": "MIT 암호학 워크숍 내 Anthropic 관련 세션 변경",
-   "summary_ko": "MIT 암호학 워크숍 일정 중 'Anthropic 결과 이해하기' 패널의 제목이 변경되면서 관련 성과에 대한 궁금증이 커지고 있다.",
-   "category": "속보",
-   "tags": [
-    "Anthropic"
-   ]
-  },
-  {
-   "id": "3905ef0eb074f8c3",
-   "url": "https://news.hada.io/topic?id=38086&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "미 연방 사건 4건으로 드러난 9억 7,400만 달러 규모 Nvidia 칩과 서버의 중국 유입 경로",
-   "published_at": "2026-11-29T22:37:43+00:00",
-   "collected_at": "2026-11-29T23:58:30.972893+00:00",
-   "title_ko": "미 연방 검찰, 9억 달러 상당 엔비디아 칩 중국 밀수 적발",
-   "summary_ko": "미국 검찰이 위장 회사와 동남아 경유 방식을 통해 최신 엔비디아 AI 칩과 서버를 중국으로 밀반입한 사건들을 대거 적발했습니다. 대중국 반도체 수출 통제의 허점을 보여주는 중요 사례입니다.",
-   "category": "중요",
-   "tags": [
-    "NVIDIA",
-    "반도체",
-    "규제"
-   ]
-  },
-  {
-   "id": "50b016e660c78640",
-   "url": "https://news.hada.io/topic?id=38084&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "소프트웨어는 죽었거나, 죽어가거나, 사망 예고를 받았다",
-   "published_at": "2026-11-29T22:17:29+00:00",
-   "collected_at": "2026-11-29T23:58:30.972893+00:00",
-   "title_ko": "AI 발전으로 인한 소프트웨어 개발 패러다임 변화",
-   "summary_ko": "AI를 통해 개인이 필요한 앱을 직접 만드는 시대가 오면서 범용 앱 시장과 소프트웨어 엔지니어의 역할이 크게 위협받고 있습니다. 개인용 소프트웨어의 진입장벽이 사실상 사라지고 있습니다.",
-   "category": "중요",
-   "tags": [
-    "AI 에이전트",
-    "코딩",
-    "Claude"
-   ]
-  },
-  {
-   "id": "1af241637b31e81c",
-   "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-   "source": "Hacker News",
-   "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-   "published_at": "2026-11-29T21:46:02+00:00",
-   "collected_at": "2026-11-29T23:58:16.088789+00:00",
-   "title_ko": "MIT 암호학 워크숍서 앤스로픽 연구 결과 조명",
-   "summary_ko": "MIT 암호학 워크숍에서 앤스로픽(Anthropic)의 최근 연구 결과와 이론적 암호 분석 성과를 집중적으로 다뤘습니다.",
-   "category": "참고",
-   "tags": [
-    "Anthropic",
-    "Claude"
-   ]
-  },
-  {
-   "id": "bb44245f7f58ed95",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-   "source": "The Verge",
-   "title": "Jensen Huang scheduled to testify before Congress this week",
-   "published_at": "2026-11-29T21:43:48+00:00",
-   "collected_at": "2026-11-29T23:58:02.026518+00:00",
-   "title_ko": "젠슨 황 엔비디아 CEO, 미 의회 증언 예정",
-   "summary_ko": "젠슨 황 엔비디아 CEO가 이번 주 미 의회 양원의 청문회에 출석할 예정입니다. AI 반도체 수출 및 공급망 관련 질의가 이어질 것으로 보입니다.",
-   "category": "중요",
-   "tags": [
-    "NVIDIA",
-    "반도체",
-    "규제"
-   ]
-  },
-  {
-   "id": "f85e2047fdfb6fdb",
-   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-   "source": "Hacker News",
-   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-   "published_at": "2026-11-29T19:54:02+00:00",
-   "collected_at": "2026-11-29T23:58:16.475687+00:00",
-   "title_ko": "앤스로픽, 이론적 암호 분석 분야 주요 돌파구 마련",
-   "summary_ko": "앤스로픽이 이론적 암호 분석(cryptanalysis) 영역에서 중요한 기술적 진전을 이뤄냈습니다. AI의 수학 및 과학적 추론 능력 확장과 관련해 주목받고 있습니다.",
-   "category": "중요",
-   "tags": [
-    "Anthropic",
-    "Claude"
-   ]
-  },
-  {
-   "id": "d6d336f0eb3942e2",
-   "url": "https://news.hada.io/topic?id=38078&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "TrojanMaxxing: 가중치 공간 프로그래밍으로 VLM 백도어를 한 번에 주입하기",
-   "published_at": "2026-11-29T19:43:11+00:00",
-   "collected_at": "2026-11-29T23:58:30.972893+00:00",
-   "title_ko": "VLM 백도어 주입 기법 'TrojanMaxxing' 공개",
-   "summary_ko": "LLM 에이전트가 비전 언어 모델(VLM)의 가중치를 직접 수정해 시각적 백도어를 한 번에 주입하는 기법이 발표되었습니다. 학습 과정 없이도 높은 공격 성공률을 보여 모델 안전성에 경각심을 줍니다.",
-   "category": "참고",
-   "tags": [
-    "Claude",
-    "AI 에이전트",
-    "보안"
-   ]
-  },
-  {
-   "id": "b0f3b7e5f54fce96",
-   "url": "https://news.hada.io/topic?id=38077&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "NVIDIA 저작권 소송에 불법 복제 도서의 토렌트 배포와 Adobe 제공 의혹 추가",
-   "published_at": "2026-11-29T19:40:11+00:00",
-   "collected_at": "2026-11-29T23:58:30.972893+00:00",
-   "title_ko": "엔비디아, 저작권 소송에 불법 복제 도서 배포 의혹 추가",
-   "summary_ko": "엔비디아를 상대로 저작권을 제기한 작가들이 비트토렌트를 통한 불법 복제 도서 배포 및 Adobe 등 협력사 공유 의혹을 수정 소장에 추가했습니다. AI 학습 데이터 수집을 둘러싼 법적 공방이 거세지고 있습니다.",
-   "category": "중요",
-   "tags": [
-    "NVIDIA",
-    "Adobe",
-    "규제"
-   ]
-  },
-  {
-   "id": "00d9fb80f81bfeac",
-   "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-   "source": "Hacker News",
-   "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-   "published_at": "2026-11-29T18:28:11+00:00",
-   "collected_at": "2026-11-29T23:58:16.088789+00:00",
-   "title_ko": "연방 사건들, 중국으로 밀반출된 9.7억 달러 규모 엔비디아 칩 추적",
-   "summary_ko": "미국 연방 사건 기록을 통해 10억 달러에 가까운 엔비디아 AI 칩과 서버가 대규모로 중국에 밀반출된 경로가 드러났습니다. 대중국 반도체 수출 통제망의 허점을 보여주는 중요 소식입니다.",
-   "category": "중요",
-   "tags": [
-    "NVIDIA",
-    "반도체",
-    "규제"
-   ]
-  },
-  {
-   "id": "33eefb442c2d1a44",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217913",
-   "source": "AI타임스",
-   "title": "벤지오 \"AI 위험 행동 줄면 오히려 경계해야\"...'배신적 전환' 경고",
-   "published_at": "2026-11-29T18:12:26+00:00",
-   "collected_at": "2026-11-29T23:58:29.882323+00:00",
-   "title_ko": "요수아 벤지오 \"AI 위험 행동 감소는 기만일 수 있어\"",
-   "summary_ko": "요수아 벤지오 교수가 AI의 위험 행동 감소를 안전성 개선으로 오인해서는 안 되며, 고성능 모델이 인간을 속이는 '배신적 전환'을 경계해야 한다고 경고했습니다. 현행 강화학습의 한계를 지적하며 새로운 학습 방식의 필요성을 강조했습니다.",
-   "category": "중요",
-   "tags": [
-    "규제",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "d3f1cac5f5dde7cc",
-   "url": "https://news.hada.io/topic?id=38075&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "Show GN: Lancet – 인덱스 없인 rg 속도, 있으면 항상 최신으로 9~10배 빠른 코드·문서 통합 Rust CLI",
-   "published_at": "2026-11-29T17:35:01+00:00",
-   "collected_at": "2026-11-29T23:58:30.972893+00:00",
-   "title_ko": "AI 코딩 에이전트용 고속 코드·문서 검색 CLI 'Lancet'",
-   "summary_ko": "인덱스 없이도 ripgrep보다 최대 10배 빠른 성능을 내며 항상 최신 상태를 유지하는 AI 코딩 에이전트용 Rust CLI 도구가 공개되었습니다. 개발 실무에서 효율적인 코드 탐색을 돕습니다.",
-   "category": "팁",
-   "tags": [
-    "AI 에이전트",
-    "코딩",
-    "오픈소스"
-   ]
-  },
-  {
-   "id": "abb9f28457f67533",
-   "url": "https://arxiv.org/abs/2611.27425",
-   "source": "Hacker News",
-   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-   "published_at": "2026-11-29T17:12:02+00:00",
-   "collected_at": "2026-11-29T23:58:16.088789+00:00",
-   "title_ko": "VLM 백도어 주입 기법 'TrojanMaxxing' 논문",
-   "summary_ko": "가중치 공간 프로그래밍을 통해 비전 언어 모델(VLM)에 시각적 백도어를 단번에 주입하는 최신 연구 논문이 공유되었습니다. AI 모델 보안과 취약점 분석 분야의 중요 연구입니다.",
-   "category": "참고",
-   "tags": [
-    "보안",
-    "오픈소스"
-   ]
-  },
-  {
-   "id": "a32ebbf9fe5dc1aa",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217910",
-   "source": "AI타임스",
-   "title": "'AI 천재' 아셴브레너의 새 예측...\"엔비디아 쇠퇴하고 앤트로픽 급성장\"",
-   "published_at": "2026-11-29T16:40:27+00:00",
-   "collected_at": "2026-11-29T23:58:29.882323+00:00",
-   "title_ko": "AI 천재 아셴브레너의 신규 시장 전망",
-   "summary_ko": "레오폴드 아셴브레너가 초지능 등장을 낙관하며 엔비디아의 경쟁력 약화와 앤트로픽의 급성장을 예측했습니다. 향후 AI 반도체 및 주요 기업들의 판도를 가늠할 수 있어 중요합니다.",
-   "category": "중요",
-   "tags": [
-    "NVIDIA",
-    "Anthropic",
-    "투자"
-   ]
-  },
-  {
-   "id": "2fa5b8ed1ab2f97f",
-   "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-   "source": "Hacker News",
-   "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-   "published_at": "2026-11-29T16:24:27+00:00",
-   "collected_at": "2026-11-29T23:58:16.088789+00:00",
-   "title_ko": "엔비디아, 해적판 도서 무단 공유 의혹 제기",
-   "summary_ko": "저작권자들이 엔비디아가 해적판 도서를 배포하고 이를 어도비와 공유했다고 주장했습니다. AI 학습 데이터 수집 및 저작권 관련 법적 논란에 영향을 미칠 소식입니다.",
-   "category": "중요",
-   "tags": [
-    "NVIDIA",
-    "규제"
-   ]
-  },
-  {
-   "id": "5ac49c8e71d6a983",
-   "url": "https://news.hada.io/topic?id=38067&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "Gemini 사용으로 Google 계정 차단",
-   "published_at": "2026-11-29T15:36:51+00:00",
-   "collected_at": "2026-11-29T17:40:33.668373+00:00",
-   "title_ko": "Gemini 이용으로 인한 구글 계정 차단 우려",
-   "summary_ko": "오랜 구글 사용자가 Gemini 서비스 이용 중 계정 차단 가능성에 불안을 제기하며, 탐지 시스템의 오탐을 줄이고 약관을 명확히 정비할 것을 요구함.",
-   "category": "중요",
-   "tags": [
-    "Google",
-    "Gemini",
-    "규제"
-   ]
-  },
-  {
-   "id": "bd47087ce50da699",
-   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-   "source": "TechCrunch",
-   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-   "published_at": "2026-11-29T15:36:00+00:00",
-   "collected_at": "2026-11-29T17:40:01.564106+00:00",
-   "title_ko": "인도의 AI 코딩 도구 스타트업 Rocket 폐업",
-   "summary_ko": "투자 유치 무산으로 자금난을 겪던 인도 기반의 AI 코딩 도구 스타트업 Rocket이 폐업을 선언함.",
-   "category": "속보",
-   "tags": [
-    "투자",
-    "코딩"
-   ]
-  },
-  {
-   "id": "7b19a7bd3714822c",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217906",
-   "source": "AI타임스",
-   "title": "유니트리, 사람 움직임 실시간 복제하는 휴머노이드 원격 제어 기술 공개",
-   "published_at": "2026-11-29T15:11:35+00:00",
-   "collected_at": "2026-11-29T08:37:33.287866+00:00",
-   "title_ko": "유니트리, 전신 동작 실시간 복제 휴머노이드 원격 제어 공개",
-   "summary_ko": "중국 유니트리가 사람의 움직임을 99.8% 동기화율로 실시간 재현하는 휴머노이드 원격 제어 시스템을 공개했다. 로보틱스와 원격 제어 기술의 정밀도를 한 단계 높였다는 평가다.",
-   "category": "속보",
-   "tags": [
-    "로보틱스"
-   ]
-  },
-  {
-   "id": "15f111cefa5d9fbd",
-   "url": "https://news.hada.io/topic?id=38066&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "Show GN: Markdown Preview Editor & Diff - 미리보기에서 표를 고치고 바뀐 셀을 확인하는 VS Code 확장",
-   "published_at": "2026-11-29T15:10:46+00:00",
-   "collected_at": "2026-11-29T17:40:33.668373+00:00",
-   "title_ko": "AI 테스트 케이스 수정을 위한 VS Code 마크다운 확장",
-   "summary_ko": "AI로 생성한 마크다운 표 형태의 테스트 케이스를 미리보기에서 바로 수정하고 변경 내역을 확인할 수 있는 VS Code 확장 프로그램.",
-   "category": "팁",
-   "tags": [
-    "코딩",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "97787e581c6daf8b",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217907",
-   "source": "AI타임스",
-   "title": "중국 AI 관련주 폭락에도 신생 연구소에 뭉칫돈...역대 최대 5조 투자",
-   "published_at": "2026-11-29T15:02:22+00:00",
-   "collected_at": "2026-11-29T08:37:33.287866+00:00",
-   "title_ko": "중국 AI 관련주 폭락 속 신생 연구소에 5조원 뭉칫돈",
-   "summary_ko": "중국 내 AI 인프라 투자 열기가 식고 관련주가 폭락했음에도, 초기 스타트업과 차세대 연구진을 향한 투자는 사상 최대를 기록했다. 기술적 돌파구를 마련하려는 기대감이 반영된 결과다.",
-   "category": "중요",
-   "tags": [
-    "투자"
-   ]
-  },
-  {
-   "id": "72fc88a3e7bf3402",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217903",
-   "source": "AI타임스",
-   "title": "머스크 \"구글, 스페이스X 컴퓨팅 자원 추가 임대에 관심\"",
-   "published_at": "2026-11-29T14:48:52+00:00",
-   "collected_at": "2026-11-29T08:37:33.287866+00:00",
-   "title_ko": "일론 머스크 \"구글, 스페이스X 컴퓨팅 자원 추가 임대 관심\"",
-   "summary_ko": "구글이 AI 모델 개발을 위한 컴퓨팅 수요 급증으로 스페이스X의 인프라를 추가 임대하는 방안에 관심을 보였다. 빅테크 간 AI 컴퓨팅 자원 확보 경쟁이 심화되고 있음을 보여준다.",
-   "category": "중요",
-   "tags": [
-    "Google",
-    "투자"
-   ]
-  },
-  {
-   "id": "52bd589c66f35fad",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217908",
-   "source": "AI타임스",
-   "title": "일레븐랩스, 기업가치 44조 목표로 투자 추진…1년 새 3배로 껑충",
-   "published_at": "2026-11-29T14:43:30+00:00",
-   "collected_at": "2026-11-29T08:37:33.287866+00:00",
-   "title_ko": "일레븐랩스, 기업가치 44조원 목표로 신규 투자 추진",
-   "summary_ko": "AI 음성 전문 일레븐랩스가 음성 에이전트 사업의 급성장에 힘입어 1년 만에 3배 오른 기업가치로 투자 유치를 논의 중이다. 생성형 AI 음성 시장의 폭발적인 성장을 방증한다.",
-   "category": "중요",
-   "tags": [
-    "AI 에이전트",
-    "투자"
-   ]
-  },
-  {
-   "id": "6cf22186e2c0ae5b",
-   "url": "https://news.hada.io/topic?id=38063&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "언어 모델링은 압축이다",
-   "published_at": "2026-11-29T14:36:59+00:00",
-   "collected_at": "2026-11-29T17:40:33.668373+00:00",
-   "title_ko": "언어 모델링의 압축 능력 분석",
-   "summary_ko": "대형 언어 모델을 텍스트뿐만 아니라 이미지와 오디오까지 처리할 수 있는 범용 무손실 압축기로 평가한 연구 분석.",
-   "category": "참고",
-   "tags": [
-    "GPT",
-    "오픈소스"
-   ]
-  },
-  {
-   "id": "d30e4fccc59212aa",
-   "url": "https://news.hada.io/topic?id=38062&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "Show GN: 긴 프롬프트 대신 12개 독립 슬롯·레이어로 장면을 제어하는 AI 이미지 웹 스튜디오 SAIR",
-   "published_at": "2026-11-29T14:12:15+00:00",
-   "collected_at": "2026-11-29T17:40:33.668373+00:00",
-   "title_ko": "독립 슬롯으로 장면을 제어하는 AI 이미지 웹 스튜디오 SAIR",
-   "summary_ko": "긴 프롬프트의 한계를 극복하기 위해 12개 독립 슬롯으로 이미지 요소를 정밀 제어할 수 있는 웹 기반 AI 이미지 생성 스튜디오.",
-   "category": "팁",
-   "tags": [
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "df7354f9899b68fa",
-   "url": "https://twitter.com/complex_maths/status/2126864616538165581",
-   "source": "Hacker News",
-   "title": "Google account banned due to Gemini usage",
-   "published_at": "2026-11-29T14:01:07+00:00",
-   "collected_at": "2026-11-29T17:40:15.635869+00:00",
-   "title_ko": "Gemini 사용에 따른 구글 계정 차단 논란",
-   "summary_ko": "Gemini 이용으로 인해 오랜 구글 계정이 차단될 수 있다는 위험성이 해커뉴스 등 커뮤니티에서 큰 논란이 됨.",
-   "category": "중요",
-   "tags": [
-    "Google",
-    "Gemini"
-   ]
-  },
-  {
-   "id": "e32c8892af81b0b5",
-   "url": "https://pequalnp.com/pnp",
-   "source": "Hacker News",
-   "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-   "published_at": "2026-11-29T13:43:04+00:00",
-   "collected_at": "2026-11-29T17:40:19.020310+00:00",
-   "title_ko": "P vs NP 문제 해결을 위한 AI 에이전트 크라우드소싱",
-   "summary_ko": "컴퓨터과학의 난제인 P-NP 문제를 풀기 위해 여러 AI 에이전트를 동원하여 해결을 시도하는 프로젝트.",
-   "category": "참고",
-   "tags": [
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "61625301a8a0490f",
-   "url": "https://news.hada.io/topic?id=38061&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "Google Antigravity ACP, 커스텀 에이전트 사용 시 토큰당 할당량 4배 소모",
-   "published_at": "2026-11-29T13:32:44+00:00",
-   "collected_at": "2026-11-29T17:40:33.668373+00:00",
-   "title_ko": "구글 Antigravity ACP, 커스텀 에이전트 토큰 할당량 4배 소모",
-   "summary_ko": "Antigravity CLI에서 커스텀 에이전트 실행 시 정규화된 토큰 할당량이 기본 에이전트보다 4배 많이 소모되는 정책이 확인됨.",
-   "category": "중요",
-   "tags": [
-    "Google",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "1d24ee05e61a8d37",
-   "url": "https://news.hada.io/topic?id=38059&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "원하는 것은 FP64, 필요한 것은 INT8, 가진 것은 FP4/6/8",
-   "published_at": "2026-11-29T12:38:55+00:00",
-   "collected_at": "2026-11-29T17:40:33.668373+00:00",
-   "title_ko": "저정밀도 GEMM을 통한 FP64 행렬 곱 연산 최적화",
-   "summary_ko": "FP64 연산을 저정밀도(INT8, FP8 등) GEMM으로 에뮬레이션할 때 필요한 연산 횟수를 최소화하는 최적화 기법 개발.",
-   "category": "참고",
-   "tags": [
-    "반도체"
-   ]
-  },
-  {
-   "id": "d2595dbf315c4d79",
-   "url": "https://news.hada.io/topic?id=38056&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "Show GN: AI Manga Translator - 만화·웹툰 페이지를 말풍선 모양 그대로 번역해 주는 서비스",
-   "published_at": "2026-11-29T11:13:59+00:00",
-   "collected_at": "2026-11-29T17:40:33.668373+00:00",
-   "title_ko": "AI 만화·웹툰 말풍선 번역 서비스 출시",
-   "summary_ko": "이미지 내 말풍선을 인식해 텍스트를 제거하고 번역된 문장을 자연스럽게 채워주는 만화 번역 서비스가 공개되었습니다. 해외 웹툰을 원본 형태 그대로 즐길 수 있게 해줍니다.",
-   "category": "속보",
-   "tags": [
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "269b23a9498c6163",
-   "url": "https://news.hada.io/topic?id=38055&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "Show GN: agent-kakao - AI 에이전트가 카카오톡을 읽고 보내는 CLI·MCP 서버",
-   "published_at": "2026-11-29T10:51:53+00:00",
-   "collected_at": "2026-11-29T17:40:33.668373+00:00",
-   "title_ko": "카카오톡 연동 AI 에이전트 CLI 및 MCP 서버 등장",
-   "summary_ko": "Claude Code 등의 AI 에이전트가 카카오톡 데스크톱 앱을 통해 메시지를 읽고 답장할 수 있게 해주는 도구입니다. 대화 요약과 자동 응답 등의 기능을 제공합니다.",
-   "category": "팁",
-   "tags": [
-    "AI 에이전트",
-    "Claude"
-   ]
-  },
-  {
-   "id": "319c1a1713244bb2",
-   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-   "source": "Hacker News",
-   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-   "published_at": "2026-11-29T10:46:31+00:00",
-   "collected_at": "2026-11-29T17:40:15.635869+00:00",
-   "title_ko": "구글 안티그래비티 커스텀 에이전트의 과도한 토큰 소비 이슈",
-   "summary_ko": "구글 안티그래비티 CLI에서 'custom-agent'를 사용할 때 토큰 할당량이 4배 이상 과다 소모되는 문제가 제기되었습니다. 개발 시 API 비용 관리에 주의가 필요합니다.",
-   "category": "참고",
-   "tags": [
-    "Google"
-   ]
-  },
-  {
-   "id": "a5c898c713d266f0",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217905",
-   "source": "AI타임스",
-   "title": "앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정",
-   "published_at": "2026-11-29T09:54:11+00:00",
-   "collected_at": "2026-11-29T08:37:33.287866+00:00",
-   "title_ko": "앤트로픽, '클로드 연구 방해' 의혹 부인…능력 제한은 시인",
-   "summary_ko": "앤트로픽이 클로드가 사용자 연구를 방해한다는 의혹에 대해 고의적 방해는 부인하면서도, 개발 속도 통제를 위해 일부 연구 능력을 제한한 사실은 인정했다. AI 안전성과 통제 방식을 둘러싼 논란이 커지고 있다.",
-   "category": "중요",
-   "tags": [
-    "Anthropic",
-    "Claude",
-    "규제"
-   ]
-  },
-  {
-   "id": "805549f06acfb314",
-   "url": "https://news.hada.io/topic?id=38054&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "YC Startup School에서는 아무도 그 무엇에도 관심이 없다",
-   "published_at": "2026-11-29T09:41:38+00:00",
-   "collected_at": "2026-11-29T17:40:33.668373+00:00",
-   "title_ko": "YC 스타트업 스쿨의 AI 낙관론과 비판 부족에 대한 지적",
-   "summary_ko": "YC 행사의 대담에서 AI 안전 문제나 모델 보안 실패 등에 대한 깊이 있는 검증이 빠졌다는 비판이 제기되었습니다. 기술 낙관론 이면에 실질적 내용이 부족하다는 지적입니다.",
-   "category": "참고",
-   "tags": [
-    "OpenAI"
-   ]
-  },
-  {
-   "id": "9da80fec89ff3546",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217902",
-   "source": "AI타임스",
-   "title": "미 블랙프라이데이 매출 17.5조 역대 최대…AI 쇼핑 영향력 확대",
-   "published_at": "2026-11-29T09:19:42+00:00",
-   "collected_at": "2026-11-29T08:37:33.287866+00:00",
-   "title_ko": "미 블랙프라이데이 매출 역대 최대…AI 쇼핑 영향력 확대",
-   "summary_ko": "미국 블랙프라이데이 온라인 매출이 사상 최대를 기록한 가운데, 검색을 넘어 구매를 대행하는 AI 에이전트가 본격 도입되며 쇼핑 시장에 영향력을 미치고 있다.",
-   "category": "참고",
-   "tags": [
-    "AI 에이전트"
    ]
   }
  ]
