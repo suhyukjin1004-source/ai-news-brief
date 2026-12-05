@@ -1,5 +1,136 @@
 [
  {
+  "id": "dadb198d741aa491",
+  "url": "https://news.hada.io/topic?id=38419&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "AI 제품이 X에서 입소문을 타는 데 드는 비용, 10만 달러",
+  "published_at": "2026-12-05T13:32:01+00:00",
+  "collected_at": "2026-12-05T17:03:06.207853+00:00",
+  "title_ko": "AI 제품의 X(트위터) 입소문 마케팅 비용 급증",
+  "summary_ko": "신규 AI 제품들이 크리에이터를 활용해 X에서 입소문을 내는 마케팅 대행 서비스 비용이 최대 20만 달러까지 치솟았다.",
+  "category": "참고",
+  "tags": [
+   "투자"
+  ]
+ },
+ {
+  "id": "fde640dfb22ccd82",
+  "url": "https://github.com/openai/mcpfs",
+  "source": "Hacker News",
+  "title": "OpenAI mcpfs: MCP Filesystem Tools",
+  "published_at": "2026-12-05T13:06:08+00:00",
+  "collected_at": "2026-12-05T17:02:59.156436+00:00",
+  "title_ko": "OpenAI, MCP 파일시스템 도구 mcpfs 공개",
+  "summary_ko": "OpenAI가 모델 컨텍스트 프로토콜(MCP) 기반의 파일시스템 도구인 mcpfs를 공개했습니다. AI 에이전트의 파일 및 데이터 접근성을 높이는 데 기여할 것으로 기대됩니다.",
+  "category": "속보",
+  "tags": [
+   "OpenAI",
+   "AI 에이전트"
+  ]
+ },
+ {
+  "id": "b9b1ea4294a2947e",
+  "url": "https://news.hada.io/topic?id=38418&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "Deno의 몰락",
+  "published_at": "2026-12-05T13:02:39+00:00",
+  "collected_at": "2026-12-05T17:03:06.207853+00:00",
+  "title_ko": "Deno의 딜레마와 AI 에이전트 시대의 런타임",
+  "summary_ko": "초기 기여자가 Deno의 역사와 Node.js 호환성 확보 과정에서의 어려움을 회고했습니다. 내장 도구가 AI 코딩 에이전트에 유용했으나 생태계 확장에 한계가 있었음을 분석했습니다.",
+  "category": "참고",
+  "tags": [
+   "AI 코딩"
+  ]
+ },
+ {
+  "id": "14c4b78391b5bd03",
+  "url": "https://news.hada.io/topic?id=38417&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "허니토큰으로 AI 에이전트를 작업 범위 안에 가두기",
+  "published_at": "2026-12-05T13:00:20+00:00",
+  "collected_at": "2026-12-05T17:03:06.207853+00:00",
+  "title_ko": "허니토큰을 활용한 AI 에이전트 안전망 구축",
+  "summary_ko": "Anthropic 레드팀이 에이전트의 무단 작업을 방지하기 위해 거절 문자열 형태의 허니토큰을 제안했습니다. 프롬프트에 포함될 경우 추론을 즉시 중단시켜 보안성을 높입니다.",
+  "category": "중요",
+  "tags": [
+   "Anthropic",
+   "Claude",
+   "AI 에이전트"
+  ]
+ },
+ {
+  "id": "74427af1633b9867",
+  "url": "https://news.hada.io/topic?id=38416&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "OpenAI 행렬 곱셈 논문에 컴퓨터 과학의 또 다른 난제 해법이 숨어 있었다",
+  "published_at": "2026-12-05T12:32:21+00:00",
+  "collected_at": "2026-12-05T17:03:06.207853+00:00",
+  "title_ko": "OpenAI 행렬 곱셈 논문에서 밝혀낸 컴퓨터 과학 난제",
+  "summary_ko": "OpenAI의 행렬 곱셈 연구 논문이 회로 복잡도 이론의 오랜 난제인 초선형 하한 증명에 기여했습니다. AI 연구의 부산물이 기초 과학에 영감을 준 사례입니다.",
+  "category": "참고",
+  "tags": [
+   "OpenAI"
+  ]
+ },
+ {
+  "id": "9258aefc90a6bf15",
+  "url": "https://news.hada.io/topic?id=38415&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "Show GN: 로컬 Qwen4 한국어 답의 한자 섞임, logit_bias 로 60건 중 0건까지 줄인 측정",
+  "published_at": "2026-12-05T12:17:47+00:00",
+  "collected_at": "2026-12-05T17:03:06.207853+00:00",
+  "title_ko": "로컬 Qwen 모델의 한자 섞임 현상을 logit_bias로 해결",
+  "summary_ko": "로컬 환경에서 Qwen 모델 구동 시 한국어 답변에 한자가 섞이는 문제를 logit_bias와 정규식을 통해 줄인 실전 측정 사례입니다.",
+  "category": "팁",
+  "tags": [
+   "오픈소스",
+   "코딩"
+  ]
+ },
+ {
+  "id": "f84374f98c1466fe",
+  "url": "https://news.hada.io/topic?id=38414&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "OpenAI: 매끄러운 4차원 푸앵카레 추측의 반증 [pdf]",
+  "published_at": "2026-12-05T10:37:05+00:00",
+  "collected_at": "2026-12-05T17:03:06.207853+00:00",
+  "title_ko": "OpenAI의 4차원 푸앵카레 추측 반증 연구",
+  "summary_ko": "OpenAI가 매끄러운 4차원 푸앵카레 추측의 반증과 관련된 수학 연구 논문을 공개했습니다.",
+  "category": "중요",
+  "tags": [
+   "OpenAI"
+  ]
+ },
+ {
+  "id": "1d1884a101f4ec61",
+  "url": "https://news.hada.io/topic?id=38410&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "코딩과 바이브 코딩 사이의 스펙트럼",
+  "published_at": "2026-12-05T09:36:18+00:00",
+  "collected_at": "2026-12-05T17:03:06.207853+00:00",
+  "title_ko": "LLM 시대의 코딩과 바이브 코딩 스펙트럼",
+  "summary_ko": "AI를 활용한 코딩은 이분법이 아니며, 프로젝트 성격에 따라 인간의 설계 이해와 책임 범위를 조절해야 한다는 개발 방법론 분석입니다.",
+  "category": "참고",
+  "tags": [
+   "AI 코딩"
+  ]
+ },
+ {
+  "id": "a8eeea74621d53e4",
+  "url": "https://news.hada.io/topic?id=38409&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "Show GN: awesome-pickle — 비서 AI(피클) 실전 레시피를 함께 모으는 오픈소스 저장소",
+  "published_at": "2026-12-05T08:11:17+00:00",
+  "collected_at": "2026-12-05T17:03:06.207853+00:00",
+  "title_ko": "비서 AI 자동화 레시피를 모은 오픈소스 저장소 'awesome-pickle'",
+  "summary_ko": "AI 비서 활용 노하우와 실전 프롬프트를 공유하는 오픈소스 프로젝트입니다. 안전을 위한 가드레일 설정 팁도 함께 제공합니다.",
+  "category": "팁",
+  "tags": [
+   "AI 에이전트",
+   "오픈소스"
+  ]
+ },
+ {
   "id": "e7d7be9f377e3a38",
   "url": "https://news.hada.io/topic?id=38401&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
   "source": "GeekNews",
@@ -73,6 +204,21 @@
   "tags": [
    "Claude",
    "오픈소스"
+  ]
+ },
+ {
+  "id": "bcd077b20f26f0bb",
+  "url": "https://andonlabs.com/evals/mmm-bench",
+  "source": "Hacker News",
+  "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+  "published_at": "2026-12-05T01:02:50+00:00",
+  "collected_at": "2026-12-05T17:02:53.472783+00:00",
+  "title_ko": "AI가 실제 기업을 구축하는 벤치마크 'Make Me a Million-Bench' 공개",
+  "summary_ko": "AI가 현실 세계에서 직접 기업을 세우고 운영하는 능력을 평가하는 새로운 벤치마크가 등장했다. AI 에이전트의 실무 수행 능력을 입체적으로 측정할 수 있어 주목된다.",
+  "category": "중요",
+  "tags": [
+   "AI 에이전트",
+   "벤치마크"
   ]
  },
  {
@@ -304,6 +450,21 @@
   ]
  },
  {
+  "id": "9f333241f43eb80b",
+  "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+  "source": "Hacker News",
+  "title": "Who is accountable for the acts of AI systems?",
+  "published_at": "2026-12-04T19:20:57+00:00",
+  "collected_at": "2026-12-05T17:02:59.156436+00:00",
+  "title_ko": "AI 시스템의 행위에 대한 법적 책임 소재 논구",
+  "summary_ko": "AI 시스템이 야기한 문제나 행동에 대해 누구에게 법적 책임을 물어야 하는지 다룬 하버드 매거진의 심층 분석 기사다. AI 규제와 법적 책임 체계 정립에 중요한 시사점을 준다.",
+  "category": "참고",
+  "tags": [
+   "규제",
+   "법적 책임"
+  ]
+ },
+ {
   "id": "7bbc7bca5d173b65",
   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
   "source": "TechCrunch",
@@ -346,6 +507,21 @@
   "category": "참고",
   "tags": [
    "NVIDIA"
+  ]
+ },
+ {
+  "id": "ae479ee5b670608c",
+  "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+  "source": "Hacker News",
+  "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
+  "published_at": "2026-12-04T18:44:07+00:00",
+  "collected_at": "2026-12-05T17:02:59.156436+00:00",
+  "title_ko": "AI의 암호 해독 우려로 비트코인 하락세 기록",
+  "summary_ko": "AI 기술 발전으로 향후 암호화 체계가 무력화될 수 있다는 우려가 확산되면서 비트코인 가격에 영향을 미쳤다. AI와 보안 암호화의 상관관계에 대한 경각심을 보여준다.",
+  "category": "참고",
+  "tags": [
+   "보안",
+   "암호화"
   ]
  },
  {
