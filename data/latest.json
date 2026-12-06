@@ -1,8 +1,53 @@
 {
- "updated_at": "2026-12-05T23:08:09.095922+00:00",
+ "updated_at": "2026-12-06T07:14:40.096794+00:00",
  "generator": "gemini/gemini-3.5-flash-lite",
  "count": 200,
  "items": [
+  {
+   "id": "49d9f4058b3c2cd0",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218152",
+   "source": "AI타임스",
+   "title": "앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인",
+   "published_at": "2026-12-06T09:37:25+00:00",
+   "collected_at": "2026-12-06T07:14:30.254122+00:00",
+   "title_ko": "앤트로픽, 최고 성능 뛰어넘는 미공개 AI 모델 3개 확인",
+   "summary_ko": "앤트로픽이 기존 최고 모델들을 능가하는 미공개 AI 모델들의 성능 지수를 공개했습니다. 향후 업계 최고 성능 경쟁에 큰 변화를 예고하는 소식입니다.",
+   "category": "속보",
+   "tags": [
+    "Anthropic",
+    "Claude"
+   ]
+  },
+  {
+   "id": "01406128052ece81",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218147",
+   "source": "AI타임스",
+   "title": "중국 연계 해커, AI 활용해 미 CIA·FBI 등 정부기관 해킹 의혹",
+   "published_at": "2026-12-06T08:50:27+00:00",
+   "collected_at": "2026-12-06T07:14:30.254122+00:00",
+   "title_ko": "중국 해커, AI 활용해 미 CIA·FBI 등 정부기관 해킹 의혹",
+   "summary_ko": "중국 연계 해커들이 AI 기반 도구를 활용해 미 주요 정보기관을 단기간에 해킹했다는 보도가 나왔습니다. 국가 간 사이버 첩보전에 AI가 본격적으로 악용되고 있음을 보여줍니다.",
+   "category": "참고",
+   "tags": [
+    "AI 에이전트"
+   ]
+  },
+  {
+   "id": "d779b36e9cd584bb",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218146",
+   "source": "AI타임스",
+   "title": "오픈AI·앤트로픽, 암호화 취약점 인정...\"즉각적 위협 없다\" 불안 진화",
+   "published_at": "2026-12-06T08:06:58+00:00",
+   "collected_at": "2026-12-06T07:14:30.254122+00:00",
+   "title_ko": "오픈AI·앤트로픽, 모델 테스트 중 암호화 취약점 발견",
+   "summary_ko": "오픈AI와 앤트로픽이 미공개 모델을 테스트하다 인터넷 암호화 취약점을 발견해 공동 성명을 냈습니다. 금융시장이 요동치는 등 AI 개발 과정의 예상치 못한 보안 리스크를 드러냈습니다.",
+   "category": "참고",
+   "tags": [
+    "OpenAI",
+    "Anthropic",
+    "규제"
+   ]
+  },
   {
    "id": "f34b46a4d9f50e22",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218145",
@@ -16,6 +61,170 @@
    "tags": [
     "NVIDIA",
     "규제"
+   ]
+  },
+  {
+   "id": "8c36e85ad0bb781a",
+   "url": "https://news.hada.io/topic?id=38448&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "에이전트 메모리에 대한 쓰라린 교훈",
+   "published_at": "2026-12-06T05:34:55+00:00",
+   "collected_at": "2026-12-06T07:14:31.356755+00:00",
+   "title_ko": "에이전트 메모리 구축을 위한 원본 로그 검색 실험 결과",
+   "summary_ko": "에이전트 메모리 벤치마크에서 복잡한 전문 시스템 대신 원본 로그를 직접 검색하는 방식이 더 높은 정확도와 낮은 비용을 기록했습니다. 효율적인 AI 에이전트 설계에 중요한 시사점을 줍니다.",
+   "category": "참고",
+   "tags": [
+    "AI 에이전트",
+    "GPT"
+   ]
+  },
+  {
+   "id": "6a7d365698bdeb58",
+   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "source": "Hacker News",
+   "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+   "published_at": "2026-12-06T04:03:56+00:00",
+   "collected_at": "2026-12-06T07:14:11.249609+00:00",
+   "title_ko": "마이크로소프트, 신규 음성 인식 모델 'MAI Transcribe 2.5' 공개",
+   "summary_ko": "마이크로소프트가 새로운 음성 인식 모델인 MAI Transcribe 2.5를 공개했습니다. 음성 AI 기술의 발전 방향을 보여주는 사례입니다.",
+   "category": "속보",
+   "tags": [
+    "Google",
+    "음성인식"
+   ]
+  },
+  {
+   "id": "58b91e16b6757d58",
+   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "source": "Hacker News",
+   "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+   "published_at": "2026-12-06T02:30:00+00:00",
+   "collected_at": "2026-12-06T07:14:16.684363+00:00",
+   "title_ko": "스탠퍼드 연구팀, LLM 표현 공유 기법 'Plato's Key' 발표",
+   "summary_ko": "스탠퍼드 Hazy Research가 회전과 전역 스케일을 통해 LLM이 타 모델의 내부 표현을 활용할 수 있게 하는 기법을 공개했습니다. 모델 간 상호 운용성 연구에 중요한 진전입니다.",
+   "category": "참고",
+   "tags": [
+    "오픈소스"
+   ]
+  },
+  {
+   "id": "3c6c15d8692ebe31",
+   "url": "https://news.hada.io/topic?id=38442&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "P-256은 아마도 안전하지 않을 것이다",
+   "published_at": "2026-12-06T01:33:31+00:00",
+   "collected_at": "2026-12-06T07:14:31.356755+00:00",
+   "title_ko": "암호화 알고리즘 P-256의 보안성 우려 대두",
+   "summary_ko": "P-256 암호화 알고리즘의 보안 강도가 예상보다 낮을 수 있다는 우려가 제기되었습니다. AI와 양자 기술 발전에 따른 고전적 암호 체계의 위협을 시사합니다.",
+   "category": "참고",
+   "tags": [
+    "OpenAI"
+   ]
+  },
+  {
+   "id": "322350ab70110f31",
+   "url": "https://news.hada.io/topic?id=38441&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "기업을 위한 코딩 에이전트 보안 가이드",
+   "published_at": "2026-12-06T01:10:02+00:00",
+   "collected_at": "2026-12-06T07:14:31.356755+00:00",
+   "title_ko": "기업 환경을 위한 코딩 에이전트 보안 가이드라인",
+   "summary_ko": "코딩 에이전트 활용 시 프롬프트 인젝션 등의 위험을 방지하기 위해 최소 권한 원칙과 샌드박스 격리 등이 필수적이라는 가이드입니다. 실무에서 에이전트를 안전하게 도입하는 데 도움을 줍니다.",
+   "category": "팁",
+   "tags": [
+    "AI 에이전트",
+    "Claude",
+    "코딩"
+   ]
+  },
+  {
+   "id": "872b480eb554322b",
+   "url": "https://news.hada.io/topic?id=38440&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "왜 모든 것이 Rust로 옮겨가고 있을까?",
+   "published_at": "2026-12-06T00:50:02+00:00",
+   "collected_at": "2026-12-06T07:14:31.356755+00:00",
+   "title_ko": "코딩 에이전트 시대의 언어 선택과 Rust 확산의 의미",
+   "summary_ko": "코딩 에이전트의 등장으로 언어 진입 장벽이 낮아지면서 개발 도구와 생태계 전반의 변화가 일어나고 있습니다. 개발 생산성 도구 선택에 대한 새로운 시각을 제공합니다.",
+   "category": "참고",
+   "tags": [
+    "코딩",
+    "AI 에이전트"
+   ]
+  },
+  {
+   "id": "25ccf90f4c6eb2a6",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "source": "Hacker News",
+   "title": "The bitter lesson for agent memory",
+   "published_at": "2026-12-06T00:06:28+00:00",
+   "collected_at": "2026-12-06T07:14:11.249609+00:00",
+   "title_ko": "에이전트 메모리에 적용되는 쓴맛 나는 교훈",
+   "summary_ko": "AI 에이전트의 메모리 설계에 있어서 단순한 확장보다는 구조적 접근이 중요하다는 분석이다.",
+   "category": "참고",
+   "tags": [
+    "AI 에이전트",
+    "오픈소스"
+   ]
+  },
+  {
+   "id": "34ef841fbb5f7fd2",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "source": "Simon Willison",
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "published_at": "2026-12-05T23:57:34+00:00",
+   "collected_at": "2026-12-06T07:14:16.775285+00:00",
+   "title_ko": "SQLite 데이터 분석을 돕는 Datasette Agent",
+   "summary_ko": "SQLite 데이터베이스를 탐색하고 차트 시각화까지 지원하는 AI 어시스턴트 도구가 공개되었다.",
+   "category": "팁",
+   "tags": [
+    "AI 에이전트",
+    "데이터 분석"
+   ]
+  },
+  {
+   "id": "52138c0cd5ff64dd",
+   "url": "https://news.hada.io/topic?id=38436&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Anthropic은 자신의 이상에 부응하지 못하고 있다",
+   "published_at": "2026-12-05T23:33:45+00:00",
+   "collected_at": "2026-12-06T07:14:31.356755+00:00",
+   "title_ko": "Anthropic의 안전성 철학과 개발 경쟁 비판",
+   "summary_ko": "초지능의 위험성을 경고하면서도 개발 경쟁을 지속하는 Anthropic의 모순적인 행태에 대한 비판적 분석이다.",
+   "category": "중요",
+   "tags": [
+    "Anthropic",
+    "규제"
+   ]
+  },
+  {
+   "id": "4067f4c7924d40bf",
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "source": "Hacker News",
+   "title": "I gave Claude a $100 drone and some instructions",
+   "published_at": "2026-12-05T23:13:03+00:00",
+   "collected_at": "2026-12-06T07:14:11.249609+00:00",
+   "title_ko": "클로드에게 드론과 지시사항을 맡긴 실험",
+   "summary_ko": "개발자가 Claude 모델에 소형 드론 제어 권한과 지시를 부여해 자율 비행을 테스트한 흥미로운 사례다.",
+   "category": "참고",
+   "tags": [
+    "Claude",
+    "AI 에이전트"
+   ]
+  },
+  {
+   "id": "a388511cbc444454",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+   "source": "Simon Willison",
+   "title": "datasette-llm 0.2a0",
+   "published_at": "2026-12-05T23:12:52+00:00",
+   "collected_at": "2026-12-06T07:14:16.775285+00:00",
+   "title_ko": "Datasette-llm 0.2a0 출시",
+   "summary_ko": "Datasette 환경에서 LLM 명령어와 API 키 설정을 쉽게 관리할 수 있는 플러그인 업데이트가 공개되었다.",
+   "category": "팁",
+   "tags": [
+    "LLM",
+    "오픈소스"
    ]
   },
   {
@@ -2788,208 +2997,6 @@
    "tags": [
     "xAI",
     "코딩"
-   ]
-  },
-  {
-   "id": "8ce253a3f85cd04a",
-   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-   "source": "Hugging Face",
-   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-   "published_at": "2026-12-01T15:56:55+00:00",
-   "collected_at": "2026-12-02T08:46:37.626535+00:00",
-   "title_ko": "허깅페이스, 오픈 심층 리서치 에이전트 'DR Tulu 2' 공개",
-   "summary_ko": "다양한 시뮬레이션 환경에서 훈련된 오픈소스 심층 연구 AI 에이전트가 공개되었습니다.",
-   "category": "속보",
-   "tags": [
-    "오픈소스",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "9481c9bad7bc5229",
-   "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-   "source": "Hugging Face",
-   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-   "published_at": "2026-12-01T15:50:26+00:00",
-   "collected_at": "2026-12-02T08:46:37.626535+00:00",
-   "title_ko": "구조 설정을 통한 엔지니어링 학습",
-   "summary_ko": "VAKRA와 CUGA 프로젝트를 통해 얻은 AI 엔지니어링 설정 및 학습 교훈을 공유합니다.",
-   "category": "팁",
-   "tags": [
-    "오픈소스"
-   ]
-  },
-  {
-   "id": "68f08b273e033eea",
-   "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-   "source": "MIT Tech Review",
-   "title": "Building the next cognitive network",
-   "published_at": "2026-12-01T15:00:00+00:00",
-   "collected_at": "2026-12-02T08:46:36.397010+00:00",
-   "title_ko": "확률적 워크로드를 위한 차세대 인지 네트워크 구축",
-   "summary_ko": "AI 에이전트와 로보틱스 등 예측 불가능한 확률적 워크로드를 처리하기 위한 컴퓨팅의 진화를 조명합니다.",
-   "category": "참고",
-   "tags": [
-    "AI 에이전트",
-    "로보틱스"
-   ]
-  },
-  {
-   "id": "3492d6e522cba34b",
-   "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-   "source": "The Verge",
-   "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
-   "published_at": "2026-12-01T14:55:32+00:00",
-   "collected_at": "2026-12-02T08:46:23.738645+00:00",
-   "title_ko": "엔비디아, 스페이스X 위성용 우주탑재 AI 서버 공개",
-   "summary_ko": "엔비디아가 스페이스X와 협력하여 우주 환경에서 작동하는 고성능 루빈(Rubin) GPU 기반 AI 서버를 개발했습니다.",
-   "category": "중요",
-   "tags": [
-    "NVIDIA",
-    "반도체"
-   ]
-  },
-  {
-   "id": "37528cf87bf20fa9",
-   "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-   "source": "MIT Tech Review",
-   "title": "Securing the enterprise with AI detection and response",
-   "published_at": "2026-12-01T13:00:00+00:00",
-   "collected_at": "2026-12-02T08:46:36.397010+00:00",
-   "title_ko": "AI 탐지 및 대응을 통한 기업 보안 강화",
-   "summary_ko": "기업 내에서 활약하는 AI 에이전트의 권한 남용과 보안 리스크를 통제하기 위한 방안을 다룹니다.",
-   "category": "참고",
-   "tags": [
-    "AI 에이전트",
-    "규제"
-   ]
-  },
-  {
-   "id": "f9c7bc1db09b58d3",
-   "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-   "source": "MIT Tech Review",
-   "title": "Raising the stakes for enterprise networks with AI modernization",
-   "published_at": "2026-12-01T12:00:00+00:00",
-   "collected_at": "2026-12-02T08:46:36.397010+00:00",
-   "title_ko": "AI 에이전트 도입에 따른 기업 네트워크 부하 증가",
-   "summary_ko": "AI 에이전트가 수행하는 작업이 일반 직원보다 훨씬 많은 네트워크 트래픽을 유발하여 인프라에 부담을 주고 있습니다.",
-   "category": "참고",
-   "tags": [
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "e238c675d14d5537",
-   "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-   "source": "MIT Tech Review",
-   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-   "published_at": "2026-12-01T10:25:16+00:00",
-   "collected_at": "2026-12-01T10:40:45.467366+00:00",
-   "title_ko": "앤트로픽, 양자 암호 저항 관련 신규 암호학 연구 발표",
-   "summary_ko": "앤트로픽이 양자 컴퓨터의 공격에 대비할 수 있는 암호학 분야의 새로운 연구 성과를 공개했습니다.",
-   "category": "참고",
-   "tags": [
-    "Anthropic"
-   ]
-  },
-  {
-   "id": "00d0ad161b5f76bf",
-   "url": "https://www.hetzner.com/ai/inference-api/",
-   "source": "Hacker News",
-   "title": "Hetzner Inference API",
-   "published_at": "2026-12-01T08:51:47+00:00",
-   "collected_at": "2026-12-01T10:40:50.894305+00:00",
-   "title_ko": "헷츠너, AI 추론 API 서비스 출시",
-   "summary_ko": "클라우드 제공업체 헷츠너가 새로운 AI 추론 API 서비스를 공개했습니다.",
-   "category": "속보",
-   "tags": []
-  },
-  {
-   "id": "2dc2c9bbda2ced53",
-   "url": "https://news.hada.io/topic?id=38185&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "Show GN: KoTag Guard - 위인명과 고객명을 구분해 마스킹하는 로컬 한국어 LLM 프록시",
-   "published_at": "2026-12-01T08:37:11+00:00",
-   "collected_at": "2026-12-01T10:41:16.611865+00:00",
-   "title_ko": "위인명과 고객명 구분하는 로컬 한국어 LLM 프록시 'KoTag Guard' 공개",
-   "summary_ko": "일반 지식 질의의 답변 품질 저하 없이 이력서 등에서 개인정보만 골라 마스킹해 주는 오픈소스 한국어 LLM 프록시가 공개되었습니다.",
-   "category": "팁",
-   "tags": [
-    "오픈소스",
-    "코딩"
-   ]
-  },
-  {
-   "id": "e9327b8cb1533e6a",
-   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-   "source": "TechCrunch",
-   "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-   "published_at": "2026-12-01T08:30:00+00:00",
-   "collected_at": "2026-12-01T10:40:32.670367+00:00",
-   "title_ko": "소켓 AI, 조만간 2억 달러 이상 추가 투자 유치 추진",
-   "summary_ko": "소켓 AI가 2027년 1조 파라미터 AI 모델 개발을 목표로 인도 주도의 2,700만 달러 투자 유치에 이어 추가 자금 조달에 나섰습니다.",
-   "category": "중요",
-   "tags": [
-    "투자",
-    "AI 모델"
-   ]
-  },
-  {
-   "id": "b374de6fe30333c0",
-   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-   "source": "TechCrunch",
-   "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-   "published_at": "2026-12-01T08:00:00+00:00",
-   "collected_at": "2026-12-01T10:40:32.670367+00:00",
-   "title_ko": "AI 기업 인수·개조 스타트업 에리스 글로벌, 5억 달러 확보",
-   "summary_ko": "소프트웨어 기업을 인수해 AI로 체질을 개선하는 에리스 글로벌이 대규모 자금을 확보하며 대형 인수합병에 시동을 걸었습니다.",
-   "category": "중요",
-   "tags": [
-    "투자",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "2d4bafadb66dd108",
-   "url": "https://news.hada.io/topic?id=38183&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "논문 작성은 더 이상 능력의 신호가 아니다",
-   "published_at": "2026-12-01T06:32:50+00:00",
-   "collected_at": "2026-12-01T10:41:16.611865+00:00",
-   "title_ko": "AI 에이전트 시대, 논문 작성 능력의 가치 하락",
-   "summary_ko": "AI 에이전트로 그럴듯한 논문을 손쉽게 대량 생산할 수 있게 되면서, 문서 작성 자체가 지닌 능력의 신호로서의 가치가 사라지고 있습니다.",
-   "category": "참고",
-   "tags": [
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "6e7bf3d9b12d6b38",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=217957",
-   "source": "AI타임스",
-   "title": "앤트로픽, 양자내성암호 관련 연구 발표 준비…AI 암호 해독설 주목",
-   "published_at": "2026-12-01T05:26:16+00:00",
-   "collected_at": "2026-11-30T21:13:37.495500+00:00",
-   "title_ko": "앤트로픽, 양자내성암호 관련 연구 발표 예정",
-   "summary_ko": "앤트로픽이 양자컴퓨터 공격에 대비한 양자내성암호(PQC) 보안 연구 결과를 발표할 예정입니다. AI가 현대 암호 체계를 위협할 기술을 확보했다는 소문과 맞물려 업계의 큰 주목을 받고 있습니다.",
-   "category": "속보",
-   "tags": [
-    "Anthropic",
-    "보안"
-   ]
-  },
-  {
-   "id": "79b71893e69dee6b",
-   "url": "https://blog.cloudflare.com/open-clairic/",
-   "source": "Hacker News",
-   "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-   "published_at": "2026-12-01T03:08:58+00:00",
-   "collected_at": "2026-12-01T10:40:50.894305+00:00",
-   "title_ko": "클라우드플레어, 클레릭 시스템 추출 모델 오픈웨이트 공개",
-   "summary_ko": "클라우드플레어가 클레릭 시스템 원(Clairic System One) 추출 모델들을 오픈웨이트로 공개했습니다.",
-   "category": "속보",
-   "tags": [
-    "오픈소스"
    ]
   }
  ]
