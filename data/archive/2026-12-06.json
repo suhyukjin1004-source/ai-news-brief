@@ -1,5 +1,98 @@
 [
  {
+  "id": "87d1cf356f2bc1e8",
+  "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+  "source": "Hacker News",
+  "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+  "published_at": "2026-12-06T14:46:23+00:00",
+  "collected_at": "2026-12-06T16:58:38.696921+00:00",
+  "title_ko": "오픈AI CFO, 30억 달러 광고 매출 추정은 하루 실적 기반",
+  "summary_ko": "오픈AI의 연환산 광고 매출 수치가 단 하루 동안의 실적을 기반으로 산출된 것임이 밝혀졌습니다.",
+  "category": "참고",
+  "tags": [
+   "OpenAI",
+   "투자"
+  ]
+ },
+ {
+  "id": "ee15c5b8f713bdb5",
+  "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+  "source": "Hacker News",
+  "title": "LLM UI Smells and How to Avoid Them",
+  "published_at": "2026-12-06T13:36:11+00:00",
+  "collected_at": "2026-12-06T16:58:38.696921+00:00",
+  "title_ko": "LLM 사용자 인터페이스의 흔한 문제점과 개선 방안",
+  "summary_ko": "LLM 기반 애플리케이션 UI 설계 시 피해야 할 안티패턴과 실무적 대안을 다룬 글이다.",
+  "category": "참고",
+  "tags": [
+   "LLM",
+   "AI 에이전트",
+   "코딩"
+  ]
+ },
+ {
+  "id": "cf31ebc8b2990f10",
+  "url": "https://news.hada.io/topic?id=38461&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "LLM이 제안한 노트 병합을 버그로 보고 프롬프트를 세 번 고쳤는데, 맞는 제안이었다",
+  "published_at": "2026-12-06T12:51:21+00:00",
+  "collected_at": "2026-12-06T16:58:55.643640+00:00",
+  "title_ko": "LLM의 노트 병합 제안을 버그로 오인했던 경험",
+  "summary_ko": "옵시디언 플러그인 개발 중 AI 코딩 에이전트와 함께 LLM의 노트 병합 프롬프트를 개선하며 겪은 시행착오를 공유한다.",
+  "category": "참고",
+  "tags": [
+   "LLM",
+   "코딩",
+   "AI 에이전트"
+  ]
+ },
+ {
+  "id": "e7fba0029b55cf86",
+  "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+  "source": "Hacker News",
+  "title": "Local models are good enough now",
+  "published_at": "2026-12-06T12:32:50+00:00",
+  "collected_at": "2026-12-06T16:58:38.696921+00:00",
+  "title_ko": "실무에서 쓰기에 충분해진 로컬 LLM",
+  "summary_ko": "로컬 환경에서 구동되는 오픈소스 LLM들의 성능이 향상되어 실제 업무에 활용하기 충분한 수준에 이르렀다는 분석이다.",
+  "category": "참고",
+  "tags": [
+   "오픈소스",
+   "LLM"
+  ]
+ },
+ {
+  "id": "ca87477f14221cc8",
+  "url": "https://news.hada.io/topic?id=38459&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "Show GN: HTML Review Bridge – AI 코딩 에이전트에게 브라우저 화면 피드백을 바로 넘기는 로컬 메뉴바 앱",
+  "published_at": "2026-12-06T10:44:17+00:00",
+  "collected_at": "2026-12-06T16:58:55.643640+00:00",
+  "title_ko": "AI 코딩 에이전트를 위한 브라우저 화면 피드백 도구",
+  "summary_ko": "웹 프로토타이핑 중 브라우저 화면의 UI 피드백을 AI 코딩 에이전트에 바로 전달할 수 있는 오픈소스 도구이다.",
+  "category": "팁",
+  "tags": [
+   "코딩",
+   "AI 에이전트"
+  ]
+ },
+ {
+  "id": "71e97b04d5db4eac",
+  "url": "https://news.hada.io/topic?id=38458&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "Claude에게 100달러짜리 드론과 몇 가지 지시를 줘봤다",
+  "published_at": "2026-12-06T10:33:06+00:00",
+  "collected_at": "2026-12-06T16:58:55.643640+00:00",
+  "title_ko": "Claude와 저가 드론을 연동한 로보틱스 실험",
+  "summary_ko": "Claude에게 드론 제어 도구를 부여해 시각 정보를 바탕으로 목표물을 찾아 이동하게 만든 개념 증명 사례이다.",
+  "category": "참고",
+  "tags": [
+   "Claude",
+   "로보틱스",
+   "AI 에이전트"
+  ]
+ },
+ {
   "id": "49d9f4058b3c2cd0",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218152",
   "source": "AI타임스",
@@ -12,6 +105,21 @@
   "tags": [
    "Anthropic",
    "Claude"
+  ]
+ },
+ {
+  "id": "c0b27ace86641fa2",
+  "url": "https://news.hada.io/topic?id=38455&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "MAI Transcribe 2.5 - 1시간 분량의 음성을 6초 미만에 받아쓰는 모델",
+  "published_at": "2026-12-06T09:34:13+00:00",
+  "collected_at": "2026-12-06T16:58:55.643640+00:00",
+  "title_ko": "마이크로소프트, 초고속 음성 인식 모델 'MAI Transcribe 2.5' 공개",
+  "summary_ko": "1시간 분량의 음성을 6초 만에 처리하고 화자 분리와 키워드 인식이 대폭 강화된 마이크로소프트의 새로운 음성 모델이다.",
+  "category": "속보",
+  "tags": [
+   "Microsoft",
+   "음성인식"
   ]
  },
  {
@@ -57,6 +165,22 @@
   "tags": [
    "NVIDIA",
    "규제"
+  ]
+ },
+ {
+  "id": "5995cf01a403c69e",
+  "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+  "source": "Hacker News",
+  "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+  "published_at": "2026-12-06T05:37:18+00:00",
+  "collected_at": "2026-12-06T16:58:38.696921+00:00",
+  "title_ko": "OpenSSH, 양자내성암호 ML-DSA 지원 추가",
+  "summary_ko": "OpenSSH에 양자내성암호 알고리즘인 ML-DSA와 ECDSA 혼합 지원이 추가되어 향후 양자 컴퓨팅 위협에 대비한 보안이 강화됨.",
+  "category": "중요",
+  "tags": [
+   "보안",
+   "양자컴퓨팅",
+   "오픈소스"
   ]
  },
  {
