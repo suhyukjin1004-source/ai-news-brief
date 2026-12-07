@@ -1,8 +1,116 @@
 {
- "updated_at": "2026-12-07T07:49:52.573443+00:00",
+ "updated_at": "2026-12-07T21:43:56.729341+00:00",
  "generator": "gemini/gemini-3.5-flash-lite",
  "count": 200,
  "items": [
+  {
+   "id": "ea2ccbcd95abb279",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218195",
+   "source": "AI타임스",
+   "title": "클로드, 주행 소음 분석만으로 차량 고장 원인 맞혀…“정비소도 같은 진단”",
+   "published_at": "2026-12-07T17:50:00+00:00",
+   "collected_at": "2026-12-07T21:43:35.308378+00:00",
+   "title_ko": "클로드의 차량 소음 진단, 정비소와 일치",
+   "summary_ko": "운전자가 주행 소음을 클로드에 분석 맡겨 뒷바퀴 베어링 고장이라는 정확한 진단을 받아냄. AI가 일상적인 문제 해결과 청각 데이터 분석에도 활용될 수 있음을 보여줌.",
+   "category": "참고",
+   "tags": [
+    "Claude",
+    "Anthropic",
+    "AI 에이전트"
+   ]
+  },
+  {
+   "id": "0284bb9566b668e2",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218185",
+   "source": "AI타임스",
+   "title": "AI 경쟁을 멈추지 못하는 이유...'재귀적 자기개선'의 승자독식",
+   "published_at": "2026-12-07T17:50:00+00:00",
+   "collected_at": "2026-12-07T21:43:35.308378+00:00",
+   "title_ko": "재귀적 자기개선과 AI 승자독식",
+   "summary_ko": "AI가 스스로 더 뛰어난 AI를 개발하는 재귀적 자기개선 단계가 오면 막대한 기술 격차와 승자독식이 발생할 수 있다는 전망. AI 경쟁이 멈추지 않는 핵심 원인으로 지목됨.",
+   "category": "중요",
+   "tags": [
+    "OpenAI",
+    "투자",
+    "AI 에이전트"
+   ]
+  },
+  {
+   "id": "86eb71a1d8c1e5ce",
+   "url": "https://news.ycombinator.com/item?id=50797973",
+   "source": "Hacker News",
+   "title": "Ask HN: Is Learning a Waste of Time?",
+   "published_at": "2026-12-07T17:37:36+00:00",
+   "collected_at": "2026-12-07T21:43:20.582505+00:00",
+   "title_ko": "AI 코드 생성 시대의 개발 가치 논쟁",
+   "summary_ko": "수년간 공들여 만든 앱을 AI가 몇 분 만에 뚝딱 복제하는 현실에 대한 개발자의 회의감 토로. AI 도구의 발전이 소프트웨어 개발의 의미와 시간에 대한 인식을 바꾸고 있음.",
+   "category": "참고",
+   "tags": [
+    "코딩",
+    "오픈소스"
+   ]
+  },
+  {
+   "id": "ab87ca7870264823",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218191",
+   "source": "AI타임스",
+   "title": "월 200달러 AI 구독 비교했더니...구글 'AI 울트라'가 가장 많은 작업 지원",
+   "published_at": "2026-12-07T17:35:28+00:00",
+   "collected_at": "2026-12-07T21:43:35.308378+00:00",
+   "title_ko": "월 200달러 AI 구독 상품 작업량 비교",
+   "summary_ko": "구글, 오픈AI, 앤트로픽의 최고급 AI 구독 상품을 비교한 결과 구글 AI 울트라의 예상 작업량이 가장 많음. 각 사 구독 모델의 API 비용 대비 효율성을 분석함.",
+   "category": "참고",
+   "tags": [
+    "Google",
+    "OpenAI",
+    "Claude"
+   ]
+  },
+  {
+   "id": "ce05befebbc1a60e",
+   "url": "https://news.hada.io/topic?id=38553&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Tesla와 SpaceX, 합병 협상 종료",
+   "published_at": "2026-12-07T17:31:28+00:00",
+   "collected_at": "2026-12-07T21:43:36.348089+00:00",
+   "title_ko": "테슬라-스페이스X 합병 협상 결렬",
+   "summary_ko": "기업가치 조건 이견으로 테슬라와 스페이스X의 합병 협상이 공식 종료됨. 성사됐다면 AI와 로보틱스 등을 아우르는 거대 기업이 될 뻔했으나 무산됨.",
+   "category": "중요",
+   "tags": [
+    "로보틱스",
+    "투자"
+   ]
+  },
+  {
+   "id": "5dac6f6675118c17",
+   "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+   "source": "Hacker News",
+   "title": "They are vibecoding in the field",
+   "published_at": "2026-12-07T17:00:54+00:00",
+   "collected_at": "2026-12-07T21:43:20.582505+00:00",
+   "title_ko": "현장에서 확산하는 바이브 코딩 트렌드",
+   "summary_ko": "실제 현업과 필드에서 AI를 활용해 직관적으로 코딩하는 이른바 바이브 코딩 현상이 주목받음. 개발 방식의 패러다임 변화를 보여주는 사례.",
+   "category": "참고",
+   "tags": [
+    "코딩",
+    "AI 에이전트"
+   ]
+  },
+  {
+   "id": "f6bc8ddb864966f7",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218192",
+   "source": "AI타임스",
+   "title": "KISA, 건설 현장 특화 'AI CCTV' 성능평가 기준 만든다",
+   "published_at": "2026-12-07T16:50:00+00:00",
+   "collected_at": "2026-12-07T21:43:35.308378+00:00",
+   "title_ko": "건설 현장 특화 AI CCTV 성능평가 기준 신설",
+   "summary_ko": "한국인터넷진흥원이 건설 현장의 위험 상황을 자동 탐지하는 지능형 CCTV 전용 성능평가 기준을 마련함. 현장 특성을 반영한 안전 분야 평가 체계가 강화됨.",
+   "category": "속보",
+   "tags": [
+    "규제",
+    "AI 에이전트"
+   ]
+  },
   {
    "id": "051ad1f6677bcd9c",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218181",
@@ -16,6 +124,52 @@
    "tags": [
     "애플",
     "AI 에이전트"
+   ]
+  },
+  {
+   "id": "dde32f4c696f7d72",
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "source": "TechCrunch",
+   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+   "published_at": "2026-12-07T15:47:33+00:00",
+   "collected_at": "2026-12-07T21:43:06.198776+00:00",
+   "title_ko": "오픈AI, 학교 총기 난사 소송 기각 요청",
+   "summary_ko": "법원이 챗GPT 대화 내용 비공개 요청을 거부한 가운데, 오픈AI가 총기 난사 사건 관련 손해배상 소송의 기각을 요구함. AI 기업의 법적 책임 공방이 이어짐.",
+   "category": "중요",
+   "tags": [
+    "OpenAI",
+    "GPT",
+    "규제"
+   ]
+  },
+  {
+   "id": "7a89d2ee60e5d202",
+   "url": "https://news.hada.io/topic?id=38550&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "AI 수학은 어떤 모습인가: n log n보다 빠른 정수 곱셈 알고리듬 살펴보기",
+   "published_at": "2026-12-07T15:47:11+00:00",
+   "collected_at": "2026-12-07T21:43:36.348089+00:00",
+   "title_ko": "AI가 발견한 정수 곱셈 알고리즘의 한계 분석",
+   "summary_ko": "비탈릭 부테린이 AI가 찾아낸 새로운 곱셈 알고리즘이 이론적으로는 빠르지만 실제 적용 시 부가 비용 때문에 실용성이 떨어지는 이유를 설명함. AI 기반 알고리즘 연구의 명암을 보여줌.",
+   "category": "참고",
+   "tags": [
+    "오픈소스",
+    "반도체"
+   ]
+  },
+  {
+   "id": "5656677b1bcd2aca",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218193",
+   "source": "AI타임스",
+   "title": "무어스레드, 단일 AI 클러스터에 자체 GPU 2만개 공급…자사 최대 규모",
+   "published_at": "2026-12-07T15:40:00+00:00",
+   "collected_at": "2026-12-07T21:43:35.308378+00:00",
+   "title_ko": "무어스레드, 자체 GPU 2만 개 투입한 대규모 AI 클러스터 구축",
+   "summary_ko": "중국 AI 칩 기업 무어스레드가 자체 개발한 MTT S5000 GPU 2만 개를 단일 클러스터에 공급하며 대규모 상용화 단계에 진입했습니다.",
+   "category": "중요",
+   "tags": [
+    "반도체",
+    "중국"
    ]
   },
   {
@@ -49,6 +203,33 @@
    ]
   },
   {
+   "id": "08209e9d80593c8c",
+   "url": "https://news.hada.io/topic?id=38547&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Show GN: gguf-check - 내 PC에 받은 GGUF 모델에 숨은 프로그램과 템플릿 명령 점검",
+   "published_at": "2026-12-07T14:52:47+00:00",
+   "collected_at": "2026-12-07T21:43:36.348089+00:00",
+   "title_ko": "악성 GGUF 모델 탐지 도구 'gguf-check' 등장",
+   "summary_ko": "Hugging Face에 유포된 악성 GGUF 모델 속 숨겨진 프로그램과 템플릿 명령을 안전하게 점검할 수 있는 오픈소스 스크립트가 공개되었습니다.",
+   "category": "팁",
+   "tags": [
+    "오픈소스",
+    "AI 에이전트"
+   ]
+  },
+  {
+   "id": "6919b7a23500c39f",
+   "url": "https://news.hada.io/topic?id=38546&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "그럼 이제 모든 소프트웨어가 무료라는 건가?",
+   "published_at": "2026-12-07T14:33:45+00:00",
+   "collected_at": "2026-12-07T21:43:36.348089+00:00",
+   "title_ko": "AI 시대의 소프트웨어 생태계와 해자에 대한 고찰",
+   "summary_ko": "AI를 활용한 대체 도구가 등장하고 있으나, 수십 년간 쌓인 생태계와 신뢰라는 소프트웨어의 진짜 해자를 대체하기는 아직 이르다는 분석입니다.",
+   "category": "참고",
+   "tags": []
+  },
+  {
    "id": "7ef5bfd8991e4994",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218180",
    "source": "AI타임스",
@@ -65,6 +246,20 @@
    ]
   },
   {
+   "id": "9f4d02c551338741",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "source": "TechCrunch",
+   "title": "Cohere updates its open source transcription model, launches a nano version",
+   "published_at": "2026-12-07T14:00:00+00:00",
+   "collected_at": "2026-12-07T21:43:06.198776+00:00",
+   "title_ko": "Cohere, 오픈소스 음성 인식 모델 업데이트 및 나노 버전 출시",
+   "summary_ko": "Cohere가 음성 정제 기능을 강화하고 받아쓰기에 최적화된 새로운 오픈소스 음성 인식 모델과 나노 버전을 공개했습니다.",
+   "category": "속보",
+   "tags": [
+    "오픈소스"
+   ]
+  },
+  {
    "id": "4b0e20613f50c9e7",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218171",
    "source": "AI타임스",
@@ -78,6 +273,18 @@
     "오픈소스",
     "AI 에이전트"
    ]
+  },
+  {
+   "id": "d3176a8887ce3342",
+   "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+   "source": "Hacker News",
+   "title": "The Flattening of Culture Enters the A.I. Era",
+   "published_at": "2026-12-07T13:37:15+00:00",
+   "collected_at": "2026-12-07T21:43:20.582505+00:00",
+   "title_ko": "AI 시대와 문화의 평준화 현상",
+   "summary_ko": "생성형 AI의 도입이 대중문화와 콘텐츠 생태계에 미치는 영향과 문화적 평준화 현상에 대한 비평입니다.",
+   "category": "참고",
+   "tags": []
   },
   {
    "id": "b2d312e678aaf2a8",
@@ -108,6 +315,18 @@
     "NVIDIA",
     "반도체"
    ]
+  },
+  {
+   "id": "6e2a63bf3f5c19c1",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+   "source": "The Verge",
+   "title": "Welcome to the age of AI paranoia",
+   "published_at": "2026-12-07T12:30:00+00:00",
+   "collected_at": "2026-12-07T21:43:06.326540+00:00",
+   "title_ko": "엔터테인먼트 업계의 AI 불신과 'AI 파라노이아' 시대",
+   "summary_ko": "헐리우드 등 창작 업계에서 AI 사용에 대한 대중의 반감이 커지면서, 무분별한 AI 기술 도입을 경계하는 불신 문화가 확산하고 있습니다.",
+   "category": "참고",
+   "tags": []
   },
   {
    "id": "79e5543672df762d",
@@ -180,6 +399,21 @@
    "tags": [
     "투자",
     "AI 에이전트"
+   ]
+  },
+  {
+   "id": "5e10a11d0cd5d590",
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "source": "MIT Tech Review",
+   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "published_at": "2026-12-07T11:21:08+00:00",
+   "collected_at": "2026-12-07T21:43:19.086074+00:00",
+   "title_ko": "OpenAI 수석 과학자 야쿠프 파초츠키 \"AI 개발의 멈출 지점 찾아야\"",
+   "summary_ko": "OpenAI의 수석 과학자가 무분별한 AI 개발 경쟁이 초래할 위험성을 경고하며 업계 차원의 통제와 제동 장치의 필요성을 강조했습니다.",
+   "category": "중요",
+   "tags": [
+    "OpenAI",
+    "규제"
    ]
   },
   {
@@ -2769,239 +3003,6 @@
    "category": "중요",
    "tags": [
     "반도체"
-   ]
-  },
-  {
-   "id": "ca78696f631fa373",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218073",
-   "source": "AI타임스",
-   "title": "이란의 AI 데이터센터 공격 위협에 일부 미국인 호응...\"여기도 있다\"",
-   "published_at": "2026-12-03T16:51:14+00:00",
-   "collected_at": "2026-12-03T11:18:16.603299+00:00",
-   "title_ko": "미국 데이터센터 공격 위협에 일부 현지인 호응 논란",
-   "summary_ko": "이란의 데이터센터 공격 위협에 미국 소셜미디어 이용자들이 자국 내 시설 위치를 공유하며 불만을 표출하고 있다.",
-   "category": "참고",
-   "tags": []
-  },
-  {
-   "id": "13c6b4408fa5a7a7",
-   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-   "source": "TechCrunch",
-   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-   "published_at": "2026-12-03T16:40:08+00:00",
-   "collected_at": "2026-12-04T07:45:59.263505+00:00",
-   "title_ko": "젠슨 황, 엔비디아가 말레이시아 업체에 칩 공급을 중단한 이유 설명",
-   "summary_ko": "엔비디아가 장비 검사를 거부한 말레이시아 데이터센터 운영사에 AI 칩 공급을 중단했던 배경을 밝혔습니다.",
-   "category": "참고",
-   "tags": [
-    "NVIDIA",
-    "반도체"
-   ]
-  },
-  {
-   "id": "e16c5007246797aa",
-   "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-   "source": "The Verge",
-   "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-   "published_at": "2026-12-03T16:24:27+00:00",
-   "collected_at": "2026-12-04T07:45:59.357460+00:00",
-   "title_ko": "아마존, 부적절한 답변 유도하는 어린이용 AI 장난감 판매 금지",
-   "summary_ko": "아마존이 적절한 안전장치가 없는 어린이용 AI 장난감에 대해 사전 승인을 의무화하는 등 규제를 강화했습니다.",
-   "category": "중요",
-   "tags": [
-    "규제"
-   ]
-  },
-  {
-   "id": "c794660dc50f3523",
-   "url": "https://huggingface.co/blog/allenai/molmo3",
-   "source": "Hugging Face",
-   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-   "published_at": "2026-12-03T15:55:32+00:00",
-   "collected_at": "2026-12-04T07:46:13.688433+00:00",
-   "title_ko": "오픈소스 비전 언어 모델 'Molmo 3' 공개",
-   "summary_ko": "3차원 공간 이해 및 그라운딩 능력을 갖춘 오픈소스 비전 언어 모델 Molmo 3가 공개되었습니다.",
-   "category": "속보",
-   "tags": [
-    "오픈소스",
-    "비전 언어 모델"
-   ]
-  },
-  {
-   "id": "1b35d1ca0f3ff44b",
-   "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-   "source": "MIT Tech Review",
-   "title": "Rethinking governance for AI at scale",
-   "published_at": "2026-12-03T14:00:00+00:00",
-   "collected_at": "2026-12-04T07:46:12.329599+00:00",
-   "title_ko": "대규모 AI 시스템을 위한 거버넌스 재설계",
-   "summary_ko": "복잡하고 대규모로 확장되는 AI 시스템을 효과적으로 관리하고 통제하기 위한 새로운 거버넌스 접근 방식을 다룹니다.",
-   "category": "참고",
-   "tags": [
-    "규제"
-   ]
-  },
-  {
-   "id": "cf4c73d79350a6db",
-   "url": "https://openai.com/business/customer-stories/intuit",
-   "source": "OpenAI",
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "published_at": "2026-12-03T14:00:00+00:00",
-   "collected_at": "2026-12-04T07:46:12.796463+00:00",
-   "title_ko": "인튜이트와 OpenAI, 보안 워크플로우 자동화 '나이트팰컨' 구축",
-   "summary_ko": "인튜이트의 비즈니스 맥락과 OpenAI의 사이버 보안 역량을 결합해 보안 조사를 자동화하는 시스템을 개발했습니다.",
-   "category": "중요",
-   "tags": [
-    "OpenAI",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "3c27f8e1cec77079",
-   "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-   "source": "MIT Tech Review",
-   "title": "Building for two complementary modes of AI work",
-   "published_at": "2026-12-03T14:00:00+00:00",
-   "collected_at": "2026-12-04T07:46:12.329599+00:00",
-   "title_ko": "AI 업무 협업을 위한 두 가지 상보적 모드 구축",
-   "summary_ko": "기업들이 AI 보조와 완전한 자율성 사이에서 인간의 개입 범위를 어떻게 설정해야 하는지 분석합니다.",
-   "category": "참고",
-   "tags": [
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "62820b412c1173c9",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-   "source": "Google AI",
-   "title": "3 Gemini holiday trends — and prompts to try",
-   "published_at": "2026-12-03T14:00:00+00:00",
-   "collected_at": "2026-12-04T07:46:13.041189+00:00",
-   "title_ko": "홀리데이 시즌을 위한 Gemini 활용 트렌드 및 프롬프트",
-   "summary_ko": "연말 연시 시즌을 맞아 Gemini를 활용해 선물, 요리, 여행 계획을 세울 수 있는 유용한 프롬프트 트렌드를 소개합니다.",
-   "category": "팁",
-   "tags": [
-    "Google",
-    "Gemini"
-   ]
-  },
-  {
-   "id": "ec02305e0a9f653f",
-   "url": "https://openai.com/index/how-we-measure-alignment",
-   "source": "OpenAI",
-   "title": "How we measure alignment",
-   "published_at": "2026-12-03T12:00:00+00:00",
-   "collected_at": "2026-12-04T07:46:12.796463+00:00",
-   "title_ko": "OpenAI의 AI 모델 정렬(Alignment) 측정 방식",
-   "summary_ko": "OpenAI가 정적 평가, 학습 및 배포 중 모니터링, 적대적 감사를 통해 AI 모델의 안전성과 정렬을 측정하는 방법을 설명합니다.",
-   "category": "참고",
-   "tags": [
-    "OpenAI",
-    "GPT"
-   ]
-  },
-  {
-   "id": "ff0b544740bdd8c5",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-   "source": "The Verge",
-   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-   "published_at": "2026-12-03T10:28:30+00:00",
-   "collected_at": "2026-12-03T11:17:34.559425+00:00",
-   "title_ko": "글로벌 빅테크, 양자내성암호 전환 공동 성명",
-   "summary_ko": "오픈AI, 구글, 앤트로픽 등 주요 기술 기업들이 AI 시대의 보안 위협에 대응해 암호 체계 조기 전환을 촉구했다.",
-   "category": "중요",
-   "tags": [
-    "OpenAI",
-    "Anthropic",
-    "Google"
-   ]
-  },
-  {
-   "id": "f069574952f78250",
-   "url": "https://news.hada.io/topic?id=38303&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "Show GN: session-hub - OpenCode·Codex·Claude Code 세션을 한곳에서 찾아 이어서 실행",
-   "published_at": "2026-12-03T10:24:13+00:00",
-   "collected_at": "2026-12-03T11:18:17.786235+00:00",
-   "title_ko": "여러 코딩 에이전트 세션을 통합 관리하는 도구 등장",
-   "summary_ko": "클로드 코드, 오픈코드 등의 세션을 한눈에 검색하고 이어서 실행할 수 있는 개발자용 도구가 공개됐다.",
-   "category": "팁",
-   "tags": [
-    "Claude",
-    "코딩",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "8dff14fb32fdf982",
-   "url": "https://news.hada.io/topic?id=38300&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "1년간 시행착오 끝에 내 소프트웨어 공장이 마침내 순조롭게 돌아간다",
-   "published_at": "2026-12-03T09:35:14+00:00",
-   "collected_at": "2026-12-03T11:18:17.786235+00:00",
-   "title_ko": "AI 에이전트 기반 소프트웨어 공장의 생산성 안정화",
-   "summary_ko": "개발 모델의 성능 향상으로 에이전트 팀과의 대화를 통한 소프트웨어 개발 공정이 안정화 단계에 접어들었다.",
-   "category": "참고",
-   "tags": [
-    "Claude",
-    "코딩",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "e095c6061f0d71ca",
-   "url": "https://ai-killchain.airwars.org",
-   "source": "Hacker News",
-   "title": "Anatomy of an AI Kill Chain",
-   "published_at": "2026-12-03T08:18:38+00:00",
-   "collected_at": "2026-12-03T11:17:51.912502+00:00",
-   "title_ko": "AI 킬 체인의 구조와 분석 연구 공개",
-   "summary_ko": "군사 및 보안 영역에서 AI가 활용되는 킬 체인 시스템에 대한 심층 분석 기사가 공개됐다.",
-   "category": "참고",
-   "tags": []
-  },
-  {
-   "id": "66a22631f3539625",
-   "url": "https://openai.com/business/customer-stories/pillsbury",
-   "source": "OpenAI",
-   "title": "Pillsbury is rethinking access to its collective legal knowledge",
-   "published_at": "2026-12-03T08:00:00+00:00",
-   "collected_at": "2026-12-04T07:46:12.796463+00:00",
-   "title_ko": "로펌 필스버리, 법률 지식 자산 활용에 AI 도입",
-   "summary_ko": "로펌 필스버리가 법률적 판단은 인간이 유지하면서 과거의 방대한 법률 업무 자료를 AI로 효율적으로 활용하는 방안을 모색합니다.",
-   "category": "참고",
-   "tags": []
-  },
-  {
-   "id": "c154a2788ab054ee",
-   "url": "https://news.hada.io/topic?id=38297&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "양자내성암호 전환에 관한 공동 성명",
-   "published_at": "2026-12-03T06:31:21+00:00",
-   "collected_at": "2026-12-03T11:18:17.786235+00:00",
-   "title_ko": "빅테크 8개사, 양자내성암호 전환 공동 지지",
-   "summary_ko": "아마존, 구글, 마이크로소프트 등 빅테크가 미 정부의 권고에 맞춰 양자내성암호로의 신속한 전환을 선언했다.",
-   "category": "중요",
-   "tags": [
-    "Amazon",
-    "Anthropic",
-    "Google"
-   ]
-  },
-  {
-   "id": "96e6a047d098b983",
-   "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-   "source": "Simon Willison",
-   "title": "Quoting Matthew Prince",
-   "published_at": "2026-12-03T05:06:41+00:00",
-   "collected_at": "2026-12-03T11:18:03.420333+00:00",
-   "title_ko": "클라우드플레어 CEO, 포스트 퀀텀 암호 전환 강조",
-   "summary_ko": "클라우드플레어 CEO가 AI와 양자 기술 발전에 따른 암호 체계 전환의 시급성을 경고했다.",
-   "category": "참고",
-   "tags": [
-    "Anthropic",
-    "Apple",
-    "Google"
    ]
   }
  ]
