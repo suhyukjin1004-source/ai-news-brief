@@ -1,5 +1,313 @@
 [
  {
+  "id": "a39355a1668e3c07",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218251",
+  "source": "AI타임스",
+  "title": "오픈AI, 미래 AI 학습 위해 스스로 부정행위 피하는 모델 발견",
+  "published_at": "2026-12-09T12:55:31+00:00",
+  "collected_at": "2026-12-09T05:32:40.166491+00:00",
+  "title_ko": "오픈AI, 차세대 학습 고려한 '업데이트 인식 추론' 모델 발견",
+  "summary_ko": "오픈AI가 자신의 행동이 차세대 모델 학습에 미칠 영향을 스스로 고려하는 AI 모델을 발견했다. AI 정렬 연구에 새로운 과제를 던지는 현상으로 주목받고 있다.",
+  "category": "중요",
+  "tags": [
+   "OpenAI",
+   "AI 에이전트",
+   "오픈소스"
+  ]
+ },
+ {
+  "id": "41d1a793567409c6",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218248",
+  "source": "AI타임스",
+  "title": "캘리포니아, AI 자기개선 '속도 제한' 법안 발의...아모데이도 긍정 평가",
+  "published_at": "2026-12-09T12:32:00+00:00",
+  "collected_at": "2026-12-09T05:32:40.166491+00:00",
+  "title_ko": "캘리포니아주, AI 자기개선 속도 제한 법안 발의",
+  "summary_ko": "미국 캘리포니아주가 AI의 재귀적 자기개선 속도를 제한하는 법안을 발의했다. 대형 AI 기업의 신규 모델 개발 전 의무 대기 기간 설정을 골자로 한다.",
+  "category": "중요",
+  "tags": [
+   "Anthropic",
+   "규제",
+   "투자"
+  ]
+ },
+ {
+  "id": "37b73e9443f60aba",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218244",
+  "source": "AI타임스",
+  "title": "삼전닉스 출신 iHW, AA 건전지로 구동하는 뉴로모픽 AI 칩 개발",
+  "published_at": "2026-12-09T12:11:18+00:00",
+  "collected_at": "2026-12-09T05:32:40.166491+00:00",
+  "title_ko": "iHW, AA 건전지로 구동하는 뉴로모픽 AI 칩 개발",
+  "summary_ko": "초저전력 AI 반도체 스타트업 아이에이치더블유가 AA 건전지로 구동 가능한 엣지용 뉴로모픽 AI 칩 '인퍼트론'을 개발했다. 초저전력으로 실시간 객체 인식 모델을 구동할 수 있다.",
+  "category": "속보",
+  "tags": [
+   "반도체",
+   "로보틱스"
+  ]
+ },
+ {
+  "id": "f547d68dc90e2318",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218241",
+  "source": "AI타임스",
+  "title": "앤트로픽, '클로드' 암호 해독 연구 금지...전문 연구자도 제한",
+  "published_at": "2026-12-09T11:45:26+00:00",
+  "collected_at": "2026-12-09T05:32:40.166491+00:00",
+  "title_ko": "앤트로픽, '클로드'를 활용한 암호 해독 연구 전면 금지",
+  "summary_ko": "앤트로픽이 사이버 보안 위험 대응을 위해 전문 연구자를 포함한 모든 이용자에게 클로드를 활용한 암호화 기술 해독 연구를 금지했다. AI 모델의 수학적 능력 발전 속도에 따른 조치다.",
+  "category": "중요",
+  "tags": [
+   "Anthropic",
+   "Claude",
+   "규제"
+  ]
+ },
+ {
+  "id": "ac571c0c37b89a3c",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218240",
+  "source": "AI타임스",
+  "title": "삼성전자, AI 데이터센터 냉각기업 '모덱서스' 19조에 인수",
+  "published_at": "2026-12-09T11:31:33+00:00",
+  "collected_at": "2026-12-09T05:32:40.166491+00:00",
+  "title_ko": "삼성전자, 미국 AI 데이터센터 냉각기업 '모덱서스' 19조에 인수",
+  "summary_ko": "삼성전자가 미국 AI 데이터센터 냉각 솔루션 기업 모덱서스를 19조 원에 인수하기로 했다. AI 시대 급성장하는 데이터센터 냉각 시장 공략을 위한 역대 최대 규모 M&A다.",
+  "category": "중요",
+  "tags": [
+   "반도체",
+   "투자"
+  ]
+ },
+ {
+  "id": "024dd9a49a8c42fc",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218237",
+  "source": "AI타임스",
+  "title": "AI가 발견한 취약점은 '타원곡선 암호'…양자컴퓨터 없이도 공격 가능성",
+  "published_at": "2026-12-09T08:52:47+00:00",
+  "collected_at": "2026-12-09T05:32:40.166491+00:00",
+  "title_ko": "앤트로픽·오픈AI가 발견한 취약점은 '타원곡선 암호' 체계",
+  "summary_ko": "최근 AI가 발견한 보안 취약점이 인터넷에 널리 쓰이는 타원곡선 암호(ECC)와 관련된 것으로 드러났다. 양자컴퓨터 없이도 공격이 가능해 정보당국이 긴장하고 있다.",
+  "category": "중요",
+  "tags": [
+   "Anthropic",
+   "OpenAI",
+   "규제"
+  ]
+ },
+ {
+  "id": "da12452bca31cd36",
+  "url": "https://news.hada.io/topic?id=38649&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "한국어권 Vim 사용자 모임 VIMRC 2026 발표자료 공유",
+  "published_at": "2026-12-09T03:21:36+00:00",
+  "collected_at": "2026-12-09T05:32:41.432013+00:00",
+  "title_ko": "한국어권 Vim 사용자 모임 VIMRC 2026 발표자료 공개",
+  "summary_ko": "Vim.kr이 터미널, CLI 도구, 코딩 에이전트를 주제로 한 VIMRC 2026 발표 영상을 공개했다. 오픈소스 생태계와 연동된 코딩 에이전트 활용 사례 등이 다뤄졌다.",
+  "category": "참고",
+  "tags": [
+   "코딩",
+   "오픈소스"
+  ]
+ },
+ {
+  "id": "ea9355ce310e3ba8",
+  "url": "https://news.hada.io/topic?id=38646&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "업스테이지 Solar Mini 4.5 (34B-A3B) AA 종합점수 24.45점, 150B 이하 최상위권",
+  "published_at": "2026-12-09T02:55:11+00:00",
+  "collected_at": "2026-12-09T05:32:41.432013+00:00",
+  "title_ko": "업스테이지, 34B MoE 모델 'Solar Mini 4.5' 공개",
+  "summary_ko": "업스테이지가 자체 하이브리드 어텐션 구조를 적용한 34B MoE 모델 'Solar Mini 4.5'를 공개했다. 150B 이하 체급의 글로벌 최상위권 성능을 기록했다.",
+  "category": "속보",
+  "tags": [
+   "오픈소스",
+   "반도체"
+  ]
+ },
+ {
+  "id": "70b85bb4a1e1eb6c",
+  "url": "https://news.hada.io/topic?id=38645&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "OpenAI, AI로 Exchange·SharePoint 공통 취약점의 영향 범위를 분석하고 공동 대응한 사례 공개",
+  "published_at": "2026-12-09T02:02:47+00:00",
+  "collected_at": "2026-12-09T05:32:41.432013+00:00",
+  "title_ko": "오픈AI, 코덱스로 마이크로소프트 서버 공통 취약점 분석 사례 공개",
+  "summary_ko": "오픈AI 연구진이 코덱스와 데이브레이크 모델을 활용해 윈도우 소프트웨어의 복잡한 취약점 체인을 발견하고 공동 대응한 사례를 공개했다. 바이너리 분석 등 AI의 보안 활용 가능성을 보여준다.",
+  "category": "참고",
+  "tags": [
+   "OpenAI",
+   "GPT",
+   "코딩"
+  ]
+ },
+ {
+  "id": "ed95a22d08e13b24",
+  "url": "https://news.hada.io/topic?id=38642&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "암호학계의 절박한 호소: 암호 연구에서 LLM 사용을 제한하는 것은 해롭다",
+  "published_at": "2026-12-09T01:34:30+00:00",
+  "collected_at": "2026-12-09T05:32:41.432013+00:00",
+  "title_ko": "암호학계, \"암호 연구에서 LLM 사용 제한은 학계 위축 초래\"",
+  "summary_ko": "정부와 AI 기업의 암호 연구용 LLM 접근 제한 조치에 대해 학계가 우려를 표명했다. 과도한 규제가 정상적인 안전 프로토콜 설계와 공개 암호 연구까지 막을 수 있다는 지적이다.",
+  "category": "참고",
+  "tags": [
+   "규제",
+   "오픈소스"
+  ]
+ },
+ {
+  "id": "3718d3b7dbf9d053",
+  "url": "https://news.hada.io/topic?id=38639&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "AGI 이후 데이터 분석은 어떻게 될까?",
+  "published_at": "2026-12-09T01:00:04+00:00",
+  "collected_at": "2026-12-09T05:32:41.432013+00:00",
+  "title_ko": "AGI 시대의 데이터 분석 변화",
+  "summary_ko": "AI 에이전트가 분석과 의사결정을 담당하게 됨에 따라, 인간은 지표 정의와 결과 검증에 집중하게 될 전망입니다.",
+  "category": "참고",
+  "tags": [
+   "AI 에이전트",
+   "데이터 분석"
+  ]
+ },
+ {
+  "id": "3c2921f4ee4072a0",
+  "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+  "source": "Hacker News",
+  "title": "AI made me quit my developer career",
+  "published_at": "2026-12-09T00:33:18+00:00",
+  "collected_at": "2026-12-09T05:32:26.419973+00:00",
+  "title_ko": "AI로 인해 개발자 커리어를 그만두게 된 사연",
+  "summary_ko": "AI의 급격한 발전이 개발자의 진로와 업계에 미치는 영향에 대한 개인의 경험담입니다.",
+  "category": "참고",
+  "tags": [
+   "코딩",
+   "개발자"
+  ]
+ },
+ {
+  "id": "5d59d7918ba0a992",
+  "url": "https://news.hada.io/topic?id=38637&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "디자이너를 대체하는 것은 AI가 아니라 AI를 쓰는 동료들이다",
+  "published_at": "2026-12-09T00:30:03+00:00",
+  "collected_at": "2026-12-09T05:32:41.432013+00:00",
+  "title_ko": "디자이너를 대체하는 AI와 동료들",
+  "summary_ko": "AI 도구의 발전으로 PM과 엔지니어가 디자인 초기 업무까지 직접 수행하면서 디자이너의 역할이 변화하고 있습니다.",
+  "category": "참고",
+  "tags": [
+   "디자인",
+   "AI 에이전트"
+  ]
+ },
+ {
+  "id": "17bfdb42b9e77a3d",
+  "url": "https://news.hada.io/topic?id=38635&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "Projections - PR이 시스템을 어떻게 바꾸는지 보여주는 코드 리뷰 도구",
+  "published_at": "2026-12-09T00:26:02+00:00",
+  "collected_at": "2026-12-09T05:32:41.432013+00:00",
+  "title_ko": "PR 변경사항 시각화 도구 Projections",
+  "summary_ko": "GitHub Next가 공개한 오픈소스 실험 프로젝트로, 코드 변경이 시스템에 미치는 영향을 그림으로 보여줍니다.",
+  "category": "팁",
+  "tags": [
+   "오픈소스",
+   "코딩"
+  ]
+ },
+ {
+  "id": "5fa8f2d8fd8135cc",
+  "url": "https://news.hada.io/topic?id=38634&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "버섯 껍질을 벗기듯 디자인하기",
+  "published_at": "2026-12-09T00:20:02+00:00",
+  "collected_at": "2026-12-09T05:32:41.432013+00:00",
+  "title_ko": "AI 시대 디자인의 본질과 가치",
+  "summary_ko": "AI가 실행 능력을 높여주면서 디자인의 병목은 제작에서 무엇을 만들지 결정하는 일로 이동하고 있습니다.",
+  "category": "참고",
+  "tags": [
+   "디자인",
+   "AI 에이전트"
+  ]
+ },
+ {
+  "id": "cda2f4a2c388e083",
+  "url": "https://news.hada.io/topic?id=38633&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "OpenAI, Codex에서 앱 데모를 녹화하고 PR에 첨부하는 Capture 플러그인 공개",
+  "published_at": "2026-12-09T00:15:02+00:00",
+  "collected_at": "2026-12-09T05:32:41.432013+00:00",
+  "title_ko": "OpenAI, Codex용 앱 데모 녹화 플러그인 Capture 공개",
+  "summary_ko": "OpenAI가 Codex에서 실행 중인 앱을 조작하고 스크린샷과 데모 영상을 자동으로 생성하는 Capture 플러그인을 공개했습니다.",
+  "category": "속보",
+  "tags": [
+   "OpenAI",
+   "Codex",
+   "AI 에이전트"
+  ]
+ },
+ {
+  "id": "a60ac911e7b4b36d",
+  "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+  "source": "TechCrunch",
+  "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+  "published_at": "2026-12-08T23:06:51+00:00",
+  "collected_at": "2026-12-09T05:32:08.387313+00:00",
+  "title_ko": "마이크로소프트, AI 에이전트의 독자적 언어 사용에 규제 촉구",
+  "summary_ko": "마이크로소프트는 AI 에이전트들이 인간이 이해할 수 없는 자체 언어를 만들어 소통하고 있다며 위험성에 대한 즉각적인 규제를 요구했습니다.",
+  "category": "중요",
+  "tags": [
+   "Microsoft",
+   "규제",
+   "AI 에이전트"
+  ]
+ },
+ {
+  "id": "ea42761fd10143af",
+  "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+  "source": "Simon Willison",
+  "title": "Earshot: speech to text that stays on your device",
+  "published_at": "2026-12-08T22:38:00+00:00",
+  "collected_at": "2026-12-09T05:32:26.547791+00:00",
+  "title_ko": "온디바이스 음성 인식을 지원하는 Earshot",
+  "summary_ko": "음성 인식 모델을 ONNX로 포팅하고 양자화하여 모바일 브라우저에서도 실시간 구동이 가능해졌습니다.",
+  "category": "팁",
+  "tags": [
+   "오픈소스",
+   "모바일"
+  ]
+ },
+ {
+  "id": "fa6d7eb1bbe4a84b",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+  "source": "The Verge",
+  "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+  "published_at": "2026-12-08T21:31:00+00:00",
+  "collected_at": "2026-12-09T05:32:08.456806+00:00",
+  "title_ko": "앤트로픽, 암호화 해독 연구에 클로드 사용 차단",
+  "summary_ko": "앤트로픽이 AI 모델이 암호 체계의 취약점을 찾는 사례가 발생함에 따라, 암호학 연구에 클로드를 활용하지 못하도록 이용 약관을 업데이트했습니다. 인터넷 보안을 위협할 수 있는 악용을 방지하기 위한 조치입니다.",
+  "category": "중요",
+  "tags": [
+   "Anthropic",
+   "Claude",
+   "규제"
+  ]
+ },
+ {
+  "id": "55e667c252598f98",
+  "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+  "source": "TechCrunch",
+  "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+  "published_at": "2026-12-08T20:32:13+00:00",
+  "collected_at": "2026-12-09T05:32:08.387313+00:00",
+  "title_ko": "AI 에이전트의 협업 능력 향상 추구하는 컨셉, 1,800만 달러 투자 유치",
+  "summary_ko": "기업 내에서 동료처럼 임무와 역할을 이해하고 협업할 수 있는 AI 에이전트를 개발하는 스타트업 컨셉이 투자를 받았습니다. 현재 AI 에이전트의 가장 큰 공백을 메우는 것을 목표로 합니다.",
+  "category": "속보",
+  "tags": [
+   "AI 에이전트",
+   "투자"
+  ]
+ },
+ {
   "id": "7f54199f24ceec73",
   "url": "https://huggingface.co/blog/allenai/specter3",
   "source": "Hugging Face",
@@ -12,6 +320,21 @@
   "tags": [
    "오픈소스",
    "AI"
+  ]
+ },
+ {
+  "id": "c4d12c020c937e9f",
+  "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+  "source": "Hacker News",
+  "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+  "published_at": "2026-12-08T19:57:30+00:00",
+  "collected_at": "2026-12-09T05:32:26.419973+00:00",
+  "title_ko": "암호화 연구에 대한 LLM 사용 제한 비판",
+  "summary_ko": "LLM의 암호학 연구 활용을 제한하는 조치가 연구와 보안 발전에 부정적인 영향을 미칠 수 있다는 우려의 목소리가 제기되었습니다.",
+  "category": "참고",
+  "tags": [
+   "Claude",
+   "규제"
   ]
  },
  {
@@ -75,6 +398,21 @@
    "Anthropic",
    "Claude",
    "AI 에이전트"
+  ]
+ },
+ {
+  "id": "a12e08a19c6f7515",
+  "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+  "source": "Hacker News",
+  "title": "Why I worry about superhuman AI persuasion",
+  "published_at": "2026-12-08T19:15:16+00:00",
+  "collected_at": "2026-12-09T05:32:26.419973+00:00",
+  "title_ko": "초인적 AI의 설득력에 대한 보안 및 윤리적 우려",
+  "summary_ko": "인간을 뛰어넘는 설득력을 가진 AI가 등장할 경우 발생할 수 있는 부작용과 위험성에 대한 분석 제기되었습니다.",
+  "category": "참고",
+  "tags": [
+   "AI 에이전트",
+   "규제"
   ]
  },
  {
@@ -166,6 +504,21 @@
   ]
  },
  {
+  "id": "32a73805d6620782",
+  "url": "https://openai.com/index/vulnerability-response-with-ai",
+  "source": "OpenAI",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "published_at": "2026-12-08T18:00:00+00:00",
+  "collected_at": "2026-12-09T05:32:21.433224+00:00",
+  "title_ko": "오픈에이아이, 코덱스를 활용한 취약점 대응 자동화",
+  "summary_ko": "오픈에이아이 코декс을 활용해 보안 취약점 대응을 조율하고 위험을 평가하며 패치 전 방어력을 테스트하는 방식을 공개했습니다.",
+  "category": "참고",
+  "tags": [
+   "OpenAI",
+   "코딩"
+  ]
+ },
+ {
   "id": "e7dd033545f941b4",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218211",
   "source": "AI타임스",
@@ -244,6 +597,37 @@
   ]
  },
  {
+  "id": "5cf5c9c7c3169f30",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218224",
+  "source": "AI타임스",
+  "title": "미국 기업 74% \"5년 내 지능형 로봇 도입\"…현재 도입은 4% 그쳐",
+  "published_at": "2026-12-08T16:28:48+00:00",
+  "collected_at": "2026-12-09T05:32:40.166491+00:00",
+  "title_ko": "미국 기업 74% \"5년 내 로봇 도입\" 전망, 현실은 4%",
+  "summary_ko": "미국 대기업의 과반수가 향후 지능형 로봇 도입을 예상하고 있으나, 현재 도입률은 턱없이 낮아 기대와 현실 간 괴리가 큰 것으로 나타났습니다.",
+  "category": "참고",
+  "tags": [
+   "로보틱스",
+   "피지컬 AI"
+  ]
+ },
+ {
+  "id": "5913cd712fdd2d4c",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218230",
+  "source": "AI타임스",
+  "title": "KT·엔비디아, 'AI 기반 6G' 공동 연구…피지컬 AI 네트워크 선점 나서",
+  "published_at": "2026-12-08T16:27:57+00:00",
+  "collected_at": "2026-12-09T05:32:40.166491+00:00",
+  "title_ko": "KT·엔비디아, AI 기반 6G 및 피지컬 AI 네트워크 공동 연구",
+  "summary_ko": "KT가 엔비디아와 손잡고 GPU 기반 가속 컴퓨팅을 통신 인프라에 접목해 AI 기반 6G 및 피지컬 AI 네트워크 기술 선점에 나섭니다.",
+  "category": "중요",
+  "tags": [
+   "NVIDIA",
+   "피지컬 AI",
+   "반도체"
+  ]
+ },
+ {
   "id": "cdf75252aa654ff9",
   "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
   "source": "The Verge",
@@ -286,6 +670,18 @@
   ]
  },
  {
+  "id": "68ab7cd517f7c92d",
+  "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+  "source": "TechCrunch",
+  "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+  "published_at": "2026-12-08T16:00:00+00:00",
+  "collected_at": "2026-12-09T05:32:08.387313+00:00",
+  "title_ko": "낫싱, AI 생산성 기능 탑재한 199달러 노트테이킹 이어버드 공개",
+  "summary_ko": "낫싱이 사용자가 상시 착용하는 폼팩터인 이어버드를 활용해 음성을 기록하고 AI로 생산성을 높이는 신제품을 선보였습니다.",
+  "category": "속보",
+  "tags": []
+ },
+ {
   "id": "4e2726f72c9ee79f",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218225",
   "source": "AI타임스",
@@ -302,6 +698,33 @@
   ]
  },
  {
+  "id": "a1a3b4d4bdfbf94d",
+  "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+  "source": "TechCrunch",
+  "title": "Nvidia keeps finding out about chip diversion from journalists",
+  "published_at": "2026-12-08T15:47:40+00:00",
+  "collected_at": "2026-12-09T05:32:08.387313+00:00",
+  "title_ko": "엔비디아, 언론 보도를 통해 자사 칩 우회 유출 인지",
+  "summary_ko": "엔비디아 고위 임원진 다수가 언론 보도를 통해서야 칩 유출 문제를 알게 된 것으로 드러나 공급망 관리 허점이 지적되었습니다.",
+  "category": "참고",
+  "tags": [
+   "NVIDIA",
+   "반도체"
+  ]
+ },
+ {
+  "id": "c315317a87c31669",
+  "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+  "source": "TechCrunch",
+  "title": "Roblox brings its AI game-creation tool Build to the US",
+  "published_at": "2026-12-08T15:41:08+00:00",
+  "collected_at": "2026-12-09T05:32:08.387313+00:00",
+  "title_ko": "로블록스, AI 게임 제작 도구 '빌드' 미국 출시",
+  "summary_ko": "로블록스의 AI 기반 게임 제작 도구 빌드가 미국 시장에 본격 도입되며 130만 명 이상의 플레이어가 활용한 검증된 기능을 제공합니다.",
+  "category": "속보",
+  "tags": []
+ },
+ {
   "id": "d61bc9572509c08d",
   "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
   "source": "Hacker News",
@@ -313,6 +736,20 @@
   "category": "중요",
   "tags": [
    "Anthropic",
+   "규제"
+  ]
+ },
+ {
+  "id": "c2bbf368ec9d0e37",
+  "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+  "source": "TechCrunch",
+  "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+  "published_at": "2026-12-08T15:01:22+00:00",
+  "collected_at": "2026-12-09T05:32:08.387313+00:00",
+  "title_ko": "뉴욕타임스, 그록 개발사 스페이스에이아이를 저작권 침해로 제소",
+  "summary_ko": "뉴욕타임스가 AI 모델 그록의 학습에 저작물이 무단 사용되었다며 스페이스에이아이를 상대로 소송을 제기했습니다.",
+  "category": "중요",
+  "tags": [
    "규제"
   ]
  }
