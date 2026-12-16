@@ -1,5 +1,19 @@
 [
  {
+  "id": "aaba4e5903a37e4f",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+  "source": "Google AI",
+  "title": "3 things we learned from 60 million AI interactions",
+  "published_at": "2026-12-15T14:00:00+00:00",
+  "collected_at": "2026-12-16T01:01:06.116222+00:00",
+  "title_ko": "6천만 건의 AI 상호작용 데이터 분석 인사이트",
+  "summary_ko": "대규모 AI 사용 데이터 분석을 통해 엔터프라이즈 환경에서의 AI 활용 트렌드를 파악했다.",
+  "category": "참고",
+  "tags": [
+   "Google"
+  ]
+ },
+ {
   "id": "2270ed64dfbc0c27",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218462",
   "source": "AI타임스",
@@ -89,6 +103,66 @@
   ]
  },
  {
+  "id": "547eb3e54a832c10",
+  "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+  "source": "DeepMind",
+  "title": "Gemini Decision 2: A frontier decision model",
+  "published_at": "2026-12-15T09:55:26+00:00",
+  "collected_at": "2026-12-16T01:01:06.282266+00:00",
+  "title_ko": "딥마인드, 프론티어 결정 모델 'Gemini Decision 2' 공개",
+  "summary_ko": "복잡한 의사결정을 수행할 수 있는 새로운 프론티어 AI 모델인 Gemini Decision 2가 발표되었다.",
+  "category": "속보",
+  "tags": [
+   "Gemini",
+   "Google"
+  ]
+ },
+ {
+  "id": "1a4019df5835c416",
+  "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+  "source": "MIT Tech Review",
+  "title": "AI taught robots to think. Now they need to learn to move.",
+  "published_at": "2026-12-15T08:24:23+00:00",
+  "collected_at": "2026-12-16T01:01:05.158589+00:00",
+  "title_ko": "로봇의 인지 능력과 신체 이동 학습의 과제",
+  "summary_ko": "AI로 계획 능력을 갖춘 로봇들이 실제 환경에서 신체적으로 원활하게 이동하고 실행하는 데 겪는 한계와 과제를 분석했다.",
+  "category": "참고",
+  "tags": [
+   "로보틱스"
+  ]
+ },
+ {
+  "id": "b998739adf02806a",
+  "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "source": "OpenAI",
+  "title": "How Meesho lets AI clear low-risk pull requests",
+  "published_at": "2026-12-15T08:00:00+00:00",
+  "collected_at": "2026-12-16T01:01:05.807391+00:00",
+  "title_ko": "Meesho, GPT와 코덱스 SDK로 저위험 코드 리뷰 자동화",
+  "summary_ko": "기업들이 AI를 활용해 저위험 풀 리퀘스트를 자동으로 검토하고 개발 효율성을 높이는 사례가 늘고 있다.",
+  "category": "참고",
+  "tags": [
+   "OpenAI",
+   "GPT",
+   "코딩"
+  ]
+ },
+ {
+  "id": "6276ecf02783ca15",
+  "url": "https://openai.com/index/enterprise-ai-in-2027",
+  "source": "OpenAI",
+  "title": "AI use is accelerating. So is the gap between companies.",
+  "published_at": "2026-12-15T06:00:00+00:00",
+  "collected_at": "2026-12-16T01:01:05.807391+00:00",
+  "title_ko": "가속화되는 기업의 AI 도입과 격차",
+  "summary_ko": "기업의 AI 및 에이전트 도입이 급증하는 가운데 도입 기업과 그렇지 않은 기업 간의 격차가 벌어지고 있다.",
+  "category": "중요",
+  "tags": [
+   "AI 에이전트",
+   "투자"
+  ]
+ },
+ {
   "id": "bf08989abc163947",
   "url": "https://news.hada.io/topic?id=39024&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
   "source": "GeekNews",
@@ -129,6 +203,34 @@
   "category": "중요",
   "tags": [
    "투자"
+  ]
+ },
+ {
+  "id": "1c1029e3ac6adc66",
+  "url": "https://huggingface.co/blog/diffusersjs",
+  "source": "Hugging Face",
+  "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+  "published_at": "2026-12-15T00:00:00+00:00",
+  "collected_at": "2026-12-16T01:01:06.616505+00:00",
+  "title_ko": "브라우저용 로컬 미디어 생성 라이브러리 Diffusers.js 출시",
+  "summary_ko": "웹 브라우저 환경에서 직접 이미지, 비디오, 음악을 로컬 생성할 수 있는 Diffusers.js가 공개되었다.",
+  "category": "팁",
+  "tags": [
+   "오픈소스"
+  ]
+ },
+ {
+  "id": "a914997cff1f97cb",
+  "url": "https://huggingface.co/blog/phonon-small",
+  "source": "Hugging Face",
+  "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+  "published_at": "2026-12-15T00:00:00+00:00",
+  "collected_at": "2026-12-16T01:01:06.616505+00:00",
+  "title_ko": "초소형 음성합성 모델 'Phonon' 오픈소스 공개",
+  "summary_ko": "12MB에서 22MB 사이의 매우 가벼운 텍스트 음성 변환(TTS) 모델 3종이 오픈소스로 공개되었다.",
+  "category": "참고",
+  "tags": [
+   "오픈소스"
   ]
  },
  {
