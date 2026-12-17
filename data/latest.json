@@ -1,8 +1,262 @@
 {
- "updated_at": "2026-12-16T21:39:25.587945+00:00",
+ "updated_at": "2026-12-17T02:13:44.010497+00:00",
  "generator": "gemini/gemini-3.5-flash-lite",
  "count": 200,
  "items": [
+  {
+   "id": "9c9a7a4a948b8213",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "source": "TechCrunch",
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "published_at": "2026-12-17T01:09:22+00:00",
+   "collected_at": "2026-12-17T02:12:51.380403+00:00",
+   "title_ko": "메타, Muse 에이전트에 이미지 및 비디오 생성 기능 추가",
+   "summary_ko": "메타의 에이전트 서비스 'Muse'에 이미지와 영상 생성 및 공유 기능이 도입되었습니다. 생성형 AI 콘텐츠의 범람이 예상됩니다.",
+   "category": "속보",
+   "tags": [
+    "Meta",
+    "AI 에이전트"
+   ]
+  },
+  {
+   "id": "0e740c8ab6063d1c",
+   "url": "https://news.hada.io/topic?id=39152&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Show GN: ArachneControl – 로그인된 내 브라우저로 수집하는 셀프호스트 수집기 (클릭 레시피 · MCP 에이전트)",
+   "published_at": "2026-12-17T01:06:14+00:00",
+   "collected_at": "2026-12-17T02:13:29.703066+00:00",
+   "title_ko": "브라우저 세션을 활용하는 셀프호스트 수집기 'ArachneControl'",
+   "summary_ko": "로그인된 브라우저 세션을 그대로 활용해 우회 없이 데이터를 수집하는 MCP 에이전트 기반 툴입니다.",
+   "category": "팁",
+   "tags": [
+    "AI 에이전트",
+    "오픈소스"
+   ]
+  },
+  {
+   "id": "de469fc25f9883e8",
+   "url": "https://news.hada.io/topic?id=39150&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "AI 시대, 현장 배치 엔지니어(FDE)의 채용 공고가 400% 증가한 이유",
+   "published_at": "2026-12-17T01:00:03+00:00",
+   "collected_at": "2026-12-17T02:13:29.703066+00:00",
+   "title_ko": "AI 시대에 급부상한 현장 배치 엔지니어(FDE) 채용",
+   "summary_ko": "AI 코딩 도구의 발달로 고객과 직접 소통하며 프로토타입을 만드는 FDE 직무의 채용 공고가 급증하고 있습니다.",
+   "category": "참고",
+   "tags": [
+    "코딩",
+    "투자"
+   ]
+  },
+  {
+   "id": "330476837c830136",
+   "url": "https://news.hada.io/topic?id=39149&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "풀 리퀘스트를 없애고 장점만 남기기",
+   "published_at": "2026-12-17T00:50:02+00:00",
+   "collected_at": "2026-12-17T02:13:29.703066+00:00",
+   "title_ko": "AI 코딩 협업을 위한 풀 리퀘스트 없는 개발 워크플로",
+   "summary_ko": "AI 에이전트와 대화하는 스레드에서 직접 코드 리뷰와 협업을 진행해 기존 PR 절차를 간소화하는 방식이 소개되었습니다.",
+   "category": "참고",
+   "tags": [
+    "코딩",
+    "AI 에이전트"
+   ]
+  },
+  {
+   "id": "2a5f53e05e63653c",
+   "url": "https://news.hada.io/topic?id=39148&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "네가 Claude로 뽑아낸 그 빌어먹을 결과물은 보고 싶지 않다",
+   "published_at": "2026-12-17T00:41:03+00:00",
+   "collected_at": "2026-12-17T02:13:29.703066+00:00",
+   "title_ko": "Claude가 생성한 무분별한 장문 결과물 공유에 대한 비판",
+   "summary_ko": "AI로 생성한 검증되지 않은 장문 텍스트를 타인에게 무단으로 떠넘기는 개발 문화에 대한 피로감이 커지고 있습니다.",
+   "category": "참고",
+   "tags": [
+    "Claude"
+   ]
+  },
+  {
+   "id": "264507188a23686b",
+   "url": "https://news.hada.io/topic?id=39147&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "LlamaIndex OCRia Nano 1.5 - GPU 없이 CPU에서 실행하는 3,200만 파라미터 문서 인식 모델",
+   "published_at": "2026-12-17T00:40:02+00:00",
+   "collected_at": "2026-12-17T02:13:29.703066+00:00",
+   "title_ko": "CPU에서 구동되는 초경량 문서 인식 모델 'OCRia Nano 1.5'",
+   "summary_ko": "GPU 없이 CPU 환경에서 PDF와 스캔 문서를 고속으로 파싱할 수 있는 3,200만 파라미터 모델이 공개되었습니다.",
+   "category": "중요",
+   "tags": [
+    "오픈소스",
+    "반도체"
+   ]
+  },
+  {
+   "id": "97ec5924d0fad988",
+   "url": "https://news.hada.io/topic?id=39146&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Show GN: AST diff 확장과 서브에이전트를 지원하는 Rust 터미널 AI 코딩 에이전트",
+   "published_at": "2026-12-17T00:34:59+00:00",
+   "collected_at": "2026-12-17T02:13:29.703066+00:00",
+   "title_ko": "AST 디프와 서브에이전트 지원하는 Rust 터미널 AI 코딩 툴",
+   "summary_ko": "Rust 기반으로 가볍고 빠른 동작과 멀티 서브에이전트 오케스트레이션을 지원하는 터미널 코딩 에이전트입니다.",
+   "category": "팁",
+   "tags": [
+    "코딩",
+    "AI 에이전트",
+    "오픈소스"
+   ]
+  },
+  {
+   "id": "88fc39d3e8fd6bb0",
+   "url": "https://news.hada.io/topic?id=39145&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Sculta - AI 에이전트를 위한 1.7MB짜리 3D 모델링 엔진",
+   "published_at": "2026-12-17T00:30:02+00:00",
+   "collected_at": "2026-12-17T02:13:29.703066+00:00",
+   "title_ko": "AI 에이전트를 위한 3D 모델링 엔진 'Sculta'",
+   "summary_ko": "AI 에이전트가 코드를 통해 3D 모델을 자율 생성하고 검증할 수 있도록 Rust로 개발된 초경량 엔진입니다.",
+   "category": "참고",
+   "tags": [
+    "AI 에이전트",
+    "오픈소스"
+   ]
+  },
+  {
+   "id": "578819d0083c56ab",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "source": "TechCrunch",
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "published_at": "2026-12-17T00:21:58+00:00",
+   "collected_at": "2026-12-17T02:12:51.380403+00:00",
+   "title_ko": "오픈AI·앤스로픽, 경쟁 격화로 안전 기준 완화 의혹",
+   "summary_ko": "전직 연구원들의 증언에 따르면 상업적 압박과 치열한 경쟁으로 인해 주요 AI 기업들이 자체 안전 기준을 타협했습니다.",
+   "category": "중요",
+   "tags": [
+    "OpenAI",
+    "Anthropic",
+    "규제"
+   ]
+  },
+  {
+   "id": "4355db63ce5c03c4",
+   "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+   "source": "Simon Willison",
+   "title": "Datasette Enrichments (Datasette Advent Day 16)",
+   "published_at": "2026-12-16T23:54:15+00:00",
+   "collected_at": "2026-12-17T02:13:15.034504+00:00",
+   "title_ko": "데이터셋 에이전트 연동 지원하는 'Datasette Enrichments'",
+   "summary_ko": "테이블 데이터 변환을 지원하는 Datasette Enrichments에 에이전트 기능이 추가되어 자동 설정이 가능해졌습니다.",
+   "category": "팁",
+   "tags": [
+    "AI 에이전트"
+   ]
+  },
+  {
+   "id": "ae943c8f3d36a08c",
+   "url": "https://news.ycombinator.com/item?id=50927814",
+   "source": "Hacker News",
+   "title": "I don't want your goddamn Claude output",
+   "published_at": "2026-12-16T23:28:40+00:00",
+   "collected_at": "2026-12-17T02:13:09.492726+00:00",
+   "title_ko": "Claude 생성 결과물의 무분별한 공유에 대한 개발자들의 불만",
+   "summary_ko": "AI가 생성한 긴 텍스트를 무비판적으로 타인에게 검증 요구하는 관행에 대한 업계의 비판적 목소리가 커지고 있습니다.",
+   "category": "참고",
+   "tags": [
+    "Claude"
+   ]
+  },
+  {
+   "id": "7ae2946bb0aa9f2e",
+   "url": "https://wisdomtable.ai/",
+   "source": "Hacker News",
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "published_at": "2026-12-16T23:02:25+00:00",
+   "collected_at": "2026-12-17T02:13:09.492726+00:00",
+   "title_ko": "80세 개발자가 Claude와 함께 구축한 AI 지혜의 놀이터",
+   "summary_ko": "프로그래밍 경험이 없는 80세 노인이 AI와의 대화만을 활용해 역사적 인물들의 페르소나와 대화하는 웹 서비스를 개발했습니다.",
+   "category": "참고",
+   "tags": [
+    "Claude"
+   ]
+  },
+  {
+   "id": "bb055cd90ab243c4",
+   "url": "https://news.hada.io/topic?id=39142&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Gemini Live 1과 Gemini Live Duplex 1 - 다국어 음성 에이전트용 모델과 전이중 영상 대화 모델",
+   "published_at": "2026-12-16T22:47:04+00:00",
+   "collected_at": "2026-12-17T02:13:29.703066+00:00",
+   "title_ko": "구글, 실시간 음성·영상 대화 모델 'Gemini Live' 시리즈 공개",
+   "summary_ko": "70개 이상 언어를 지원하는 다국어 음성 모델과 전이중 방식의 실시간 영상 대화 모델이 공개되어 성능 벤치마크 1위에 올랐습니다.",
+   "category": "중요",
+   "tags": [
+    "Google",
+    "Gemini"
+   ]
+  },
+  {
+   "id": "a4d92262a4cbccc5",
+   "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+   "source": "Simon Willison",
+   "title": "xkcd 3338: Internet Friends",
+   "published_at": "2026-12-16T22:17:40+00:00",
+   "collected_at": "2026-12-17T02:13:15.034504+00:00",
+   "title_ko": "생성형 AI와 인터넷 친구들을 다룬 xkcd 만화",
+   "summary_ko": "생성형 AI와 LLM 시대의 인터넷 역사를 다룬 장편 xkcd 만화가 공개되어 주목을 받고 있다.",
+   "category": "참고",
+   "tags": [
+    "generative-ai",
+    "LLM"
+   ]
+  },
+  {
+   "id": "0e555d8606ec1bbe",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "source": "TechCrunch",
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "published_at": "2026-12-16T22:01:11+00:00",
+   "collected_at": "2026-12-17T02:12:51.380403+00:00",
+   "title_ko": "구글, 최초의 사이버 보안 전용 프론티어 모델 '타이타늄' 출시",
+   "summary_ko": "구글이 핵심 시스템의 제로데이 취약점을 발견하는 데 기여한 최초의 사이버 보안 전용 프론티어 AI 모델 '타이타늄'을 공개했다.",
+   "category": "속보",
+   "tags": [
+    "Google",
+    "Gemini",
+    "보안"
+   ]
+  },
+  {
+   "id": "a71bd5054116df99",
+   "url": "https://dev.meta.ai/models/muse-ember",
+   "source": "Hacker News",
+   "title": "Muse Ember 1.1",
+   "published_at": "2026-12-16T20:31:53+00:00",
+   "collected_at": "2026-12-17T02:13:09.492726+00:00",
+   "title_ko": "메타, 'Muse Ember 1.1' 모델 공개",
+   "summary_ko": "메타가 개발자 플랫폼을 통해 새로운 AI 모델인 Muse Ember 1.1을 공개했다.",
+   "category": "속보",
+   "tags": [
+    "Meta",
+    "오픈소스"
+   ]
+  },
+  {
+   "id": "c2d84007833d23a2",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+   "source": "Hacker News",
+   "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+   "published_at": "2026-12-16T19:15:05+00:00",
+   "collected_at": "2026-12-17T02:13:09.492726+00:00",
+   "title_ko": "클로드 등이 발견한 수학 정리에 대한 추가 연구 발표",
+   "summary_ko": "AI 모델이 수학 연구에 기여한 Alpöge–Anon–Claude 관련 연구의 후속 수학 정리가 발표되었다.",
+   "category": "참고",
+   "tags": [
+    "Claude",
+    "수학"
+   ]
+  },
   {
    "id": "5ca7b199bdd4ca18",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218503",
@@ -95,6 +349,51 @@
    ]
   },
   {
+   "id": "bfc94a6a68f60ae3",
+   "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+   "source": "Hacker News",
+   "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+   "published_at": "2026-12-16T16:24:50+00:00",
+   "collected_at": "2026-12-17T02:13:14.875895+00:00",
+   "title_ko": "RTX 4090 두 장으로 온수와 AI를 구동하는 온수기 등장",
+   "summary_ko": "RTX 4090 GPU 두 개를 탑재해 샤워용 온수를 데우고 AI 연산을 수행하는 독특한 월 구독형 하드웨어가 화제다.",
+   "category": "참고",
+   "tags": [
+    "NVIDIA",
+    "하드웨어"
+   ]
+  },
+  {
+   "id": "80bbb0937fe62e44",
+   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "source": "Hacker News",
+   "title": "AI undermines decades of research on effective problem solving",
+   "published_at": "2026-12-16T16:23:17+00:00",
+   "collected_at": "2026-12-17T02:13:09.492726+00:00",
+   "title_ko": "AI가 수십 년간의 효과적인 문제 해결 연구를 뒤흔들다",
+   "summary_ko": "인공지능의 발전이 기존의 문제 해결 및 문제 발굴(problem finding)에 대한 전통적인 연구 접근 방식에 큰 변화를 주고 있다.",
+   "category": "중요",
+   "tags": [
+    "AI",
+    "연구"
+   ]
+  },
+  {
+   "id": "5e50b562eab361bc",
+   "url": "https://www.allstate.com/serviceupdate",
+   "source": "Hacker News",
+   "title": "Allstate has been attacked almost continuously by AI tools",
+   "published_at": "2026-12-16T16:22:03+00:00",
+   "collected_at": "2026-12-17T02:13:09.492726+00:00",
+   "title_ko": "올스테이트, AI 도구들의 지속적인 공격에 시달려",
+   "summary_ko": "보험사 올스테이트가 자동화된 AI 기반 도구들로부터 지속적인 사이버 공격을 받고 있다고 밝혔다.",
+   "category": "중요",
+   "tags": [
+    "AI",
+    "보안"
+   ]
+  },
+  {
    "id": "74acb299a47c4139",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218516",
    "source": "AI타임스",
@@ -124,6 +423,37 @@
    ]
   },
   {
+   "id": "23695ecd0b830734",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "source": "DeepMind",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "published_at": "2026-12-16T16:00:35+00:00",
+   "collected_at": "2026-12-17T02:13:04.875690+00:00",
+   "title_ko": "구글 딥마인드, 제미니 타이타늄으로 사이버 방어력 강화",
+   "summary_ko": "구글 딥마인드가 제미니 기반의 '타이타늄' 모델을 통해 프론티어 수준의 사이버 보안 방어 능력을 발전시키고 있다.",
+   "category": "중요",
+   "tags": [
+    "Google",
+    "Gemini",
+    "보안"
+   ]
+  },
+  {
+   "id": "9416cef38355a076",
+   "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "source": "Hacker News",
+   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+   "published_at": "2026-12-16T15:54:59+00:00",
+   "collected_at": "2026-12-17T02:13:14.875895+00:00",
+   "title_ko": "구글, FTC 합의로 AI 모드 제외 권한 및 10억 달러 지급",
+   "summary_ko": "구글이 미국 FTC와의 합의를 통해 학교에 AI 모드 선택 거부권을 부여하고 10억 달러를 지불하기로 했다. AI 교육 도입에 대한 규제와 반발이 거세지는 가운데 나온 주요 조치다.",
+   "category": "중요",
+   "tags": [
+    "Google",
+    "규제"
+   ]
+  },
+  {
    "id": "e6e025b1f0b2f8d5",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218514",
    "source": "AI타임스",
@@ -135,6 +465,21 @@
    "category": "중요",
    "tags": [
     "로보틱스"
+   ]
+  },
+  {
+   "id": "07fc61cf5d9f9304",
+   "url": "https://github.com/saadkamal/opensky",
+   "source": "Hacker News",
+   "title": "Opensky – Open-source alternative to OpenAI Skydive",
+   "published_at": "2026-12-16T15:19:06+00:00",
+   "collected_at": "2026-12-17T02:13:09.492726+00:00",
+   "title_ko": "오픈스카이: 오픈소스 OpenAI Skydive 대안 공개",
+   "summary_ko": "OpenAI Skydive의 오픈소스 대안인 Opensky가 깃허브에 공개됐다. 개발자들이 자체적으로 네트워크 분석과 시각화를 수행할 수 있는 도구를 제공한다.",
+   "category": "참고",
+   "tags": [
+    "오픈소스",
+    "OpenAI"
    ]
   },
   {
@@ -236,6 +581,21 @@
    "category": "중요",
    "tags": [
     "AI 에이전트"
+   ]
+  },
+  {
+   "id": "c871c7e258dc7245",
+   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "source": "TechCrunch",
+   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "published_at": "2026-12-16T14:00:00+00:00",
+   "collected_at": "2026-12-17T02:12:51.380403+00:00",
+   "title_ko": "어도비, 포토샵과 라이트룸에 생성형 AI 기능 비활성화 옵션 추가",
+   "summary_ko": "사진작가들의 불만과 이미지 진위 논란을 반영해 어도비가 생성형 채우기 등 AI 편집 기능을 끌 수 있는 설정을 제공하기로 했다. 크리에이터들의 선택권이 넓어질 것으로 보인다.",
+   "category": "중요",
+   "tags": [
+    "AI 에이전트",
+    "규제"
    ]
   },
   {
@@ -636,6 +996,36 @@
    ]
   },
   {
+   "id": "714dc2c9fa2f1cf1",
+   "url": "https://arxiv.org/abs/2612.19018",
+   "source": "Hacker News",
+   "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+   "published_at": "2026-12-15T15:44:26+00:00",
+   "collected_at": "2026-12-17T02:13:14.875895+00:00",
+   "title_ko": "HarnessKG: LLM 컨텍스트 엔지니어링을 위한 하이퍼그래프 메모리",
+   "summary_ko": "LLM의 컨텍스트 한계를 극복하고 기억 능력을 향상시키기 위한 새로운 하이퍼그래프 메모리 구조인 HarnessKG가 아카이브에 공개됐다. 향후 복잡한 추론 성능 개선에 기여할 것으로 기대된다.",
+   "category": "참고",
+   "tags": [
+    "LLM",
+    "오픈소스"
+   ]
+  },
+  {
+   "id": "c287a31354987b33",
+   "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+   "source": "Hacker News",
+   "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+   "published_at": "2026-12-15T15:15:41+00:00",
+   "collected_at": "2026-12-17T02:13:14.875895+00:00",
+   "title_ko": "OpenAI, 수학 난제 '빌 추측' 해결 논문 발표",
+   "summary_ko": "OpenAI가 수학의 난제 중 하나인 '빌 추측(Beal's Conjecture)'을 해결했다는 내용의 사전 인쇄(preprint) 논문을 공개했다. AI의 고도화된 수학적 추론 능력을 보여주는 사례다.",
+   "category": "속보",
+   "tags": [
+    "OpenAI",
+    "GPT"
+   ]
+  },
+  {
    "id": "7b1a45eb0a6a905c",
    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
    "source": "Hugging Face",
@@ -661,6 +1051,21 @@
    "category": "참고",
    "tags": [
     "Google"
+   ]
+  },
+  {
+   "id": "ee80c8b267d0d138",
+   "url": "https://go.dev/blog/llm-era",
+   "source": "Hacker News",
+   "title": "Go Contributions in the LLM Era",
+   "published_at": "2026-12-15T14:53:47+00:00",
+   "collected_at": "2026-12-17T02:13:14.875895+00:00",
+   "title_ko": "LLM 시대의 Go 언어 기여도 분석",
+   "summary_ko": "AI와 LLM 도입이 확산되는 시점에서 Go 언어 생태계와 개발 문화에 미친 영향과 기여 방식을 분석한 공식 블로그 글이다.",
+   "category": "참고",
+   "tags": [
+    "코딩",
+    "LLM"
    ]
   },
   {
@@ -2569,417 +2974,6 @@
    "tags": [
     "오픈소스",
     "코딩"
-   ]
-  },
-  {
-   "id": "7980eefe0b372c6f",
-   "url": "https://news.hada.io/topic?id=38782&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "Show GN: RemoteDebug - Tailscale로 iPhone에 Debug 빌드를 무선 설치하고 AI 에이전트 작업을 실기기에서 검토...",
-   "published_at": "2026-12-11T01:56:58+00:00",
-   "collected_at": "2026-12-11T03:15:41.658731+00:00",
-   "title_ko": "Tailscale 활용 무선 디버깅 도구 'RemoteDebug'",
-   "summary_ko": "맥에서 빌드한 iOS 앱을 무선으로 아이폰에 설치하고 AI 코딩 에이전트와 연동해 실기기 테스트를 돕는 오픈소스 도구입니다. 개발 생산성 향상에 유용합니다.",
-   "category": "팁",
-   "tags": [
-    "코딩",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "ecde0a77ccb9ab19",
-   "url": "https://news.hada.io/topic?id=38781&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "작게 잡은 목표가 에이전트의 병목이다",
-   "published_at": "2026-12-11T01:56:13+00:00",
-   "collected_at": "2026-12-11T03:15:41.658731+00:00",
-   "title_ko": "AI 에이전트의 효율적 활용을 위한 더 큰 목표 설정",
-   "summary_ko": "에이전트에게 단순 반복 업무를 넘어 검증 가능한 대규모 목표를 맡겨야 실질적인 생산성 향상과 사업적 혁신을 이룰 수 있다는 분석입니다.",
-   "category": "참고",
-   "tags": [
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "55d5da9e87df5fc4",
-   "url": "https://news.hada.io/topic?id=38779&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "GitHub Copilot 코드 리뷰 심각도 필터",
-   "published_at": "2026-12-11T01:33:58+00:00",
-   "collected_at": "2026-12-11T03:15:41.658731+00:00",
-   "title_ko": "GitHub 코파일럿, 코드 리뷰 심각도 필터 기능 추가",
-   "summary_ko": "GitHub 코파일럿의 코드 리뷰 기능에 심각도 필터가 도입되어 사소한 제안을 제외하고 중요한 피드백만 골라 볼 수 있게 되었습니다.",
-   "category": "속보",
-   "tags": [
-    "코딩"
-   ]
-  },
-  {
-   "id": "263e403ca27cf405",
-   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-   "source": "TechCrunch",
-   "title": "Nvidia’s stock gives back its Huang bump entirely",
-   "published_at": "2026-12-11T00:55:42+00:00",
-   "collected_at": "2026-12-11T03:15:12.408244+00:00",
-   "title_ko": "엔비디아 주가, 젠슨 황 청문회 이전 수준으로 반납",
-   "summary_ko": "젠슨 황 CEO의 의회 청문회 관련 발언 이후 엔비디아의 주가가 상승폭을 대부분 반납했습니다. 규제 리스크에 대한 시장의 우려가 반영된 결과입니다.",
-   "category": "참고",
-   "tags": [
-    "NVIDIA",
-    "투자"
-   ]
-  },
-  {
-   "id": "4de50612ae85d357",
-   "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-   "source": "The Verge",
-   "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-   "published_at": "2026-12-10T21:59:56+00:00",
-   "collected_at": "2026-12-11T03:15:12.549307+00:00",
-   "title_ko": "애플 홈뷰 소프트웨어 업데이트로 서드파티 AI 챗봇 지원",
-   "summary_ko": "애플의 스마트 디스플레이 홈뷰가 최신 업데이트를 통해 챗GPT, 제미나이, 클로드 등 서드파티 AI 챗봇과의 음성 대화를 지원하기 시작했습니다.",
-   "category": "속보",
-   "tags": [
-    "OpenAI",
-    "Anthropic",
-    "Google"
-   ]
-  },
-  {
-   "id": "34bd10baf40b7da1",
-   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-   "source": "The Verge",
-   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-   "published_at": "2026-12-10T21:28:16+00:00",
-   "collected_at": "2026-12-11T03:15:12.549307+00:00",
-   "title_ko": "엔비디아, 칩 밀수 방지 위해 AI 클라우드 시스템 소유권 유지",
-   "summary_ko": "엔비디아가 밀수 방지 대책으로 지역 클라우드 사업자에게 공급하는 AI 컴퓨팅 시스템의 소유권을 직접 유지하겠다고 밝혔습니다. 규제 강화에 대응하는 핵심 조치입니다.",
-   "category": "중요",
-   "tags": [
-    "NVIDIA",
-    "규제",
-    "반도체"
-   ]
-  },
-  {
-   "id": "bc75fa07105947cc",
-   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-   "source": "Google AI",
-   "title": "Search Live adds new visual responses for your voice conversations.",
-   "published_at": "2026-12-10T17:00:00+00:00",
-   "collected_at": "2026-12-11T03:15:25.986252+00:00",
-   "title_ko": "구글 검색 라이브, 음성 대화용 시각적 응답 추가",
-   "summary_ko": "구글 검색 라이브가 음성 대화 중 시각적 응답을 제공하는 기능을 추가하여 사용자 경험을 향상시켰습니다.",
-   "category": "속보",
-   "tags": [
-    "Google",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "6ea6e0d3bff110e2",
-   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-   "source": "TechCrunch",
-   "title": "Instinct brings its AI agent to Google Messages with RCS support",
-   "published_at": "2026-12-10T16:39:55+00:00",
-   "collected_at": "2026-12-11T03:15:12.408244+00:00",
-   "title_ko": "인스팅트, RCS 지원으로 구글 메시지에 AI 에이전트 도입",
-   "summary_ko": "AI 비서 인스팅트가 구글과의 파트너십을 통해 별도의 앱 설치 없이 RCS를 통해 구글 메시지에서 사용 가능해졌습니다.",
-   "category": "속보",
-   "tags": [
-    "Google",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "cf110853a2fa5f53",
-   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-   "source": "Hugging Face",
-   "title": "Training the next Olmo with Google Cloud TPUs",
-   "published_at": "2026-12-10T15:05:52+00:00",
-   "collected_at": "2026-12-11T03:15:26.496538+00:00",
-   "title_ko": "구글 클라우드 TPU로 차세대 Olmo 학습",
-   "summary_ko": "구글 클라우드의 TPU 인프라를 활용하여 오픈소스 모델인 Olmo의 차세대 버전 학습을 진행합니다.",
-   "category": "참고",
-   "tags": [
-    "Google",
-    "오픈소스",
-    "반도체"
-   ]
-  },
-  {
-   "id": "6038a12fae6783ab",
-   "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-   "source": "The Verge",
-   "title": "Meet the man who designed Anthropic’s wild corporate structure",
-   "published_at": "2026-12-10T15:00:00+00:00",
-   "collected_at": "2026-12-11T03:15:12.549307+00:00",
-   "title_ko": "앤스로픽의 독특한 기업 지배구조 설계 배경",
-   "summary_ko": "하버드 로스쿨 교수 노아 펠드먼이 설계한 앤스로픽의 특이한 지배구조와 장기 혜택 신탁(LTBT) 체계의 의미를 다룹니다.",
-   "category": "참고",
-   "tags": [
-    "Anthropic",
-    "규제"
-   ]
-  },
-  {
-   "id": "26704865ba4f1c54",
-   "url": "https://openai.com/index/honoring-human-rights-defenders",
-   "source": "OpenAI",
-   "title": "Honoring human rights defenders",
-   "published_at": "2026-12-10T14:00:00+00:00",
-   "collected_at": "2026-12-11T03:15:25.780521+00:00",
-   "title_ko": "인권 옹호자를 위한 OpenAI 보안 및 데이터 관리 리소스 제공",
-   "summary_ko": "세계 인권의 날을 맞아 OpenAI가 인권 활동가들을 위한 AI 보안 및 계정 관리 가이드를 공유했습니다.",
-   "category": "참고",
-   "tags": [
-    "OpenAI",
-    "규제"
-   ]
-  },
-  {
-   "id": "97e3b186177b2f3a",
-   "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-   "source": "The Verge",
-   "title": "I wore Google’s trendy new AI glasses for a week",
-   "published_at": "2026-12-10T14:00:00+00:00",
-   "collected_at": "2026-12-11T03:15:12.549307+00:00",
-   "title_ko": "구글의 새로운 AI 안경 체험기",
-   "summary_ko": "안드로이드 XR 안경을 통해 제미나이(Gemini)와 음성으로 소통하며 주변 장소를 추천받는 AI 글래스 사용 경험을 소개합니다.",
-   "category": "속보",
-   "tags": [
-    "Google",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "309d0c9ecfc1484b",
-   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-   "source": "DeepMind",
-   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-   "published_at": "2026-12-10T13:59:25+00:00",
-   "collected_at": "2026-12-11T03:15:26.224977+00:00",
-   "title_ko": "알파폴드 키놈으로 세포 내부 신호 전달 지도화",
-   "summary_ko": "알파폴드 키놈이 3D 단백질 구조를 활용해 6개 종의 세포 신호 전달 체계를 매핑하는 데 활용됩니다.",
-   "category": "중요",
-   "tags": [
-    "Google",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "f21ee4ef23ad2b69",
-   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-   "source": "OpenAI",
-   "title": "Reconstructing molecular structures with AI",
-   "published_at": "2026-12-10T08:00:00+00:00",
-   "collected_at": "2026-12-11T03:15:25.780521+00:00",
-   "title_ko": "AI를 활용한 분자 구조 재구성 연구",
-   "summary_ko": "OpenAI와 Ligo Biosciences가 공동 개발한 CryoAnalysisBench를 통해 AI가 분자 구조 분석에서 전문가 수준의 결과를 냈습니다.",
-   "category": "중요",
-   "tags": [
-    "OpenAI",
-    "GPT"
-   ]
-  },
-  {
-   "id": "349bca1a08ccae47",
-   "url": "https://huggingface.co/blog/phonon-15-languages",
-   "source": "Hugging Face",
-   "title": "Phonon TTS now speaks 15 languages",
-   "published_at": "2026-12-10T00:00:00+00:00",
-   "collected_at": "2026-12-11T03:15:26.496538+00:00",
-   "title_ko": "포논 TTS, 15개 언어 지원 확대",
-   "summary_ko": "음성 합성 모델인 Phonon TTS가 지원 언어를 15개로 늘려 글로벌 활용성을 높였습니다.",
-   "category": "속보",
-   "tags": [
-    "오픈소스"
-   ]
-  },
-  {
-   "id": "f213d469e56914e6",
-   "url": "https://huggingface.co/blog/color-speech",
-   "source": "Hugging Face",
-   "title": "Accelerating Color’s beta development with open models",
-   "published_at": "2026-12-10T00:00:00+00:00",
-   "collected_at": "2026-12-11T03:15:26.496538+00:00",
-   "title_ko": "오픈 모델을 활용한 Color의 베타 개발 가속화",
-   "summary_ko": "오픈소스 모델을 도입하여 Color의 베타 서비스 개발 속도를 높인 사례를 소개합니다.",
-   "category": "참고",
-   "tags": [
-    "오픈소스"
-   ]
-  },
-  {
-   "id": "3b535143f8aa33bc",
-   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-   "source": "Hugging Face",
-   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-   "published_at": "2026-12-10T00:00:00+00:00",
-   "collected_at": "2026-12-11T03:15:26.496538+00:00",
-   "title_ko": "EU AI 오피스의 유해 조작 평가를 위한 표준화된 공개 보고",
-   "summary_ko": "유럽연합(EU) AI 오피스의 규제 기준에 맞춘 유해 조작 평가 체계와 표준화된 보고 방안이 논의됩니다.",
-   "category": "중요",
-   "tags": [
-    "규제",
-    "오픈소스"
-   ]
-  },
-  {
-   "id": "bbd0e49b6ee3330c",
-   "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-   "source": "TechCrunch",
-   "title": "AI’s Jevons paradox may be losing steam",
-   "published_at": "2026-12-09T20:04:30+00:00",
-   "collected_at": "2026-12-09T20:35:40.323748+00:00",
-   "title_ko": "AI 인프라 투자 열풍 정당화하던 제본스 역설 둔화 조짐",
-   "summary_ko": "시타델 시큐리티스와 램프의 연구에 따르면 AI 인프라 지출 붐을 정당화했던 제본스 역설이 한계에 부딪히기 시작했습니다.",
-   "category": "참고",
-   "tags": [
-    "투자",
-    "반도체",
-    "인프라"
-   ]
-  },
-  {
-   "id": "5c704b4608b072c2",
-   "url": "https://news.hada.io/topic?id=38690&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "Anthropic, Claude의 보안 시스템 해킹 악용 차단 추진",
-   "published_at": "2026-12-09T19:34:12+00:00",
-   "collected_at": "2026-12-09T20:36:02.245702+00:00",
-   "title_ko": "앤스로픽, 클로드의 암호 체계 해킹 악용 방지 보안 강화",
-   "summary_ko": "앤스로픽이 디지털 인프라 암호 해독에 클로드가 악용되는 것을 막기 위해 안전장치와 사용 정책을 강화했습니다.",
-   "category": "중요",
-   "tags": [
-    "Anthropic",
-    "Claude",
-    "보안"
-   ]
-  },
-  {
-   "id": "4fd2cc89ad01d2aa",
-   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-   "source": "Hugging Face",
-   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-   "published_at": "2026-12-09T19:14:53+00:00",
-   "collected_at": "2026-12-09T20:35:54.171047+00:00",
-   "title_ko": "소형 언어 모델과 엔비디아 GB10으로 24시간 만에 개발하기",
-   "summary_ko": "레노버 워크스테이션과 엔비디아 하드웨어를 활용해 소형 언어 모델(SLM) 기반 어플리케이션을 단 하루 만에 구축하는 방법을 소개합니다.",
-   "category": "팁",
-   "tags": [
-    "NVIDIA",
-    "오픈소스",
-    "코딩"
-   ]
-  },
-  {
-   "id": "0e8074df34c83910",
-   "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-   "source": "TechCrunch",
-   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-   "published_at": "2026-12-09T19:00:00+00:00",
-   "collected_at": "2026-12-09T20:35:40.323748+00:00",
-   "title_ko": "클로드, 동료들이 만든 아티팩트 찾는 탐색 페이지 출시",
-   "summary_ko": "앤스로픽이 사용자들이 공유한 공용 아티팩트를 쉽게 찾아볼 수 있는 큐레이션 탐색 페이지를 선보였습니다.",
-   "category": "속보",
-   "tags": [
-    "Anthropic",
-    "Claude"
-   ]
-  },
-  {
-   "id": "0289242467c882d1",
-   "url": "https://news.hada.io/topic?id=38689&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "정리 경제를 넘어서",
-   "published_at": "2026-12-09T18:50:55+00:00",
-   "collected_at": "2026-12-09T20:36:02.245702+00:00",
-   "title_ko": "수학계의 정리 증명 패러다임을 흔드는 AI의 등장",
-   "summary_ko": "AI가 수학적 정리 증명의 중심에 서면서 기존 수학계의 평가 체계와 지위 배분 방식에 변화가 나타나고 있습니다.",
-   "category": "참고",
-   "tags": [
-    "AI 에이전트",
-    "연구"
-   ]
-  },
-  {
-   "id": "2d3a46e990125dd6",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218250",
-   "source": "AI타임스",
-   "title": "AI 코딩 에이전트, 작업 1%에서 전체 오류 비용의 20% 발생",
-   "published_at": "2026-12-09T18:21:58+00:00",
-   "collected_at": "2026-12-09T20:36:01.038919+00:00",
-   "title_ko": "AI 코딩 에이전트, 극소수 작업에서 전체 오류 비용의 20% 발생",
-   "summary_ko": "아폴로 리서치 조사 결과 AI 코딩 에이전트 오류 비용의 상당 부분이 극소수의 대형 작업에 집중되는 것으로 나타났습니다.",
-   "category": "중요",
-   "tags": [
-    "AI 에이전트",
-    "코딩",
-    "보안"
-   ]
-  },
-  {
-   "id": "b510ae32d92149c2",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218259",
-   "source": "AI타임스",
-   "title": "AI 토큰 사용량 1년 새 25배 증가...에이전트가 79% 차지",
-   "published_at": "2026-12-09T18:05:25+00:00",
-   "collected_at": "2026-12-09T20:36:01.038919+00:00",
-   "title_ko": "1년 새 25배 폭증한 AI 토큰 사용량, 에이전트가 79% 차지",
-   "summary_ko": "오픈라우터 보고서에 따르면 AI 에이전트가 토큰 소비의 대부분을 주도하며 저렴한 오픈웨이트 모델 이용이 급증했습니다.",
-   "category": "중요",
-   "tags": [
-    "AI 에이전트",
-    "오픈소스",
-    "투자"
-   ]
-  },
-  {
-   "id": "550e879ddd76b94f",
-   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "source": "OpenAI",
-   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "published_at": "2026-12-09T18:00:00+00:00",
-   "collected_at": "2026-12-09T20:35:53.498231+00:00",
-   "title_ko": "OpenAI-문샷, 폭력 예방 위한 ChatGPT 안전장치 강화",
-   "summary_ko": "OpenAI와 문샷이 폭력 관련 해로움을 예방하기 위해 채팅 내 경고 및 일시적 계정 일시 중지 기능을 도입합니다.",
-   "category": "중요",
-   "tags": [
-    "OpenAI",
-    "ChatGPT"
-   ]
-  },
-  {
-   "id": "5c362c3d49b56d6d",
-   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-   "source": "TechCrunch",
-   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-   "published_at": "2026-12-09T17:50:19+00:00",
-   "collected_at": "2026-12-09T20:35:40.323748+00:00",
-   "title_ko": "구글 AI 에이전트 미니와 메타 뮤즈 메신저 도입",
-   "summary_ko": "구글이 AI 에이전트 '미니'를 출시하고 메타가 메신저에 '뮤즈'를 통합하여 사용자 접근성을 높입니다.",
-   "category": "속보",
-   "tags": [
-    "Google",
-    "Meta",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "4b1864f487e59a44",
-   "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-   "source": "TechCrunch",
-   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-   "published_at": "2026-12-09T17:47:47+00:00",
-   "collected_at": "2026-12-09T20:35:40.323748+00:00",
-   "title_ko": "미국 앱스토어 무료 앱 1위 재탈환한 ChatGPT",
-   "summary_ko": "ChatGPT가 미국 앱스토어에서 다시 가장 많이 다운로드된 무료 아이폰 앱에 올랐습니다.",
-   "category": "참고",
-   "tags": [
-    "OpenAI",
-    "ChatGPT",
-    "Gemini"
    ]
   }
  ]
