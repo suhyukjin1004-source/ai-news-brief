@@ -1,8 +1,39 @@
 {
- "updated_at": "2026-12-19T22:56:51.955431+00:00",
+ "updated_at": "2026-12-20T01:48:34.247701+00:00",
  "generator": "gemini/gemini-3.5-flash-lite",
  "count": 200,
  "items": [
+  {
+   "id": "b7a62127649c06a6",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218654",
+   "source": "AI타임스",
+   "title": "콘솔 전용 'GTA 6', 출시 2주 만에 PC서 실행...AI가 불법 복제도 가속",
+   "published_at": "2026-12-20T09:56:07+00:00",
+   "collected_at": "2026-12-20T01:48:30.651679+00:00",
+   "title_ko": "AI 코딩 도구로 GTA 6 PC 버전 비공식 구현",
+   "summary_ko": "게임 팬들이 앤트로픽의 클로드 등 AI 도구를 활용해 콘솔 전용 GTA 6를 PC에서 실행하는 버전을 개발했습니다. AI가 불법 복제와 비공식 이식을 가속화하고 있다는 우려가 나옵니다.",
+   "category": "속보",
+   "tags": [
+    "Claude",
+    "AI 에이전트",
+    "코딩"
+   ]
+  },
+  {
+   "id": "32b52c07aecaf155",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218650",
+   "source": "AI타임스",
+   "title": "미 FAA, AI에 항공관제 맡기는 방안 추진...내부선 \"여객기 충돌 위험\"",
+   "published_at": "2026-12-20T07:52:22+00:00",
+   "collected_at": "2026-12-20T01:48:30.651679+00:00",
+   "title_ko": "미 FAA, AI 항공관제 도입 추진에 안전성 우려",
+   "summary_ko": "미 연방항공청이 항공교통 관제에 AI를 도입하는 방안을 추진 중이나, 오작동으로 인한 충돌 위험 등 내부 고발이 제기되었습니다.",
+   "category": "중요",
+   "tags": [
+    "규제",
+    "AI 에이전트"
+   ]
+  },
   {
    "id": "eccb7d8d53fe6e7a",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218649",
@@ -17,6 +48,81 @@
     "Anthropic",
     "Claude",
     "규제"
+   ]
+  },
+  {
+   "id": "b34e890b7dde0a76",
+   "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+   "source": "Simon Willison",
+   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+   "published_at": "2026-12-19T23:56:01+00:00",
+   "collected_at": "2026-12-20T01:48:17.613760+00:00",
+   "title_ko": "Datasette 생태계 구축에 활용된 AI 도구",
+   "summary_ko": "datasette.io와 관련 서비스들이 MacWhisper와 Claude Code 같은 AI 도구를 활용해 어떻게 구축되었는지 소개합니다.",
+   "category": "팁",
+   "tags": [
+    "Claude",
+    "코딩"
+   ]
+  },
+  {
+   "id": "4ad1728e6c0715b5",
+   "url": "https://news.hada.io/topic?id=39328&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Claude 구독을 해지하고 AI 연구의 개방성을 지키자",
+   "published_at": "2026-12-19T23:34:21+00:00",
+   "collected_at": "2026-12-20T01:48:31.360660+00:00",
+   "title_ko": "앤트로픽 모델 제한에 반발하는 'Dump Claude' 캠페인",
+   "summary_ko": "앤트로픽의 폐쇄적인 모델 개발 정책과 사전 학습 제한에 반발하여 Claude 구독을 해지하고 오픈소스 지지를 촉구하는 캠페인이 확산하고 있습니다.",
+   "category": "중요",
+   "tags": [
+    "Anthropic",
+    "Claude",
+    "오픈소스"
+   ]
+  },
+  {
+   "id": "3adbe1536495d705",
+   "url": "https://news.hada.io/topic?id=39327&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "알리바바, 한 번에 최대 45초 영상을 생성하는 AI 모델 HappyWan 공개",
+   "published_at": "2026-12-19T23:00:06+00:00",
+   "collected_at": "2026-12-20T01:48:31.360660+00:00",
+   "title_ko": "알리바바, 45초 장편 영상 생성 AI 'HappyWan' 공개",
+   "summary_ko": "알리바바가 최대 45초 분량의 영상과 오디오를 한 번에 생성하고 일관성을 유지하는 차세대 AI 영상 모델 HappyWan을 공개했습니다.",
+   "category": "속보",
+   "tags": [
+    "오픈소스"
+   ]
+  },
+  {
+   "id": "7bbd39d1de256f50",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "source": "Hacker News",
+   "title": "Don't pay Claude API rates",
+   "published_at": "2026-12-19T22:47:07+00:00",
+   "collected_at": "2026-12-20T01:48:16.046250+00:00",
+   "title_ko": "클로드 API 비용 절감을 위한 대안 제시",
+   "summary_ko": "개발자들이 높은 Claude API 비용을 우회하고 효율적으로 활용할 수 있는 방법에 대한 기술 블로그 공유입니다.",
+   "category": "팁",
+   "tags": [
+    "Claude",
+    "코딩"
+   ]
+  },
+  {
+   "id": "288ef238c5556fea",
+   "url": "https://news.hada.io/topic?id=39326&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "이제 Claude를 떠날 때다",
+   "published_at": "2026-12-19T22:30:40+00:00",
+   "collected_at": "2026-12-20T01:48:31.360660+00:00",
+   "title_ko": "Yann LeCun, Claude 탈퇴 움직임 동조",
+   "summary_ko": "메타의 수석 AI 과학자 얀 르쿤이 Claude 구독 및 이용을 중단하자는 'Declaude' 캠페인성 주장에 동조를 표명했습니다.",
+   "category": "참고",
+   "tags": [
+    "Anthropic",
+    "Claude"
    ]
   },
   {
@@ -137,6 +243,20 @@
     "xAI",
     "GPT",
     "AI 에이전트"
+   ]
+  },
+  {
+   "id": "ac17a9ca214741b3",
+   "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+   "source": "Hacker News",
+   "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+   "published_at": "2026-12-19T20:04:52+00:00",
+   "collected_at": "2026-12-20T01:48:17.511703+00:00",
+   "title_ko": "청년층의 AI 일자리 대체 우려 현실화 조짐",
+   "summary_ko": "AI 기술 발전으로 청년층이 일자리를 잃을 것을 두려워하며, 이를 뒷받침하는 고용 시장의 증거들이 늘어나고 있습니다.",
+   "category": "중요",
+   "tags": [
+    "투자"
    ]
   },
   {
@@ -1079,6 +1199,20 @@
    "tags": [
     "Google",
     "오픈소스"
+   ]
+  },
+  {
+   "id": "b699aefa92625d64",
+   "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+   "source": "Hacker News",
+   "title": "Notes from atop the A.I. summit",
+   "published_at": "2026-12-18T13:52:39+00:00",
+   "collected_at": "2026-12-20T01:48:16.046250+00:00",
+   "title_ko": "AI 서밋 현장에서 바라본 업계 단상",
+   "summary_ko": "최근 개최된 AI 서밋을 참관하며 현재 인공지능 업계의 과도한 열기와 현실 사이의 간극을 짚어보는 소감입니다.",
+   "category": "참고",
+   "tags": [
+    "규제"
    ]
   },
   {
@@ -2868,137 +3002,6 @@
    "category": "팁",
    "tags": [
     "코딩"
-   ]
-  },
-  {
-   "id": "375bba7ee0e5e4a0",
-   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-   "source": "TechCrunch",
-   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
-   "published_at": "2026-12-15T00:46:47+00:00",
-   "collected_at": "2026-12-15T04:55:50.132181+00:00",
-   "title_ko": "오라클, 2030년까지 AI 인프라 투자 자금 확보 완료 주장",
-   "summary_ko": "오라클이 AI 인프라 구축을 위한 장기 자금 조달을 성공적으로 마쳤다며 AI 회의론에 선을 그었다.",
-   "category": "중요",
-   "tags": [
-    "투자"
-   ]
-  },
-  {
-   "id": "1c1029e3ac6adc66",
-   "url": "https://huggingface.co/blog/diffusersjs",
-   "source": "Hugging Face",
-   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-   "published_at": "2026-12-15T00:00:00+00:00",
-   "collected_at": "2026-12-16T01:01:06.616505+00:00",
-   "title_ko": "브라우저용 로컬 미디어 생성 라이브러리 Diffusers.js 출시",
-   "summary_ko": "웹 브라우저 환경에서 직접 이미지, 비디오, 음악을 로컬 생성할 수 있는 Diffusers.js가 공개되었다.",
-   "category": "팁",
-   "tags": [
-    "오픈소스"
-   ]
-  },
-  {
-   "id": "a914997cff1f97cb",
-   "url": "https://huggingface.co/blog/phonon-small",
-   "source": "Hugging Face",
-   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-   "published_at": "2026-12-15T00:00:00+00:00",
-   "collected_at": "2026-12-16T01:01:06.616505+00:00",
-   "title_ko": "초소형 음성합성 모델 'Phonon' 오픈소스 공개",
-   "summary_ko": "12MB에서 22MB 사이의 매우 가벼운 텍스트 음성 변환(TTS) 모델 3종이 오픈소스로 공개되었다.",
-   "category": "참고",
-   "tags": [
-    "오픈소스"
-   ]
-  },
-  {
-   "id": "9225170b8e4b3397",
-   "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
-   "source": "Simon Willison",
-   "title": "Quoting Sarah Drasner",
-   "published_at": "2026-12-14T23:01:10+00:00",
-   "collected_at": "2026-12-15T04:56:06.314533+00:00",
-   "title_ko": "AI 시대의 새로운 웹어셈블리(WASM) 활용 가치",
-   "summary_ko": "AI가 툴체인 마찰을 줄이면서 에이전트 생성 코드 등을 위한 고속 샌드박스로서 웹어셈블리의 중요성이 다시 부각되고 있다.",
-   "category": "참고",
-   "tags": [
-    "AI 에이전트",
-    "오픈소스"
-   ]
-  },
-  {
-   "id": "12f4fbba9e3c4479",
-   "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-   "source": "Simon Willison",
-   "title": "sqlite-utils 4.4",
-   "published_at": "2026-12-14T22:41:58+00:00",
-   "collected_at": "2026-12-15T04:56:06.314533+00:00",
-   "title_ko": "sqlite-utils 4.4 버전 출시",
-   "summary_ko": "테이블 변환 및 추출 시 콜백을 지원하는 sqlite-utils 4.4가 출시되었습니다. GPT 모델의 아이디어가 기능 구현에 기여했습니다.",
-   "category": "참고",
-   "tags": [
-    "오픈소스",
-    "코딩"
-   ]
-  },
-  {
-   "id": "91f25bb73689731a",
-   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-   "source": "Hugging Face",
-   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-   "published_at": "2026-12-14T21:49:44+00:00",
-   "collected_at": "2026-12-15T04:56:04.633458+00:00",
-   "title_ko": "프로그램 방식의 추론: 자체 검증 프로그램으로 요청 컴파일",
-   "summary_ko": "AI 추론 과정에서 요청을 자체 검증하는 프로그램으로 컴파일하는 기술에 대한 연구 소식입니다. 신뢰성 높은 AI 출력을 위해 중요합니다.",
-   "category": "참고",
-   "tags": [
-    "AI 에이전트",
-    "오픈소스"
-   ]
-  },
-  {
-   "id": "1efe026272133541",
-   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-   "source": "TechCrunch",
-   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-   "published_at": "2026-12-14T20:41:52+00:00",
-   "collected_at": "2026-12-15T04:55:50.132181+00:00",
-   "title_ko": "퍼플렉시티, 엔비디아 참여 속 350억 달러 가치로 투자 유치",
-   "summary_ko": "기업용 AI 시장으로의 전환이 성과를 거두면서 퍼플렉시티가 엔비디아 등의 참여로 높은 기업 가치에 펀딩을 마무리했습니다.",
-   "category": "중요",
-   "tags": [
-    "NVIDIA",
-    "투자"
-   ]
-  },
-  {
-   "id": "596894ac2d3e333e",
-   "url": "https://openai.com/index/norad-tracks-santa-2026",
-   "source": "OpenAI",
-   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-   "published_at": "2026-12-14T20:00:00+00:00",
-   "collected_at": "2026-12-15T04:56:03.820005+00:00",
-   "title_ko": "OpenAI, NORAD와 협력한 홀리데이 산타 추적 이벤트 공개",
-   "summary_ko": "OpenAI가 산타 추적 기관인 NORAD와 손잡고 홀리데이 워크샵 내 AI 기반 활동들을 선보였습니다.",
-   "category": "참고",
-   "tags": [
-    "OpenAI"
-   ]
-  },
-  {
-   "id": "34a2aa26c8041a24",
-   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-   "source": "TechCrunch",
-   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-   "published_at": "2026-12-14T19:38:11+00:00",
-   "collected_at": "2026-12-15T04:55:50.132181+00:00",
-   "title_ko": "OpenAI, 음성 제어 기반 고속 컴퓨터 제어 기능 'Skydive' 공개",
-   "summary_ko": "사용자가 음성으로 OpenAI 모델에 지시해 컴퓨터를 직접 제어하고 작업을 수행할 수 있는 스카이다이브 기능이 소개되었습니다.",
-   "category": "속보",
-   "tags": [
-    "OpenAI",
-    "AI 에이전트"
    ]
   }
  ]

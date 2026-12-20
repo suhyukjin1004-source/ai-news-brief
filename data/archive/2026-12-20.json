@@ -1,5 +1,36 @@
 [
  {
+  "id": "b7a62127649c06a6",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218654",
+  "source": "AI타임스",
+  "title": "콘솔 전용 'GTA 6', 출시 2주 만에 PC서 실행...AI가 불법 복제도 가속",
+  "published_at": "2026-12-20T09:56:07+00:00",
+  "collected_at": "2026-12-20T01:48:30.651679+00:00",
+  "title_ko": "AI 코딩 도구로 GTA 6 PC 버전 비공식 구현",
+  "summary_ko": "게임 팬들이 앤트로픽의 클로드 등 AI 도구를 활용해 콘솔 전용 GTA 6를 PC에서 실행하는 버전을 개발했습니다. AI가 불법 복제와 비공식 이식을 가속화하고 있다는 우려가 나옵니다.",
+  "category": "속보",
+  "tags": [
+   "Claude",
+   "AI 에이전트",
+   "코딩"
+  ]
+ },
+ {
+  "id": "32b52c07aecaf155",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218650",
+  "source": "AI타임스",
+  "title": "미 FAA, AI에 항공관제 맡기는 방안 추진...내부선 \"여객기 충돌 위험\"",
+  "published_at": "2026-12-20T07:52:22+00:00",
+  "collected_at": "2026-12-20T01:48:30.651679+00:00",
+  "title_ko": "미 FAA, AI 항공관제 도입 추진에 안전성 우려",
+  "summary_ko": "미 연방항공청이 항공교통 관제에 AI를 도입하는 방안을 추진 중이나, 오작동으로 인한 충돌 위험 등 내부 고발이 제기되었습니다.",
+  "category": "중요",
+  "tags": [
+   "규제",
+   "AI 에이전트"
+  ]
+ },
+ {
   "id": "eccb7d8d53fe6e7a",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218649",
   "source": "AI타임스",
@@ -13,6 +44,81 @@
    "Anthropic",
    "Claude",
    "규제"
+  ]
+ },
+ {
+  "id": "b34e890b7dde0a76",
+  "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+  "source": "Simon Willison",
+  "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+  "published_at": "2026-12-19T23:56:01+00:00",
+  "collected_at": "2026-12-20T01:48:17.613760+00:00",
+  "title_ko": "Datasette 생태계 구축에 활용된 AI 도구",
+  "summary_ko": "datasette.io와 관련 서비스들이 MacWhisper와 Claude Code 같은 AI 도구를 활용해 어떻게 구축되었는지 소개합니다.",
+  "category": "팁",
+  "tags": [
+   "Claude",
+   "코딩"
+  ]
+ },
+ {
+  "id": "4ad1728e6c0715b5",
+  "url": "https://news.hada.io/topic?id=39328&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "Claude 구독을 해지하고 AI 연구의 개방성을 지키자",
+  "published_at": "2026-12-19T23:34:21+00:00",
+  "collected_at": "2026-12-20T01:48:31.360660+00:00",
+  "title_ko": "앤트로픽 모델 제한에 반발하는 'Dump Claude' 캠페인",
+  "summary_ko": "앤트로픽의 폐쇄적인 모델 개발 정책과 사전 학습 제한에 반발하여 Claude 구독을 해지하고 오픈소스 지지를 촉구하는 캠페인이 확산하고 있습니다.",
+  "category": "중요",
+  "tags": [
+   "Anthropic",
+   "Claude",
+   "오픈소스"
+  ]
+ },
+ {
+  "id": "3adbe1536495d705",
+  "url": "https://news.hada.io/topic?id=39327&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "알리바바, 한 번에 최대 45초 영상을 생성하는 AI 모델 HappyWan 공개",
+  "published_at": "2026-12-19T23:00:06+00:00",
+  "collected_at": "2026-12-20T01:48:31.360660+00:00",
+  "title_ko": "알리바바, 45초 장편 영상 생성 AI 'HappyWan' 공개",
+  "summary_ko": "알리바바가 최대 45초 분량의 영상과 오디오를 한 번에 생성하고 일관성을 유지하는 차세대 AI 영상 모델 HappyWan을 공개했습니다.",
+  "category": "속보",
+  "tags": [
+   "오픈소스"
+  ]
+ },
+ {
+  "id": "7bbd39d1de256f50",
+  "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+  "source": "Hacker News",
+  "title": "Don't pay Claude API rates",
+  "published_at": "2026-12-19T22:47:07+00:00",
+  "collected_at": "2026-12-20T01:48:16.046250+00:00",
+  "title_ko": "클로드 API 비용 절감을 위한 대안 제시",
+  "summary_ko": "개발자들이 높은 Claude API 비용을 우회하고 효율적으로 활용할 수 있는 방법에 대한 기술 블로그 공유입니다.",
+  "category": "팁",
+  "tags": [
+   "Claude",
+   "코딩"
+  ]
+ },
+ {
+  "id": "288ef238c5556fea",
+  "url": "https://news.hada.io/topic?id=39326&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "이제 Claude를 떠날 때다",
+  "published_at": "2026-12-19T22:30:40+00:00",
+  "collected_at": "2026-12-20T01:48:31.360660+00:00",
+  "title_ko": "Yann LeCun, Claude 탈퇴 움직임 동조",
+  "summary_ko": "메타의 수석 AI 과학자 얀 르쿤이 Claude 구독 및 이용을 중단하자는 'Declaude' 캠페인성 주장에 동조를 표명했습니다.",
+  "category": "참고",
+  "tags": [
+   "Anthropic",
+   "Claude"
   ]
  },
  {
@@ -133,6 +239,20 @@
    "xAI",
    "GPT",
    "AI 에이전트"
+  ]
+ },
+ {
+  "id": "ac17a9ca214741b3",
+  "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+  "source": "Hacker News",
+  "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+  "published_at": "2026-12-19T20:04:52+00:00",
+  "collected_at": "2026-12-20T01:48:17.511703+00:00",
+  "title_ko": "청년층의 AI 일자리 대체 우려 현실화 조짐",
+  "summary_ko": "AI 기술 발전으로 청년층이 일자리를 잃을 것을 두려워하며, 이를 뒷받침하는 고용 시장의 증거들이 늘어나고 있습니다.",
+  "category": "중요",
+  "tags": [
+   "투자"
   ]
  },
  {
