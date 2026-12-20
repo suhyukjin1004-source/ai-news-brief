@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T14:21:50.770422+00:00",
+ "updated_at": "2026-12-20T19:15:13.695187+00:00",
  "generator": "gemini/gemini-3.5-flash-lite",
  "count": 200,
  "items": [
@@ -17,6 +17,22 @@
     "Anthropic",
     "Claude",
     "AI 에이전트"
+   ]
+  },
+  {
+   "id": "62abaf5ef17be1fc",
+   "url": "https://news.hada.io/topic?id=39365&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "40C3 행사 일정표",
+   "published_at": "2026-12-20T19:03:12+00:00",
+   "collected_at": "2026-12-20T19:15:04.301410+00:00",
+   "title_ko": "40C3 컨퍼런스 AI 및 보안 발표 일정 공개",
+   "summary_ko": "보안 및 해킹 컨퍼런스 40C3에서 LLM을 활용한 Firefox 보안 개선과 AI 에이전트 보안 등 다양한 AI 관련 세션이 진행될 예정입니다.",
+   "category": "참고",
+   "tags": [
+    "AI 에이전트",
+    "오픈소스",
+    "보안"
    ]
   },
   {
@@ -50,6 +66,36 @@
    ]
   },
   {
+   "id": "17ae4c0d96bcbcab",
+   "url": "https://news.hada.io/topic?id=39363&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "이미 너무 늦었다: AI와 지식재산권의 종말",
+   "published_at": "2026-12-20T17:32:38+00:00",
+   "collected_at": "2026-12-20T19:15:04.301410+00:00",
+   "title_ko": "지조하크 'AI와 지식재산권의 종말'",
+   "summary_ko": "AI로 디지털 생산 비용이 0에 수렴하면서 소프트웨어 및 지식재산권 중심의 사업 모델이 한계를 맞이하고 있다는 분석입니다.",
+   "category": "중요",
+   "tags": [
+    "Anthropic",
+    "투자",
+    "AI 에이전트"
+   ]
+  },
+  {
+   "id": "ca4e49265755abc0",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "source": "TechCrunch",
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "published_at": "2026-12-20T17:26:34+00:00",
+   "collected_at": "2026-12-20T19:14:33.907073+00:00",
+   "title_ko": "SNL 출연진의 AI 규제 촉구",
+   "summary_ko": "배우 티모시 샬라메가 SNL 방송 말미에 AI 산업을 향한 규제와 안전장치 마련을 호소했습니다.",
+   "category": "참고",
+   "tags": [
+    "규제"
+   ]
+  },
+  {
    "id": "5159563e199423a1",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218660",
    "source": "AI타임스",
@@ -62,6 +108,82 @@
    "tags": [
     "Anthropic",
     "Claude"
+   ]
+  },
+  {
+   "id": "9cd9f5edad646389",
+   "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+   "source": "Hacker News",
+   "title": "It's already too late",
+   "published_at": "2026-12-20T16:41:00+00:00",
+   "collected_at": "2026-12-20T19:14:48.402176+00:00",
+   "title_ko": "조지 호츠의 AI와 지식재산권 관련 단상",
+   "summary_ko": "AI가 모든 디지털 생산 비용을 낮추며 소프트웨어 가치가 하락하는 시대에 대한 개발자의 비판적 통찰을 다룹니다.",
+   "category": "참고",
+   "tags": [
+    "투자",
+    "오픈소스"
+   ]
+  },
+  {
+   "id": "42f62d9a9131ce53",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "source": "TechCrunch",
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "published_at": "2026-12-20T16:10:00+00:00",
+   "collected_at": "2026-12-20T19:14:33.907073+00:00",
+   "title_ko": "a16z 마틴 카사도의 AI 웨스트월드 구축",
+   "summary_ko": "a16z의 파트너 마틴 카사도가 AI에 전면적으로 몰입하여 지속형 가상 세계와 AI 기반 홈 시스템을 구축하고 있습니다.",
+   "category": "참고",
+   "tags": [
+    "투자",
+    "Grok"
+   ]
+  },
+  {
+   "id": "b5a5c7408bda71e8",
+   "url": "https://news.hada.io/topic?id=39359&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Show GN: git-ai-lens - AI가 짠 코드, 2주 뒤에 몇 %나 살아남았을까?",
+   "published_at": "2026-12-20T15:19:34+00:00",
+   "collected_at": "2026-12-20T19:15:04.301410+00:00",
+   "title_ko": "git-ai-lens: AI 생성 코드의 생존율 분석 도구",
+   "summary_ko": "다양한 AI 코딩 도구가 작성한 코드의 14일 생존율과 수정 빈도를 Git 기록을 통해 분석해 주는 로컬 CLI 도구입니다.",
+   "category": "팁",
+   "tags": [
+    "Claude",
+    "Cursor",
+    "코딩"
+   ]
+  },
+  {
+   "id": "f53db29ab24b1b70",
+   "url": "https://news.hada.io/topic?id=39358&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "AI를 이용한 1인 스타트업 리서치 – AI로 혼자 제품을 만들고 운영하는 방법을 정리한 웹 책",
+   "published_at": "2026-12-20T14:57:47+00:00",
+   "collected_at": "2026-12-20T19:15:04.301410+00:00",
+   "title_ko": "AI를 활용한 1인 스타트업 운영 가이드 공개",
+   "summary_ko": "개발자가 코딩 에이전트와 함께 혼자서 제품을 만들고 운영하며 얻은 실전 경험과 노하우를 정리한 웹 가이드입니다.",
+   "category": "팁",
+   "tags": [
+    "AI 에이전트",
+    "코딩"
+   ]
+  },
+  {
+   "id": "8bb62a1bcd12f9ad",
+   "url": "https://news.ycombinator.com/item?id=50977135",
+   "source": "Hacker News",
+   "title": "Ask HN: Future of AI?",
+   "published_at": "2026-12-20T14:12:38+00:00",
+   "collected_at": "2026-12-20T19:14:49.743222+00:00",
+   "title_ko": "Hacker News: AI의 미래와 소프트웨어 일자리의 변화",
+   "summary_ko": "AI가 소프트웨어 개발 직무를 대체하고 스타트업 생태계를 바꾸는 상황에서 향후 경쟁력과 업계의 미래에 대한 토론입니다.",
+   "category": "참고",
+   "tags": [
+    "AI 에이전트",
+    "투자"
    ]
   },
   {
@@ -153,6 +275,21 @@
    ]
   },
   {
+   "id": "f5c9e3aaa1cd943a",
+   "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+   "source": "Hacker News",
+   "title": "40C3 – Schedule Calendar",
+   "published_at": "2026-12-20T10:20:00+00:00",
+   "collected_at": "2026-12-20T19:14:48.402176+00:00",
+   "title_ko": "40C3 컨퍼런스 일정표 오픈",
+   "summary_ko": "보안 및 오픈소스 컨퍼런스 40C3의 상세 프로그램 일정표가 공개되었습니다.",
+   "category": "참고",
+   "tags": [
+    "오픈소스",
+    "보안"
+   ]
+  },
+  {
    "id": "b7a62127649c06a6",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218654",
    "source": "AI타임스",
@@ -181,6 +318,21 @@
    "tags": [
     "규제",
     "AI 에이전트"
+   ]
+  },
+  {
+   "id": "08370e2544ea9640",
+   "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+   "source": "Hacker News",
+   "title": "Can Archives Remain Open in the Age of AI?",
+   "published_at": "2026-12-20T07:51:46+00:00",
+   "collected_at": "2026-12-20T19:14:49.743222+00:00",
+   "title_ko": "AI 시대 아카이브의 공개 유지 가능성 고찰",
+   "summary_ko": "AI 확산에 따른 데이터 수집과 저작권 이슈로 인해 공공 아카이브의 공개 정책이 직면한 도전 과제를 다룬다. 지식의 보존과 개방성 유지라는 전통적 가치가 AI 환경에서 어떻게 재정립되어야 하는지 보여준다.",
+   "category": "참고",
+   "tags": [
+    "규제",
+    "오픈소스"
    ]
   },
   {
@@ -2854,157 +3006,6 @@
    "tags": [
     "AI 에이전트",
     "규제"
-   ]
-  },
-  {
-   "id": "d2e4a38ca3159133",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218460",
-   "source": "AI타임스",
-   "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행",
-   "published_at": "2026-12-15T18:56:17+00:00",
-   "collected_at": "2026-12-16T01:01:34.378068+00:00",
-   "title_ko": "오픈AI, 챗GPT 일반 대화와 '워크' 에이전트 기능 통합",
-   "summary_ko": "오픈AI가 챗GPT의 채팅과 업무용 에이전트인 워크 탭을 통합하여 접근성을 높이고 사용량 한도를 묶었습니다. 사용자가 별도 선택 없이 복잡한 작업에서 에이전트 기능을 활용할 수 있게 됩니다.",
-   "category": "속보",
-   "tags": [
-    "OpenAI",
-    "GPT",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "469bf7f2cab4828b",
-   "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-   "source": "The Verge",
-   "title": "Muse AI now has a Windows app",
-   "published_at": "2026-12-15T18:46:25+00:00",
-   "collected_at": "2026-12-16T01:00:52.280749+00:00",
-   "title_ko": "메타, AI 에이전트 '뮤즈' 윈도우 앱 출시",
-   "summary_ko": "메타가 AI 에이전트 뮤즈(Muse)의 윈도우용 앱을 마이크로소프트 스토어를 통해 출시했습니다. 맥 버전 출시 이후 지원 플랫폼을 확대하며 접근성을 넓히고 있습니다.",
-   "category": "속보",
-   "tags": [
-    "Meta",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "45fba608bde2587a",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-   "source": "The Verge",
-   "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-   "published_at": "2026-12-15T18:12:17+00:00",
-   "collected_at": "2026-12-16T01:00:52.280749+00:00",
-   "title_ko": "구글, 구조화된 음악 생성이 가능한 'Lyria 4' 공개",
-   "summary_ko": "구글의 최신 음악 생성 AI 'Lyria 4'는 곡 생성 전 구조와 악기, 가사 등을 먼저 개요로 설계합니다. 사용자가 특정 세부 섹션만 정교하게 수정할 수 있어 공동 제작 능력이 향상되었습니다.",
-   "category": "속보",
-   "tags": [
-    "Google",
-    "Gemini"
-   ]
-  },
-  {
-   "id": "9ac42ff3e212fc79",
-   "url": "https://news.ycombinator.com/item?id=50908326",
-   "source": "Hacker News",
-   "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-   "published_at": "2026-12-15T18:02:09+00:00",
-   "collected_at": "2026-12-16T01:01:08.270566+00:00",
-   "title_ko": "직장 내 바이브코딩 도구의 활용도에 관한 고찰",
-   "summary_ko": "사내에서 AI로 급하게 만들어낸 도구들이 넘쳐나지만, 정작 타인의 도구는 잘 쓰지 않는 현상에 대한 개발자 커뮤니티의 논의입니다. 실무 생산성 도구 트렌드를 보여줍니다.",
-   "category": "참고",
-   "tags": [
-    "코딩",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "ae32fbd774cb5e7f",
-   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "source": "DeepMind",
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "published_at": "2026-12-15T18:01:30+00:00",
-   "collected_at": "2026-12-16T01:01:06.282266+00:00",
-   "title_ko": "구글 딥마인드, 음악 공동 제작을 지원하는 'Lyria 4' 발표",
-   "summary_ko": "딥마인드가 음악 생성 AI를 단순 생성에서 공동 제작 수준으로 진화시킨 'Lyria 4'를 공개했습니다. 세밀한 구조 제어가 가능해진 것이 특징입니다.",
-   "category": "중요",
-   "tags": [
-    "Google",
-    "Gemini"
-   ]
-  },
-  {
-   "id": "0eed3d618a97cbf6",
-   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-   "source": "Hugging Face",
-   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-   "published_at": "2026-12-15T18:00:53+00:00",
-   "collected_at": "2026-12-16T01:01:06.616505+00:00",
-   "title_ko": "엔비디아 쿠모랩스, LLM용 표형 데이터 예측 모델 공개",
-   "summary_ko": "엔비디아와 쿠모랩스가 LLM에서 표 형태의 데이터를 직접 다룰 수 있는 인컨텍스트 학습 모델을 공개했습니다. 표 데이터 분석 능력이 LLM 전반으로 확장되는 계기가 됩니다.",
-   "category": "중요",
-   "tags": [
-    "NVIDIA",
-    "반도체"
-   ]
-  },
-  {
-   "id": "3234257a61f6ade9",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "source": "OpenAI",
-   "title": "The judgement bubble",
-   "published_at": "2026-12-15T18:00:00+00:00",
-   "collected_at": "2026-12-16T01:01:05.807391+00:00",
-   "title_ko": "초지능 AI 시대의 인간의 판단력과 조언 비용",
-   "summary_ko": "오픈AI 블로그에서 초지능 AI 시대에도 조언을 구하는 비용과 인간의 고유한 판단력이 어떤 관계를 맺는지 탐구합니다. AI 발전 속에서 인간 의사결정의 가치를 조명합니다.",
-   "category": "참고",
-   "tags": [
-    "OpenAI"
-   ]
-  },
-  {
-   "id": "116f61e384eaefda",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-   "source": "Google AI",
-   "title": "A more helpful creative agent in Google Flow",
-   "published_at": "2026-12-15T18:00:00+00:00",
-   "collected_at": "2026-12-16T01:01:06.116222+00:00",
-   "title_ko": "구글 플로우의 더욱 유용한 크리에이티브 에이전트",
-   "summary_ko": "구글 플로우(Flow)에 탑재된 크리에이티브 에이전트의 최신 기능과 활용 모습을 담은 영상이 공개되었습니다. 창작 워크플로우를 돕는 AI 도구의 진화를 보여줍니다.",
-   "category": "참고",
-   "tags": [
-    "Google",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "4474ad40f1555cd4",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "source": "OpenAI",
-   "title": "Dynamic Weird Machine Programming",
-   "published_at": "2026-12-15T18:00:00+00:00",
-   "collected_at": "2026-12-16T01:01:05.807391+00:00",
-   "title_ko": "오픈AI, GPT-6 Cyber 활용 NGINX 취약점 분석",
-   "summary_ko": "오픈AI가 GPT-6 Cyber와 동적 머신 프로그래밍 기법을 활용해 NGINX HTTP/2 취약점을 평가했습니다. 최신 AI 모델이 사이버 보안 분석 및 익스플로잇 연구에 활용되는 방식을 보여줍니다.",
-   "category": "중요",
-   "tags": [
-    "OpenAI",
-    "보안"
-   ]
-  },
-  {
-   "id": "e324bea0930b617c",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218480",
-   "source": "AI타임스",
-   "title": "AI 코딩 에이전트 노린 악성 웜, 깃허브 저장소 400여곳에 침투",
-   "published_at": "2026-12-15T17:56:11+00:00",
-   "collected_at": "2026-12-16T01:01:34.378068+00:00",
-   "title_ko": "AI 코딩 에이전트 타깃 악성 웜 깃허브 확산",
-   "summary_ko": "AI 코딩 에이전트의 작동 방식을 악용해 개발자 PC를 노리는 신종 공급망 공격이 발견되어 주의가 요구된다.",
-   "category": "속보",
-   "tags": [
-    "AI 에이전트",
-    "보안",
-    "코딩"
    ]
   }
  ]
