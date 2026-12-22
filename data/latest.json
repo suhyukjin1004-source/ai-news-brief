@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T03:49:39.743043+00:00",
+ "updated_at": "2026-12-22T11:20:52.623090+00:00",
  "generator": "gemini/gemini-3.5-flash-lite",
  "count": 200,
  "items": [
@@ -34,6 +34,114 @@
    ]
   },
   {
+   "id": "85d059168bb6ab67",
+   "url": "https://news.hada.io/topic?id=39488&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Show GN: Appcanto - 스토어·광고 수익을 한곳에 모으고 Claude·Cursor에서 조회하는 앱",
+   "published_at": "2026-12-22T04:50:59+00:00",
+   "collected_at": "2026-12-22T11:20:45.495174+00:00",
+   "title_ko": "Claude 및 Cursor 연동 앱 수익 관리 도구",
+   "summary_ko": "여러 스토어와 광고 수익 지표를 통합 관리하고, 원격 MCP를 통해 Claude Code 등에서 대화형으로 조회할 수 있는 도구가 공개되었습니다.",
+   "category": "팁",
+   "tags": [
+    "Claude",
+    "AI 에이전트",
+    "코딩"
+   ]
+  },
+  {
+   "id": "8da2849dcc1b89f5",
+   "url": "https://news.hada.io/topic?id=39487&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "DeepSeek의 저가 공세가 Anthropic의 AI 규제 로비를 부추겼을까?",
+   "published_at": "2026-12-22T04:44:14+00:00",
+   "collected_at": "2026-12-22T11:20:45.495174+00:00",
+   "title_ko": "Anthropic의 AI 규제 로비 배경에 대한 분석",
+   "summary_ko": "저비용 고성능 모델과의 가격 경쟁에서 밀린 Anthropic이 정부 규제를 통해 경쟁사를 견제하려 한다는 의문이 제기되었습니다.",
+   "category": "중요",
+   "tags": [
+    "Anthropic",
+    "규제",
+    "투자"
+   ]
+  },
+  {
+   "id": "3c19025895158bdc",
+   "url": "https://news.hada.io/topic?id=39486&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Claude 5.6 사용기 - 단, Anthropic이 허락하는 일에 한해",
+   "published_at": "2026-12-22T04:41:14+00:00",
+   "collected_at": "2026-12-22T11:20:45.495174+00:00",
+   "title_ko": "Claude 5.6 출시와 지나친 안전 장치 논란",
+   "summary_ko": "Anthropic이 Sonnet 및 Opus 5.6을 출시했으나, 과도한 사전학습 연구 차단과 안전 장치로 인해 외부 연구에 제약이 생긴다는 비판이 나오고 있습니다.",
+   "category": "중요",
+   "tags": [
+    "Anthropic",
+    "Claude",
+    "규제"
+   ]
+  },
+  {
+   "id": "82198f9639365610",
+   "url": "https://news.hada.io/topic?id=39485&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Kimi K3.2 Flash 출시 - 100만 토큰 컨텍스트를 지원하는 저비용 멀티모달 모델",
+   "published_at": "2026-12-22T04:38:15+00:00",
+   "collected_at": "2026-12-22T11:20:45.495174+00:00",
+   "title_ko": "100만 토큰 지원 저비용 멀티모달 모델 Kimi K3.2 Flash 출시",
+   "summary_ko": "Kimi가 긴 컨텍스트와 저렴한 API 비용을 앞세운 Flash 모델을 공개하며 멀티 에이전트 코딩 워크플로우를 지원합니다.",
+   "category": "속보",
+   "tags": [
+    "오픈소스",
+    "코딩"
+   ]
+  },
+  {
+   "id": "d8ba742566dce89c",
+   "url": "https://news.hada.io/topic?id=39481&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Meta, Anna’s Archive에서 받은 불법 복제 도서 82TiB를 토렌트로 재배포한 의혹",
+   "published_at": "2026-12-22T03:36:54+00:00",
+   "collected_at": "2026-12-22T11:20:45.495174+00:00",
+   "title_ko": "Meta, Llama 학습용 불법 복제 도서 토렌트 재배포 의혹 피소",
+   "summary_ko": "출판사와 작가들이 Meta가 Llama 학습 데이터를 수집하는 과정에서 토렌트를 통해 대규모 저작물을 재배포했다고 소송을 제기했습니다.",
+   "category": "중요",
+   "tags": [
+    "Meta",
+    "규제"
+   ]
+  },
+  {
+   "id": "bc6cb63862e4441b",
+   "url": "https://news.hada.io/topic?id=39480&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Daniel Litt “Opus 5.6에 산술기하학 질문하자 곧바로 5.5로 강등”",
+   "published_at": "2026-12-22T03:33:56+00:00",
+   "collected_at": "2026-12-22T11:20:45.495174+00:00",
+   "title_ko": "Claude Opus 5.6, 특정 질문에 구버전으로 강등 논란",
+   "summary_ko": "연구자가 Opus 5.6에 산술기하학 질문을 한 직후 모델이 5.5 버전으로 강등되는 현상이 발생해 학계의 반발을 사고 있습니다.",
+   "category": "참고",
+   "tags": [
+    "Anthropic",
+    "Claude"
+   ]
+  },
+  {
+   "id": "dabee13d6878dfa0",
+   "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+   "source": "Hacker News",
+   "title": "Sitting Congress members have ties to Anthropic",
+   "published_at": "2026-12-22T03:33:41+00:00",
+   "collected_at": "2026-12-22T11:20:30.689553+00:00",
+   "title_ko": "미국 의회 의원들과 Anthropic 간의 연계성 제기",
+   "summary_ko": "미국 현직 의원들과 AI 기업 Anthropic 간의 자금 및 정치적 연계 가능성을 다룬 분석이 주목받고 있습니다.",
+   "category": "참고",
+   "tags": [
+    "Anthropic",
+    "규제"
+   ]
+  },
+  {
    "id": "5fd11ff1b81d0736",
    "url": "https://news.hada.io/topic?id=39476&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
    "source": "GeekNews",
@@ -46,6 +154,21 @@
    "tags": [
     "오픈소스",
     "GPT"
+   ]
+  },
+  {
+   "id": "beabcd4d735eb0f7",
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "source": "Hacker News",
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "published_at": "2026-12-22T02:25:42+00:00",
+   "collected_at": "2026-12-22T11:20:30.539815+00:00",
+   "title_ko": "Claude Opus 5.6의 과도한 안전 장치로 인한 연구 제약",
+   "summary_ko": "가계도 조사 등 무해한 프롬프트조차 Anthropic의 엄격한 안전 장치에 의해 차단되는 사례가 잇따르고 있습니다.",
+   "category": "참고",
+   "tags": [
+    "Anthropic",
+    "Claude"
    ]
   },
   {
@@ -138,6 +261,20 @@
    "tags": [
     "반도체",
     "투자"
+   ]
+  },
+  {
+   "id": "433a2deb9b901298",
+   "url": "https://mesmer.tools/free-tools/tts-generator",
+   "source": "Hacker News",
+   "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+   "published_at": "2026-12-22T00:48:53+00:00",
+   "collected_at": "2026-12-22T11:20:30.539815+00:00",
+   "title_ko": "초고속 실시간 음성 합성 모델 Distilled KokoroTTS 공개",
+   "summary_ko": "0.7MB 크기의 초경량에 초고속 실시간 성능을 자랑하는 증류된 KokoroTTS가 공개되었습니다.",
+   "category": "속보",
+   "tags": [
+    "오픈소스"
    ]
   },
   {
@@ -333,6 +470,20 @@
     "Anthropic",
     "오픈소스",
     "AI 에이전트"
+   ]
+  },
+  {
+   "id": "73ce878905a91432",
+   "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+   "source": "Hacker News",
+   "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+   "published_at": "2026-12-21T20:35:49+00:00",
+   "collected_at": "2026-12-22T11:20:30.689553+00:00",
+   "title_ko": "Anthropic의 최근 행보를 비판하는 업계 영상 화제",
+   "summary_ko": "최근 AI 업계의 복잡한 역학 관계와 Anthropic의 정책을 다룬 영상이 커뮤니티에서 화제를 모으고 있습니다.",
+   "category": "참고",
+   "tags": [
+    "Anthropic"
    ]
   },
   {
@@ -2857,154 +3008,6 @@
    "category": "참고",
    "tags": [
     "연구"
-   ]
-  },
-  {
-   "id": "0b9ff3c41c689ae9",
-   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-   "source": "The Verge",
-   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-   "published_at": "2026-12-18T22:37:33+00:00",
-   "collected_at": "2026-12-18T23:33:01.767231+00:00",
-   "title_ko": "미 당국, AI 분야 '역인수' 기업결합 심사 강화",
-   "summary_ko": "미국 FTC와 DOJ가 AI 스타트업의 인재와 기술을 동시에 확보하는 인수합병(역인수)에 대해 반독점 심사를 의무화하는 정책 성명을 발표했습니다.",
-   "category": "중요",
-   "tags": [
-    "규제",
-    "투자"
-   ]
-  },
-  {
-   "id": "7df8069ab82b9fd1",
-   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-   "source": "TechCrunch",
-   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "published_at": "2026-12-18T22:19:44+00:00",
-   "collected_at": "2026-12-18T23:33:01.666452+00:00",
-   "title_ko": "EFF, 구글에 검색 결과 내 AI 요약 끄기 기능 요구",
-   "summary_ko": "디지털 권리 단체 EFF가 구글과 빙의 AI 검색 요약을 차단하는 브라우저 확장 프로그램을 출시하고 관련 기능을 요구했습니다.",
-   "category": "참고",
-   "tags": [
-    "Google",
-    "규제"
-   ]
-  },
-  {
-   "id": "2c70a8d5b4c4b089",
-   "url": "https://news.hada.io/topic?id=39259&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "JPEG 라이브러리 libjpeg-turbo의 미래",
-   "published_at": "2026-12-18T21:48:42+00:00",
-   "collected_at": "2026-12-18T23:33:38.423179+00:00",
-   "title_ko": "AI로 인한 버그 폭증에 libjpeg-turbo 개발 동결",
-   "summary_ko": "AI 생성 버그 리포트가 급증하면서 유지보수 비용을 감당하지 못한 libjpeg-turbo 프로젝트가 신규 기능 개발을 일시 중단했습니다.",
-   "category": "중요",
-   "tags": [
-    "오픈소스"
-   ]
-  },
-  {
-   "id": "f3a3fa97a48c331a",
-   "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-   "source": "Simon Willison",
-   "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-   "published_at": "2026-12-18T21:31:00+00:00",
-   "collected_at": "2026-12-18T23:33:23.604040+00:00",
-   "title_ko": "데이터셋용 오픈 데이터 검색 및 가져오기 플러그인 공개",
-   "summary_ko": "오픈 데이터 포털에서 데이터를 검색하고 Datasette로 쉽게 가져올 수 있는 새로운 플러그인 두 종이 공개되었습니다.",
-   "category": "팁",
-   "tags": [
-    "오픈소스"
-   ]
-  },
-  {
-   "id": "c0c7f0abf1ca077f",
-   "url": "https://dev.meta.ai/models/muse-glimmer",
-   "source": "Hacker News",
-   "title": "Muse Glimmer 1.5",
-   "published_at": "2026-12-18T21:24:54+00:00",
-   "collected_at": "2026-12-18T23:33:16.726925+00:00",
-   "title_ko": "메타, 'Muse Glimmer 1.5' 모델 공개",
-   "summary_ko": "허깅페이스를 통해 메타의 신규 AI 모델인 Muse Glimmer 1.5 30B 버전이 공개되었습니다.",
-   "category": "속보",
-   "tags": [
-    "Meta",
-    "오픈소스"
-   ]
-  },
-  {
-   "id": "3b7112032653616a",
-   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-   "source": "TechCrunch",
-   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-   "published_at": "2026-12-18T20:48:26+00:00",
-   "collected_at": "2026-12-18T23:33:01.666452+00:00",
-   "title_ko": "앤스로픽의 AI 개발 속도 조절과 월스트리트의 기대감 충돌",
-   "summary_ko": "앤스로픽과 안전 연구자들이 AI 개발 속도 조절을 주장하는 반면, 월스트리트는 막대한 수익 성장을 기대하며 상반된 시각을 보이고 있습니다.",
-   "category": "중요",
-   "tags": [
-    "Anthropic",
-    "투자"
-   ]
-  },
-  {
-   "id": "a112d738e6869445",
-   "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-   "source": "Hacker News",
-   "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-   "published_at": "2026-12-18T20:30:37+00:00",
-   "collected_at": "2026-12-18T23:33:23.327825+00:00",
-   "title_ko": "구글 AI 해석 가능성 팀 리더 3년 만에 사임",
-   "summary_ko": "구글에서 3년 동안 AI 해석 가능성(interpretability) 팀을 이끌었던 닐 난다(Neel Nanda)가 사임했습니다.",
-   "category": "속보",
-   "tags": [
-    "Google",
-    "인공지능"
-   ]
-  },
-  {
-   "id": "4dd9438ca9419504",
-   "url": "https://github.com/V3sr/chonk.cpp",
-   "source": "Hacker News",
-   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-   "published_at": "2026-12-18T19:57:18+00:00",
-   "collected_at": "2026-12-18T23:33:16.726925+00:00",
-   "title_ko": "RTX 3090에서 구동되는 Mistral 5 Nano 고속 추론",
-   "summary_ko": "단일 RTX 3090 GPU에서 Mistral 5 Nano 모델이 초당 107.9 토큰의 속도를 기록했습니다.",
-   "category": "팁",
-   "tags": [
-    "오픈소스",
-    "반도체"
-   ]
-  },
-  {
-   "id": "056f282c45abfa79",
-   "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-   "source": "Hacker News",
-   "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-   "published_at": "2026-12-18T18:16:57+00:00",
-   "collected_at": "2026-12-18T23:33:23.327825+00:00",
-   "title_ko": "미국 대형 유통사들, 소비자 테스트 후 AI 완구 철수",
-   "summary_ko": "소비자 안전 테스트에서 문제가 발견되면서 주요 미국 유통업체들이 AI 챗봇이 탑재된 장난감 판매를 중단했습니다.",
-   "category": "중요",
-   "tags": [
-    "규제",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "84bf6798836c418d",
-   "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
-   "source": "Hacker News",
-   "title": "Gemini Helium",
-   "published_at": "2026-12-18T16:24:46+00:00",
-   "collected_at": "2026-12-18T23:33:23.327825+00:00",
-   "title_ko": "구글 클라우드, Gemini Helium 문서 공개",
-   "summary_ko": "구글 클라우드가 Gemini 플랫폼 내 새로운 모델 관련 문서인 'Gemini Helium'을 공개했습니다.",
-   "category": "속보",
-   "tags": [
-    "Google",
-    "Gemini"
    ]
   }
  ]
