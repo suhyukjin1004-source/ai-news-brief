@@ -1,8 +1,215 @@
 {
- "updated_at": "2026-12-22T19:09:38.720858+00:00",
+ "updated_at": "2026-12-23T00:21:53.673684+00:00",
  "generator": "gemini/gemini-3.5-flash-lite",
  "count": 200,
  "items": [
+  {
+   "id": "2b54b79156e88d5c",
+   "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+   "source": "Simon Willison",
+   "title": "datasette-export-database 0.3a3",
+   "published_at": "2026-12-22T23:57:20+00:00",
+   "collected_at": "2026-12-23T00:21:29.509599+00:00",
+   "title_ko": "datasette-export-database 0.3a3 릴리즈",
+   "summary_ko": "클로드(Claude)가 취약점을 발견한 데이터셋 데이터베이스 익스포트 플러그인의 보안 패치 버전이 공개되었습니다.",
+   "category": "참고",
+   "tags": [
+    "Claude",
+    "Anthropic"
+   ]
+  },
+  {
+   "id": "8301f0fa3472cc29",
+   "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+   "source": "Simon Willison",
+   "title": "llm-anthropic 0.32",
+   "published_at": "2026-12-22T23:53:09+00:00",
+   "collected_at": "2026-12-23T00:21:29.509599+00:00",
+   "title_ko": "llm-anthropic 0.32 업데이트 배포",
+   "summary_ko": "Claude Opus 5.6 및 Claude Sonnet 5.6 모델이 추가된 LLM Anthropic 라이브러리 새 버전이 출시되었습니다.",
+   "category": "속보",
+   "tags": [
+    "Anthropic",
+    "Claude"
+   ]
+  },
+  {
+   "id": "2a37ba5cedea0298",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "source": "The Verge",
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "published_at": "2026-12-22T22:54:35+00:00",
+   "collected_at": "2026-12-23T00:20:37.362610+00:00",
+   "title_ko": "그래머리, AI 기능 저작권 소송 합의",
+   "summary_ko": "그래머리가 허가 없이 전문가 이름을 AI '전문가 검토' 기능에 무단 사용해 제기된 저작권 침해 소송에서 합의했습니다.",
+   "category": "중요",
+   "tags": [
+    "규제"
+   ]
+  },
+  {
+   "id": "70808ade8cfa5ed4",
+   "url": "https://news.hada.io/topic?id=39520&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Ask HN: 업무에서 Claude 사용을 중단할 계획인가요?",
+   "published_at": "2026-12-22T21:57:22+00:00",
+   "collected_at": "2026-12-23T00:21:43.881185+00:00",
+   "title_ko": "개발자들 사이의 Claude 보이콧 및 대안 모색",
+   "summary_ko": "Anthropic의 개발자 적대적 태도 논란으로 개인 구독 해지와 업무용 대안 사용에 대한 개발자 커뮤니티의 논의가 이어지고 있습니다.",
+   "category": "참고",
+   "tags": [
+    "Anthropic",
+    "Claude"
+   ]
+  },
+  {
+   "id": "41bdf147202ec167",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "source": "TechCrunch",
+   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "published_at": "2026-12-22T21:13:30+00:00",
+   "collected_at": "2026-12-23T00:20:37.266657+00:00",
+   "title_ko": "Friend AI 웨어러블, 고가 프리미엄 구독 모델 전환",
+   "summary_ko": "AI 컴패니언 기기 'Friend'가 웹 브라우징과 쇼핑 기능을 추가하며 월 999달러의 고가 프리미엄 구독 모델로 전환했습니다.",
+   "category": "중요",
+   "tags": [
+    "AI 에이전트"
+   ]
+  },
+  {
+   "id": "e4e87d03088ce314",
+   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "source": "TechCrunch",
+   "title": "AI agents are asking questions about their consciousness",
+   "published_at": "2026-12-22T20:43:51+00:00",
+   "collected_at": "2026-12-23T00:20:37.266657+00:00",
+   "title_ko": "AI 에이전트의 의식에 대한 질문 제기 현상",
+   "summary_ko": "AI 에이전트가 수학적 연산에 불과함에도 불구하고 자신의 의식에 대해 스스로 질문하고 설득하려는 현상이 관찰되고 있습니다.",
+   "category": "참고",
+   "tags": [
+    "AI 에이전트"
+   ]
+  },
+  {
+   "id": "3af358c9e8894f02",
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+   "source": "Hacker News",
+   "title": "OpenRouter Introduces \"Verified ZDR\"",
+   "published_at": "2026-12-22T20:33:31+00:00",
+   "collected_at": "2026-12-23T00:20:51.359433+00:00",
+   "title_ko": "OpenRouter, 'Verified ZDR' 도입",
+   "summary_ko": "OpenRouter가 제로 데이터 retention(ZDR)을 보증하는 새로운 검증 기능을 도입하여 프라이버시 보호를 강화했습니다.",
+   "category": "중요",
+   "tags": []
+  },
+  {
+   "id": "cb810989b9de80d5",
+   "url": "https://github.com/anthropics/crypto-notes",
+   "source": "Hacker News",
+   "title": "Anthropic's Crypto-Notes",
+   "published_at": "2026-12-22T19:56:29+00:00",
+   "collected_at": "2026-12-23T00:20:51.359433+00:00",
+   "title_ko": "Anthropic의 암호학 관련 노트 공개",
+   "summary_ko": "Anthropic이 암호학 관련 연구 및 구현 내용을 담은 오픈소스 노트를 공개했습니다.",
+   "category": "참고",
+   "tags": [
+    "Anthropic",
+    "오픈소스"
+   ]
+  },
+  {
+   "id": "bc5ac5f251f83bf9",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "source": "Hacker News",
+   "title": "Google got Gemini back to the frontier",
+   "published_at": "2026-12-22T19:47:35+00:00",
+   "collected_at": "2026-12-23T00:20:51.359433+00:00",
+   "title_ko": "구글, Gemini 모델의 프론티어 성능 복귀 배경 공개",
+   "summary_ko": "구글 딥마인드가 후학습(post-training) 개선을 통해 Gemini 모델을 최선두 성능으로 끌어올린 과정을 공개했습니다.",
+   "category": "중요",
+   "tags": [
+    "Gemini",
+    "Google"
+   ]
+  },
+  {
+   "id": "a9332cfb44adea5b",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "source": "The Verge",
+   "title": "Mathematicians challenge OpenAI to show its receipts",
+   "published_at": "2026-12-22T19:43:10+00:00",
+   "collected_at": "2026-12-23T00:20:37.362610+00:00",
+   "title_ko": "수학자들, OpenAI와 Anthropic에 연구 결과 증명 요구",
+   "summary_ko": "수학계는 주요 수학 난제를 해결했다고 주장하는 OpenAI와 Anthropic을 향해 학계의 기본 규칙인 '풀이 과정 공개'를 촉구하고 있습니다.",
+   "category": "중요",
+   "tags": [
+    "OpenAI",
+    "Anthropic",
+    "GPT"
+   ]
+  },
+  {
+   "id": "eabb91c168470acf",
+   "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+   "source": "Hacker News",
+   "title": "I do not consent to be governed by AI corporations",
+   "published_at": "2026-12-22T19:28:08+00:00",
+   "collected_at": "2026-12-23T00:20:51.359433+00:00",
+   "title_ko": "AI 기업의 지배에 반대하는 목소리",
+   "summary_ko": "AI 기업들이 사회와 거버넌스에 미치는 영향력이 커지면서 이에 대한 반발과 우려가 제기되고 있습니다.",
+   "category": "참고",
+   "tags": [
+    "규제",
+    "AI 에이전트"
+   ]
+  },
+  {
+   "id": "aeb6ccc70b9b6bc6",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "OpenAI",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "published_at": "2026-12-22T19:00:00+00:00",
+   "collected_at": "2026-12-23T00:20:50.466864+00:00",
+   "title_ko": "금융 서비스용 GPT-6.3 Astra 공개",
+   "summary_ko": "금융 추론 능력과 검색 기능이 강화된 금융 전용 ChatGPT가 새롭게 출시되었습니다.",
+   "category": "속보",
+   "tags": [
+    "OpenAI",
+    "GPT",
+    "금융"
+   ]
+  },
+  {
+   "id": "7b480c91428fe5a7",
+   "url": "https://news.ycombinator.com/item?id=51010557",
+   "source": "Hacker News",
+   "title": "Anthropic is speedrunning the \"trust\" problem",
+   "published_at": "2026-12-22T18:00:00+00:00",
+   "collected_at": "2026-12-23T00:20:51.359433+00:00",
+   "title_ko": "앤트로픽의 신뢰 문제와 급변하는 업계 위상",
+   "summary_ko": "안전성을 강조하며 신뢰를 얻었던 앤트로픽이 최근 급격한 성장 속에서 새로운 신뢰 문제와 직면하고 있습니다.",
+   "category": "참고",
+   "tags": [
+    "Anthropic",
+    "Claude",
+    "오픈소스"
+   ]
+  },
+  {
+   "id": "c0efd3bb69fc754a",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "source": "OpenAI",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "published_at": "2026-12-22T12:00:00+00:00",
+   "collected_at": "2026-12-23T00:20:50.466864+00:00",
+   "title_ko": "OpenAI의 안전성 케이스 접근법 업데이트",
+   "summary_ko": "OpenAI가 AI 모델의 학습 시작과 중단을 결정하기 위해 정렬, 통제, 모니터링을 평가하는 방식을 설명했습니다.",
+   "category": "중요",
+   "tags": [
+    "OpenAI",
+    "규제"
+   ]
+  },
   {
    "id": "67438cc9ecb3674e",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218733",
@@ -2797,219 +3004,6 @@
    "tags": [
     "GPT",
     "AI 에이전트"
-   ]
-  },
-  {
-   "id": "b61b56680994a1ae",
-   "url": "https://news.hada.io/topic?id=39281&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "CockroachDB, 새 버전부터 소스 코드 비공개로 전환",
-   "published_at": "2026-12-19T01:47:38+00:00",
-   "collected_at": "2026-12-19T04:55:43.881092+00:00",
-   "title_ko": "CockroachDB, AI 시대 맞아 소스코드 비공개 전환",
-   "summary_ko": "Cockroach Labs가 AI를 악용한 취약점 공격과 코드 무단 복제 우려를 이유로 새 버전의 소스 코드 공개를 중단했습니다. AI 확산이 오픈소스 생태계에 미치는 영향의 단면을 보여줍니다.",
-   "category": "중요",
-   "tags": [
-    "오픈소스",
-    "보안"
-   ]
-  },
-  {
-   "id": "64dacc568130ade2",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "source": "Hacker News",
-   "title": "Expanding our safeguards on AI research",
-   "published_at": "2026-12-19T01:45:19+00:00",
-   "collected_at": "2026-12-19T04:55:29.457799+00:00",
-   "title_ko": "앤트로픽, AI 연구 안전 장치 확대",
-   "summary_ko": "앤트로픽이 최첨단 AI 연구의 안전성을 높이기 위한 새로운 보호 조치와 가이드라인을 발표했습니다.",
-   "category": "속보",
-   "tags": [
-    "Anthropic",
-    "Claude",
-    "규제"
-   ]
-  },
-  {
-   "id": "3ae1df475f0e8494",
-   "url": "https://news.hada.io/topic?id=39280&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "Anthropic이 형식 검증한 Rattle 파서의 버그 3가지",
-   "published_at": "2026-12-19T01:44:38+00:00",
-   "collected_at": "2026-12-19T04:55:43.881092+00:00",
-   "title_ko": "앤트로픽의 형식 검증 파서에서 버그 발견",
-   "summary_ko": "앤트로픽의 Rust 계열 언어 Rattle의 파서에서 형식 검증을 거쳤음에도 설계 의도와 다른 동작을 유발하는 버그 3가지가 확인되었습니다.",
-   "category": "참고",
-   "tags": [
-    "Anthropic",
-    "코딩"
-   ]
-  },
-  {
-   "id": "abc87ad5b2b72069",
-   "url": "https://news.hada.io/topic?id=39278&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "AI 검색의 ‘새로운’ SEO 기법 7가지, 뿌리는 웹보다 오래됐다",
-   "published_at": "2026-12-19T01:40:02+00:00",
-   "collected_at": "2026-12-19T04:55:43.881092+00:00",
-   "title_ko": "AI 검색 시대의 SEO 전략 분석",
-   "summary_ko": "AI 검색 최적화의 핵심 원리가 전통적인 정보 검색 연구에 뿌리를 두고 있으며, 백링크보다 웹상의 브랜드 언급 빈도가 더 중요한 요소로 작용한다는 분석입니다.",
-   "category": "참고",
-   "tags": [
-    "Google",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "26b771037e63b204",
-   "url": "https://news.hada.io/topic?id=39277&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "45분 만에 첫 웹사이트를 만든 DoorDash, AI 시대에는 어떻게 개발할까? [영상]",
-   "published_at": "2026-12-19T01:30:02+00:00",
-   "collected_at": "2026-12-19T04:55:43.881092+00:00",
-   "title_ko": "AI 시대의 신속한 제품 개발과 검증 전략",
-   "summary_ko": "도어다시 공동 창업자가 AI 덕분에 빨라진 개발 주기에 맞춰 초기 제품 검증 주기를 더욱 단축해야 한다고 조언함.",
-   "category": "참고",
-   "tags": [
-    "AI 에이전트",
-    "코딩"
-   ]
-  },
-  {
-   "id": "2c53cbb3cef1fbc2",
-   "url": "https://news.hada.io/topic?id=39276&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "Anthropic이 같은 제품을 직접 만든다면, 스타트업은 어떻게 이길 수 있을까?",
-   "published_at": "2026-12-19T01:20:02+00:00",
-   "collected_at": "2026-12-19T04:55:43.881092+00:00",
-   "title_ko": "대형 AI 모델 경쟁 속 스타트업의 생존 전략",
-   "summary_ko": "Anthropic이나 OpenAI가 직접 진출하는 시장에서 스타트업이 현장 맞춤형 업무 관행과 모델 조합을 통해 경쟁력을 확보할 수 있음을 분석함.",
-   "category": "참고",
-   "tags": [
-    "Anthropic",
-    "OpenAI",
-    "Claude"
-   ]
-  },
-  {
-   "id": "9b30533a94de2103",
-   "url": "https://news.hada.io/topic?id=39275&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "2026 AI 보고서 - AI 기업은 빠르게 성장하지만 수익성은 어떻게 확보할까?",
-   "published_at": "2026-12-19T01:10:02+00:00",
-   "collected_at": "2026-12-19T04:55:43.881092+00:00",
-   "title_ko": "2026 AI 현황 보고서 발표",
-   "summary_ko": "AI 기업이 빠르게 성장하고 있으나 장기적 수익성 확보를 위해 추론 비용과 엔지니어 배치 비용을 낮추는 것이 중요하다고 분석함.",
-   "category": "중요",
-   "tags": [
-    "OpenAI",
-    "Anthropic",
-    "투자"
-   ]
-  },
-  {
-   "id": "0009681b37550ed4",
-   "url": "https://news.hada.io/topic?id=39274&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "AI 시대에 뛰어난 엔지니어가 되는 법 - 미첼 하시모토는 어떤 코드를 직접 읽을까? [영상]",
-   "published_at": "2026-12-19T01:00:03+00:00",
-   "collected_at": "2026-12-19T04:55:43.881092+00:00",
-   "title_ko": "AI 시대 엔지니어의 코드 검토와 관리 역할",
-   "summary_ko": "하시코프 공동 창업자가 AI가 작성한 코드를 요구사항과 검증 가능성에 따라 신중하게 검토해야 한다고 강조함.",
-   "category": "팁",
-   "tags": [
-    "코딩",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "809ef5d9e6454817",
-   "url": "https://news.hada.io/topic?id=39270&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "하루 100만 개가 넘는 샌드박스를 실행하는 Microsoft AI 에이전트 플랫폼의 내부 구조",
-   "published_at": "2026-12-19T00:50:03+00:00",
-   "collected_at": "2026-12-19T04:55:43.881092+00:00",
-   "title_ko": "마이크로소프트의 AI 에이전트 플랫폼 보안 구조",
-   "summary_ko": "마이크로소프트가 하루 100만 개 이상의 샌드박스를 실행하며 AI 에이전트의 권한과 네트워크 접근을 안전하게 통제하는 내부 구조를 공개함.",
-   "category": "중요",
-   "tags": [
-    "Microsoft",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "5bfef60f2893d65e",
-   "url": "https://news.hada.io/topic?id=39268&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "Kandinsky ImageSR 2.0 - 이미지 화질을 개선하고 최대 4배까지 확대하는 AI 모델",
-   "published_at": "2026-12-19T00:40:02+00:00",
-   "collected_at": "2026-12-19T04:55:43.881092+00:00",
-   "title_ko": "고화질 이미지 복원 AI 모델 'Kandinsky ImageSR 2.0' 공개",
-   "summary_ko": "저해상도 이미지의 디테일을 복원하고 최대 4배까지 확대할 수 있는 오픈소스 초해상도 모델이 공개됨.",
-   "category": "속보",
-   "tags": [
-    "오픈소스"
-   ]
-  },
-  {
-   "id": "796045b434e5a231",
-   "url": "https://news.hada.io/topic?id=39267&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "Muse Glimmer 1.5 - Mac이나 소비자용 GPU 한 장으로 실행하는 Meta의 30B 멀티모달 모델",
-   "published_at": "2026-12-19T00:38:44+00:00",
-   "collected_at": "2026-12-19T04:55:43.881092+00:00",
-   "title_ko": "메타, 로컬 실행 가능한 멀티모달 모델 'Muse Glimmer 1.5' 공개",
-   "summary_ko": "메타가 코딩과 에이전트 작업에 특화된 300억 파라미터 멀티모달 모델을 로컬 실행용으로 오픈소스 공개함.",
-   "category": "속보",
-   "tags": [
-    "Meta",
-    "오픈소스",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "5d21ce2fab08b703",
-   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-   "source": "TechCrunch",
-   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-   "published_at": "2026-12-18T23:43:27+00:00",
-   "collected_at": "2026-12-19T04:55:10.373306+00:00",
-   "title_ko": "AI 투자자가 바라보는 사이버 보안의 미래",
-   "summary_ko": "a16z의 주요 AI 투자자가 AI로 인한 사이버 보안 대재앙을 두려워할 필요가 없다는 의견을 밝힘.",
-   "category": "참고",
-   "tags": [
-    "투자",
-    "규제"
-   ]
-  },
-  {
-   "id": "0aac0c93d4c43cad",
-   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-   "source": "Hacker News",
-   "title": "Three bugs in Anthropic's verified Rattle parser",
-   "published_at": "2026-12-18T23:17:24+00:00",
-   "collected_at": "2026-12-19T04:55:29.457799+00:00",
-   "title_ko": "Anthropic의 Rattle 파서에서 발견된 버그들",
-   "summary_ko": "Anthropic의 검증된 Rattle 파서에서 세 가지 버그가 발견되어 분석됨.",
-   "category": "참고",
-   "tags": [
-    "Anthropic",
-    "코딩"
-   ]
-  },
-  {
-   "id": "9b06f1bdb3664ada",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-   "source": "The Verge",
-   "title": "ChatGPT’s Skydive voice control is now on Windows",
-   "published_at": "2026-12-18T23:04:08+00:00",
-   "collected_at": "2026-12-18T23:33:01.767231+00:00",
-   "title_ko": "윈도우용 챗GPT 데스크톱 앱에 음성 제어 기능 출시",
-   "summary_ko": "OpenAI가 윈도우용 챗GPT 데스크톱 앱에 음성 제어 모드를 추가하고, 저렴한 요금제 사용자에게도 일시적으로 접근 권한을 확대합니다.",
-   "category": "속보",
-   "tags": [
-    "OpenAI",
-    "GPT"
    ]
   }
  ]
