@@ -1,5 +1,20 @@
 [
  {
+  "id": "5ec0ebab30fa3e8a",
+  "url": "https://www.aitimes.com/news/articleView.html?idxno=218873",
+  "source": "AI타임스",
+  "title": "아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의",
+  "published_at": "2026-12-25T19:04:19+00:00",
+  "collected_at": "2026-12-25T17:38:03.094042+00:00",
+  "title_ko": "아마존, 샘 알트먼 소재 영화 배급 포기",
+  "summary_ko": "아마존이 600억 원을 투입한 오픈AI CEO 샘 알트먼 관련 영화의 배급을 포기했습니다. 오픈AI와의 전략적 파트너십을 고려한 조치로 풀이됩니다.",
+  "category": "중요",
+  "tags": [
+   "OpenAI",
+   "투자"
+  ]
+ },
+ {
   "id": "e597f137534b750a",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218871",
   "source": "AI타임스",
@@ -12,6 +27,94 @@
   "tags": [
    "OpenAI",
    "AI 에이전트"
+  ]
+ },
+ {
+  "id": "95e41e8dc9191b6c",
+  "url": "https://news.hada.io/topic?id=39693&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "NixOS 노트북에서 발견한 ‘nix-update’ 서비스는 백도어일까?",
+  "published_at": "2026-12-25T16:37:40+00:00",
+  "collected_at": "2026-12-25T17:38:04.354127+00:00",
+  "title_ko": "NixOS 노트북에서 발견된 난독화 백도어",
+  "summary_ko": "NixOS 사용자 노트북에서 백도어 성격의 난독화된 바이너리가 발견되었습니다. AI 기반 분석 도구가 보안 위협 탐지에 활용되는 계기가 되고 있습니다.",
+  "category": "속보",
+  "tags": [
+   "오픈소스"
+  ]
+ },
+ {
+  "id": "048388629f49fe6c",
+  "url": "https://news.hada.io/topic?id=39692&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "약 1년간 놓친 Anacron 백도어, 이제 어떻게 해야 할까?",
+  "published_at": "2026-12-25T16:34:40+00:00",
+  "collected_at": "2026-12-25T17:38:04.354127+00:00",
+  "title_ko": "LLM을 활용한 오픈소스 프로젝트 백도어 탐지",
+  "summary_ko": "오픈소스 패치에 숨겨진 백도어를 중급 LLM이 효과적으로 탐지해 냈습니다. 코드 리뷰와 보안 취약점 검증에서 AI의 실효성이 입증되고 있습니다.",
+  "category": "참고",
+  "tags": [
+   "코딩",
+   "오픈소스"
+  ]
+ },
+ {
+  "id": "b6e88a239882bbe1",
+  "url": "https://docs.inference.coop/",
+  "source": "Hacker News",
+  "title": "Inference Cooperative is AI under users' control",
+  "published_at": "2026-12-25T15:49:54+00:00",
+  "collected_at": "2026-12-25T17:37:49.426905+00:00",
+  "title_ko": "사용자 통제 기반의 AI 추론 협동조합 등장",
+  "summary_ko": "중앙집중식 모델에 대응하여 사용자가 직접 제어할 수 있는 AI 추론 협동조합 프로젝트가 공개되었습니다.",
+  "category": "참고",
+  "tags": [
+   "오픈소스",
+   "AI 에이전트"
+  ]
+ },
+ {
+  "id": "e0030dd62824cdaa",
+  "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+  "source": "Simon Willison",
+  "title": "Pelican brass band Christmas carols",
+  "published_at": "2026-12-25T15:45:33+00:00",
+  "collected_at": "2026-12-25T17:37:49.590321+00:00",
+  "title_ko": "Claude로 제작한 펠리컨 브라스 밴드 애니메이션",
+  "summary_ko": "개발자가 Claude 모델을 활용해 크리스마스 캐럴을 연주하는 펠리컨 밴드 애니메이션 장면을 구현했습니다.",
+  "category": "팁",
+  "tags": [
+   "Claude"
+  ]
+ },
+ {
+  "id": "23c7c641361f7e70",
+  "url": "https://news.hada.io/topic?id=39690&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "작은 머리로 복잡성과 싸우는 개발자 그루그",
+  "published_at": "2026-12-25T15:36:54+00:00",
+  "collected_at": "2026-12-25T17:38:04.354127+00:00",
+  "title_ko": "단순함과 복잡성에 대응하는 AI 개발 방법론",
+  "summary_ko": "불필요한 추상화를 거부하고 프로토타입과 통합 테스트 중심의 개발을 강조하는 실무 개발 철학입니다.",
+  "category": "팁",
+  "tags": [
+   "코딩",
+   "AI 에이전트"
+  ]
+ },
+ {
+  "id": "4f2ac1f041582053",
+  "url": "https://news.ycombinator.com/item?id=51050528",
+  "source": "Hacker News",
+  "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+  "published_at": "2026-12-25T15:34:21+00:00",
+  "collected_at": "2026-12-25T17:37:49.426905+00:00",
+  "title_ko": "앤스로픽의 개인정보 보호정책과 강화학습 환경 활용 논란",
+  "summary_ko": "옵트아웃된 사용자 데이터가 앤스로픽의 강화학습 환경 구축에 쓰이는지에 대한 개발자들의 의문과 토론이 이어지고 있습니다.",
+  "category": "참고",
+  "tags": [
+   "Anthropic",
+   "Claude"
   ]
  }
 ]
