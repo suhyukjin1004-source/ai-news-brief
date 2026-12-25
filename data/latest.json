@@ -1,8 +1,54 @@
 {
- "updated_at": "2026-12-25T17:38:17.312603+00:00",
+ "updated_at": "2026-12-25T22:44:53.412478+00:00",
  "generator": "gemini/gemini-3.5-flash-lite",
  "count": 200,
  "items": [
+  {
+   "id": "ed76c0b96ecda009",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "source": "Hacker News",
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "published_at": "2026-12-25T19:58:31+00:00",
+   "collected_at": "2026-12-25T22:44:36.050344+00:00",
+   "title_ko": "앤트로픽 직원, 규칙과 가드레일에 대한 Opus의 과도한 집착 확인",
+   "summary_ko": "앤트로픽 직원이 AI 모델 Opus가 규칙과 가드레일 준수에 과도하게 집착하는 성향이 있음을 확인했습니다. AI 모델의 안전장치 작동 방식을 이해하는 데 중요합니다.",
+   "category": "참고",
+   "tags": [
+    "Anthropic",
+    "Claude"
+   ]
+  },
+  {
+   "id": "2453505e79912e78",
+   "url": "https://news.hada.io/topic?id=39697&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Inference Cooperative - 회원이 함께 운영하는 AI 추론 서비스",
+   "published_at": "2026-12-25T19:36:10+00:00",
+   "collected_at": "2026-12-25T22:44:50.019577+00:00",
+   "title_ko": "회원이 함께 운영하는 AI 추론 서비스 'Inference Cooperative' 등장",
+   "summary_ko": "회원들이 공유 인프라의 운영 방침을 직접 결정하고 비용을 분담하는 비영리 AI 추론 서비스가 등장했습니다. 투명하고 윤리적인 AI 인프라 운영 모델을 제시한다는 점에서 의미가 있습니다.",
+   "category": "중요",
+   "tags": [
+    "AI 에이전트",
+    "오픈소스"
+   ]
+  },
+  {
+   "id": "81f21d1b8f498b9f",
+   "url": "https://news.hada.io/topic?id=39696&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Ask HN: Anthropic은 모델 학습에 데이터 사용을 거부한 사용자의 Claude 이용 기록도 강화학습 환경 구...",
+   "published_at": "2026-12-25T19:33:10+00:00",
+   "collected_at": "2026-12-25T22:44:50.019577+00:00",
+   "title_ko": "앤트로픽의 데이터 이용 정책과 강화학습 환경 활용 논란",
+   "summary_ko": "사용자가 모델 학습을 거부하더라도 이용 기록이 강화학습 환경 구축에 쓰이는지 의문을 제기하는 목소리가 나옵니다. AI 기업의 프라이버시 정책과 데이터 활용 범위를 점검하게 만드는 소식입니다.",
+   "category": "참고",
+   "tags": [
+    "Anthropic",
+    "Claude",
+    "규제"
+   ]
+  },
   {
    "id": "5ec0ebab30fa3e8a",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218873",
@@ -60,6 +106,20 @@
    "tags": [
     "코딩",
     "오픈소스"
+   ]
+  },
+  {
+   "id": "7b550a9586f2112b",
+   "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+   "source": "Hacker News",
+   "title": "AI Is an Anti-Tool",
+   "published_at": "2026-12-25T16:21:01+00:00",
+   "collected_at": "2026-12-25T22:44:36.050344+00:00",
+   "title_ko": "AI는 과연 도구인가: 'AI Is an Anti-Tool' 칼럼",
+   "summary_ko": "AI의 본질과 인간과의 관계를 전통적인 도구의 개념과 대조하여 분석한 글입니다. 기술 철학적 관점에서 AI의 역할을 고찰하는 데 도움을 줍니다.",
+   "category": "참고",
+   "tags": [
+    "AI 에이전트"
    ]
   },
   {
@@ -2954,66 +3014,6 @@
    "category": "중요",
    "tags": [
     "오픈소스",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "25d9211a3b88a56a",
-   "url": "https://news.hada.io/topic?id=39467&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "Claude, BPE 토크나이저 작성 도중 “안전 분류기가 응답을 막았다”",
-   "published_at": "2026-12-22T00:37:30+00:00",
-   "collected_at": "2026-12-22T03:49:21.954631+00:00",
-   "title_ko": "클로드, 토크나이저 구현 요청 중 안전 분류기 오탐 사례 발생",
-   "summary_ko": "동일한 토크나이저 구현 요청에 대해 클로드가 안전 필터의 오탐으로 응답을 거부했다가 정상 수행한 사례가 공유되었습니다.",
-   "category": "참고",
-   "tags": [
-    "Claude"
-   ]
-  },
-  {
-   "id": "7b155b89207d0c5b",
-   "url": "https://news.hada.io/topic?id=39466&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "source": "GeekNews",
-   "title": "sherpa-onnx - 인터넷 없이 기기에서 실행하는 올인원 음성 AI 라이브러리",
-   "published_at": "2026-12-22T00:30:02+00:00",
-   "collected_at": "2026-12-22T03:49:21.954631+00:00",
-   "title_ko": "오프라인 음성 AI 라이브러리 'sherpa-onnx' 공개",
-   "summary_ko": "인터넷 연결 없이 기기에서 음성 인식, 합성, 화자 구분을 수행할 수 있는 오픈소스 라이브러리가 소개되었습니다.",
-   "category": "팁",
-   "tags": [
-    "오픈소스"
-   ]
-  },
-  {
-   "id": "7f261ffd7950021b",
-   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-   "source": "Hacker News",
-   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-   "published_at": "2026-12-22T00:09:39+00:00",
-   "collected_at": "2026-12-22T03:49:06.760583+00:00",
-   "title_ko": "앤스로픽, Claude 5.6 Sonnet 및 Opus 출시",
-   "summary_ko": "앤스로픽이 차세대 모델인 Claude 5.6 Sonnet과 Opus를 공개하며 성능을 대폭 끌어올렸습니다.",
-   "category": "속보",
-   "tags": [
-    "Anthropic",
-    "Claude",
-    "LLM"
-   ]
-  },
-  {
-   "id": "28d968d7b7b008c0",
-   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-   "source": "OpenAI",
-   "title": "Opening an OpenAI Office in Canada",
-   "published_at": "2026-12-22T00:00:00+00:00",
-   "collected_at": "2026-12-22T19:09:02.870004+00:00",
-   "title_ko": "OpenAI, 캐나다 토론토에 신규 사무소 개설",
-   "summary_ko": "OpenAI가 캐나다 토론토에 지사를 설립하고 현지 인력 채용에 나섰습니다. 캐나다 기업들의 AI 활용 사례를 지원하고 글로벌 거점을 확대하기 위한 행보입니다.",
-   "category": "속보",
-   "tags": [
-    "OpenAI",
-    "글로벌 확장",
     "AI 에이전트"
    ]
   }
