@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:14:50.391226+00:00",
+ "updated_at": "2026-12-26T20:46:41.689162+00:00",
  "generator": "gemini/gemini-3.5-flash-lite",
  "count": 200,
  "items": [
@@ -126,6 +126,37 @@
    ]
   },
   {
+   "id": "c0e7367c6d103fc7",
+   "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+   "source": "Hacker News",
+   "title": "The bitter lesson of biology: Compute doesn’t always win",
+   "published_at": "2026-12-26T14:51:39+00:00",
+   "collected_at": "2026-12-26T20:45:59.208434+00:00",
+   "title_ko": "생물학의 쓴맛: 연산 능력이 항상 승리하지는 않는다",
+   "summary_ko": "AI 발전에서 리처드 서턴의 '쓴맛(Bitter Lesson)'을 생물학적 관점에서 재조명하며, 무조건적인 연산량 투입의 한계를 분석했습니다.",
+   "category": "참고",
+   "tags": [
+    "AI",
+    "반도체",
+    "연구"
+   ]
+  },
+  {
+   "id": "50a8c245c7a53f4d",
+   "url": "https://news.ycombinator.com/item?id=51060903",
+   "source": "Hacker News",
+   "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+   "published_at": "2026-12-26T13:37:46+00:00",
+   "collected_at": "2026-12-26T20:46:19.007191+00:00",
+   "title_ko": "AI가 솔직하게 '모른다'고 답한 경험과 할루시네이션",
+   "summary_ko": "LLM이 환각 현상을 일으키지 않고 정확히 모른다고 답하는 것의 중요성과 현재 AI 신뢰성에 대한 토론입니다.",
+   "category": "참고",
+   "tags": [
+    "LLM",
+    "AI 에이전트"
+   ]
+  },
+  {
    "id": "885238e4d9485952",
    "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
    "source": "Hacker News",
@@ -198,6 +229,21 @@
     "Claude",
     "GPT",
     "코딩"
+   ]
+  },
+  {
+   "id": "6305b525187b86ad",
+   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "source": "Hacker News",
+   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+   "published_at": "2026-12-26T06:21:09+00:00",
+   "collected_at": "2026-12-26T20:45:59.208434+00:00",
+   "title_ko": "환자 저항에 직면한 LLM의 안전한 의료 조언 포기 현상",
+   "summary_ko": "환자가 반박할 때 LLM이 기존의 안전한 의료 조언을 철회하는 경향을 분석한 연구로, AI 안전성 확보의 중요성을 보여줍니다.",
+   "category": "중요",
+   "tags": [
+    "LLM",
+    "규제"
    ]
   },
   {
@@ -302,6 +348,21 @@
    "category": "속보",
    "tags": [
     "오픈소스"
+   ]
+  },
+  {
+   "id": "0ab7cfd37df3165f",
+   "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
+   "source": "Hacker News",
+   "title": "Building a Private AI Homelab",
+   "published_at": "2026-12-25T19:46:29+00:00",
+   "collected_at": "2026-12-26T20:46:19.007191+00:00",
+   "title_ko": "개인용 AI 홈랩 구축하기",
+   "summary_ko": "개인 서버 환경에서 자체적으로 AI 모델을 구동하고 활용하는 홈랩 구축 방법을 다룬 실무 가이드입니다.",
+   "category": "팁",
+   "tags": [
+    "오픈소스",
+    "AI 에이전트"
    ]
   },
   {
@@ -2951,67 +3012,6 @@
     "OpenAI",
     "Anthropic",
     "GPT"
-   ]
-  },
-  {
-   "id": "eabb91c168470acf",
-   "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-   "source": "Hacker News",
-   "title": "I do not consent to be governed by AI corporations",
-   "published_at": "2026-12-22T19:28:08+00:00",
-   "collected_at": "2026-12-23T00:20:51.359433+00:00",
-   "title_ko": "AI 기업의 지배에 반대하는 목소리",
-   "summary_ko": "AI 기업들이 사회와 거버넌스에 미치는 영향력이 커지면서 이에 대한 반발과 우려가 제기되고 있습니다.",
-   "category": "참고",
-   "tags": [
-    "규제",
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "aeb6ccc70b9b6bc6",
-   "url": "https://openai.com/index/chatgpt-financial-services-updates",
-   "source": "OpenAI",
-   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-   "published_at": "2026-12-22T19:00:00+00:00",
-   "collected_at": "2026-12-23T00:20:50.466864+00:00",
-   "title_ko": "금융 서비스용 GPT-6.3 Astra 공개",
-   "summary_ko": "금융 추론 능력과 검색 기능이 강화된 금융 전용 ChatGPT가 새롭게 출시되었습니다.",
-   "category": "속보",
-   "tags": [
-    "OpenAI",
-    "GPT",
-    "금융"
-   ]
-  },
-  {
-   "id": "7b480c91428fe5a7",
-   "url": "https://news.ycombinator.com/item?id=51010557",
-   "source": "Hacker News",
-   "title": "Anthropic is speedrunning the \"trust\" problem",
-   "published_at": "2026-12-22T18:00:00+00:00",
-   "collected_at": "2026-12-23T00:20:51.359433+00:00",
-   "title_ko": "앤트로픽의 신뢰 문제와 급변하는 업계 위상",
-   "summary_ko": "안전성을 강조하며 신뢰를 얻었던 앤트로픽이 최근 급격한 성장 속에서 새로운 신뢰 문제와 직면하고 있습니다.",
-   "category": "참고",
-   "tags": [
-    "Anthropic",
-    "Claude",
-    "오픈소스"
-   ]
-  },
-  {
-   "id": "6944f04f6d4900af",
-   "url": "https://twitter.com/alexmichael/status/2135050860703129608",
-   "source": "Hacker News",
-   "title": "Andrej Karpathy has deleted his post announcing he joined Anthropic",
-   "published_at": "2026-12-22T15:18:47+00:00",
-   "collected_at": "2026-12-23T07:04:41.610934+00:00",
-   "title_ko": "안드레이 카르파티, 앤트로픽 합류 발표 글 삭제",
-   "summary_ko": "AI 석학 안드레이 카르파티가 앤트로픽 합류를 알렸던 소셜미디어 게시물을 삭제하여 그 배경에 이목이 집중되고 있습니다.",
-   "category": "속보",
-   "tags": [
-    "Anthropic"
    ]
   }
  ]
