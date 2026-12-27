@@ -1,5 +1,21 @@
 [
  {
+  "id": "ee7dbe58634772cf",
+  "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "source": "TechCrunch",
+  "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "published_at": "2026-12-27T19:32:22+00:00",
+  "collected_at": "2026-12-27T19:36:57.567102+00:00",
+  "title_ko": "구글, 제미나이 암호화 약화 방지 가이드라인 추가",
+  "summary_ko": "구글이 안전성 강화를 위해 AI 모델 제미나이의 암호화 관련 기능 남용을 막는 가드레일을 도입했습니다.",
+  "category": "속보",
+  "tags": [
+   "Google",
+   "Gemini",
+   "규제"
+  ]
+ },
+ {
   "id": "3c0a3810766368e4",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218904",
   "source": "AI타임스",
@@ -28,6 +44,21 @@
    "Google",
    "오픈소스",
    "규제"
+  ]
+ },
+ {
+  "id": "0d71822013d60b9f",
+  "url": "https://news.hada.io/topic?id=39803&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "Nvidia AI 칩에 쓰이는 세계 EUV 노광 용량 비중, 1%에서 6~9%로",
+  "published_at": "2026-12-27T17:44:55+00:00",
+  "collected_at": "2026-12-27T19:37:31.270375+00:00",
+  "title_ko": "엔비디아 AI 칩 EUV 노광 용량 비중 대폭 증가",
+  "summary_ko": "엔비디아 주력 AI 칩과 HBM 생산에 쓰이는 전 세계 EUV 노광 용량 비중이 크게 늘어나며 공급망 중요성이 커지고 있습니다.",
+  "category": "중요",
+  "tags": [
+   "NVIDIA",
+   "반도체"
   ]
  },
  {
@@ -62,6 +93,20 @@
   ]
  },
  {
+  "id": "1048b4170192570a",
+  "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+  "source": "TechCrunch",
+  "title": "Asia-Pacific ends 2026 on high cyber alert",
+  "published_at": "2026-12-27T17:00:00+00:00",
+  "collected_at": "2026-12-27T19:36:57.567102+00:00",
+  "title_ko": "아시아-태평양 지역, AI 연계 사이버 공격 우려 고조",
+  "summary_ko": "중국 결제 부문을 겨냥한 AI 보조 공격과 대규모 데이터 유출 사건으로 아시아 지역의 사이버 보안 경계가 높아졌습니다.",
+  "category": "속보",
+  "tags": [
+   "AI 에이전트"
+  ]
+ },
+ {
   "id": "6dee42bb82f512ad",
   "url": "https://www.aitimes.com/news/articleView.html?idxno=218895",
   "source": "AI타임스",
@@ -74,6 +119,20 @@
   "tags": [
    "GPT",
    "규제"
+  ]
+ },
+ {
+  "id": "e63f087357f1f2ed",
+  "url": "http://chunkofcoal.com/posts/gpu-json/",
+  "source": "Hacker News",
+  "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+  "published_at": "2026-12-27T16:51:00+00:00",
+  "collected_at": "2026-12-27T19:37:11.206333+00:00",
+  "title_ko": "GPU 기반 JSON 파싱 알고리즘 'JSON Huang' 공개",
+  "summary_ko": "GPU를 활용해 JSON 데이터를 고속으로 파싱할 수 있는 새로운 알고리즘이 공개되었습니다.",
+  "category": "팁",
+  "tags": [
+   "NVIDIA"
   ]
  },
  {
@@ -118,6 +177,35 @@
   "tags": [
    "반도체",
    "투자"
+  ]
+ },
+ {
+  "id": "c286b0461a9cca18",
+  "url": "https://news.hada.io/topic?id=39797&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "OSAI Defense - 나를 통제하는 AI가 아닌 내가 통제하는 AI",
+  "published_at": "2026-12-27T15:40:18+00:00",
+  "collected_at": "2026-12-27T19:37:31.270375+00:00",
+  "title_ko": "오픈소스 AI 권리장전 주창하는 OSAI 디펜스",
+  "summary_ko": "소수 기업의 AI 독점을 막고 오픈소스와 가중치 공개 모델을 지지하는 단체가 출범하여 활동을 시작했습니다.",
+  "category": "중요",
+  "tags": [
+   "오픈소스",
+   "규제"
+  ]
+ },
+ {
+  "id": "4446df2650684704",
+  "url": "https://news.hada.io/topic?id=39796&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "title": "CosyAI, 조합원이 GPU 서버를 공동 소유하는 AI 셀프 호스팅",
+  "published_at": "2026-12-27T15:37:18+00:00",
+  "collected_at": "2026-12-27T19:37:31.270375+00:00",
+  "title_ko": "유럽 협동조합 방식의 AI 셀프 호스팅 'CosyAI'",
+  "summary_ko": "조합원들이 GPU 서버를 공동 소유하고 가중치 공개 AI 모델을 직접 운영하는 프라이버시 중심 서비스가 등장했습니다.",
+  "category": "참고",
+  "tags": [
+   "오픈소스"
   ]
  },
  {

@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-27T14:25:48.517168+00:00",
+ "updated_at": "2026-12-27T19:37:39.292400+00:00",
  "generator": "gemini/gemini-3.5-flash-lite",
  "count": 200,
  "items": [
+  {
+   "id": "ee7dbe58634772cf",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "source": "TechCrunch",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "published_at": "2026-12-27T19:32:22+00:00",
+   "collected_at": "2026-12-27T19:36:57.567102+00:00",
+   "title_ko": "구글, 제미나이 암호화 약화 방지 가이드라인 추가",
+   "summary_ko": "구글이 안전성 강화를 위해 AI 모델 제미나이의 암호화 관련 기능 남용을 막는 가드레일을 도입했습니다.",
+   "category": "속보",
+   "tags": [
+    "Google",
+    "Gemini",
+    "규제"
+   ]
+  },
   {
    "id": "3c0a3810766368e4",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218904",
@@ -32,6 +48,21 @@
     "Google",
     "오픈소스",
     "규제"
+   ]
+  },
+  {
+   "id": "0d71822013d60b9f",
+   "url": "https://news.hada.io/topic?id=39803&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Nvidia AI 칩에 쓰이는 세계 EUV 노광 용량 비중, 1%에서 6~9%로",
+   "published_at": "2026-12-27T17:44:55+00:00",
+   "collected_at": "2026-12-27T19:37:31.270375+00:00",
+   "title_ko": "엔비디아 AI 칩 EUV 노광 용량 비중 대폭 증가",
+   "summary_ko": "엔비디아 주력 AI 칩과 HBM 생산에 쓰이는 전 세계 EUV 노광 용량 비중이 크게 늘어나며 공급망 중요성이 커지고 있습니다.",
+   "category": "중요",
+   "tags": [
+    "NVIDIA",
+    "반도체"
    ]
   },
   {
@@ -66,6 +97,20 @@
    ]
   },
   {
+   "id": "1048b4170192570a",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "source": "TechCrunch",
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "published_at": "2026-12-27T17:00:00+00:00",
+   "collected_at": "2026-12-27T19:36:57.567102+00:00",
+   "title_ko": "아시아-태평양 지역, AI 연계 사이버 공격 우려 고조",
+   "summary_ko": "중국 결제 부문을 겨냥한 AI 보조 공격과 대규모 데이터 유출 사건으로 아시아 지역의 사이버 보안 경계가 높아졌습니다.",
+   "category": "속보",
+   "tags": [
+    "AI 에이전트"
+   ]
+  },
+  {
    "id": "6dee42bb82f512ad",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218895",
    "source": "AI타임스",
@@ -78,6 +123,20 @@
    "tags": [
     "GPT",
     "규제"
+   ]
+  },
+  {
+   "id": "e63f087357f1f2ed",
+   "url": "http://chunkofcoal.com/posts/gpu-json/",
+   "source": "Hacker News",
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "published_at": "2026-12-27T16:51:00+00:00",
+   "collected_at": "2026-12-27T19:37:11.206333+00:00",
+   "title_ko": "GPU 기반 JSON 파싱 알고리즘 'JSON Huang' 공개",
+   "summary_ko": "GPU를 활용해 JSON 데이터를 고속으로 파싱할 수 있는 새로운 알고리즘이 공개되었습니다.",
+   "category": "팁",
+   "tags": [
+    "NVIDIA"
    ]
   },
   {
@@ -125,6 +184,35 @@
    ]
   },
   {
+   "id": "c286b0461a9cca18",
+   "url": "https://news.hada.io/topic?id=39797&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "OSAI Defense - 나를 통제하는 AI가 아닌 내가 통제하는 AI",
+   "published_at": "2026-12-27T15:40:18+00:00",
+   "collected_at": "2026-12-27T19:37:31.270375+00:00",
+   "title_ko": "오픈소스 AI 권리장전 주창하는 OSAI 디펜스",
+   "summary_ko": "소수 기업의 AI 독점을 막고 오픈소스와 가중치 공개 모델을 지지하는 단체가 출범하여 활동을 시작했습니다.",
+   "category": "중요",
+   "tags": [
+    "오픈소스",
+    "규제"
+   ]
+  },
+  {
+   "id": "4446df2650684704",
+   "url": "https://news.hada.io/topic?id=39796&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "CosyAI, 조합원이 GPU 서버를 공동 소유하는 AI 셀프 호스팅",
+   "published_at": "2026-12-27T15:37:18+00:00",
+   "collected_at": "2026-12-27T19:37:31.270375+00:00",
+   "title_ko": "유럽 협동조합 방식의 AI 셀프 호스팅 'CosyAI'",
+   "summary_ko": "조합원들이 GPU 서버를 공동 소유하고 가중치 공개 AI 모델을 직접 운영하는 프라이버시 중심 서비스가 등장했습니다.",
+   "category": "참고",
+   "tags": [
+    "오픈소스"
+   ]
+  },
+  {
    "id": "566020b67afe7ce8",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218897",
    "source": "AI타임스",
@@ -137,6 +225,21 @@
    "tags": [
     "규제",
     "데이터"
+   ]
+  },
+  {
+   "id": "0f1ee0be9447fd03",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source": "DeepMind",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "published_at": "2026-12-27T14:50:31+00:00",
+   "collected_at": "2026-12-27T19:37:10.966178+00:00",
+   "title_ko": "구글 딥마인드, 제미나이 암호 분석 안전장치 마련",
+   "summary_ko": "딥마인드가 제미나이 모델의 암호 분석 관련 오남용을 막기 위한 전용 안전장치를 도입했습니다.",
+   "category": "속보",
+   "tags": [
+    "Google",
+    "Gemini"
    ]
   },
   {
@@ -2903,106 +3006,6 @@
     "NVIDIA",
     "반도체",
     "투자"
-   ]
-  },
-  {
-   "id": "647f748cc041b168",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218785",
-   "source": "AI타임스",
-   "title": "중국·일본·EU, 미국 반도체 수출통제법에 잇단 반발",
-   "published_at": "2026-12-23T13:07:14+00:00",
-   "collected_at": "2026-12-23T07:04:55.172805+00:00",
-   "title_ko": "미국 반도체 수출통제법에 주요 동맹국도 잇단 반발",
-   "summary_ko": "미국의 새로운 대중국 반도체 수출 통제 법안에 대해 일본, EU 등 동맹국들이 산업 피해와 주권 침해를 이유로 반대 입장을 표명했다.",
-   "category": "중요",
-   "tags": [
-    "반도체",
-    "규제"
-   ]
-  },
-  {
-   "id": "dfab52972b91eb99",
-   "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
-   "source": "Hacker News",
-   "title": "Making sense of Anthropic's crypto dump",
-   "published_at": "2026-12-23T12:58:14+00:00",
-   "collected_at": "2026-12-23T20:34:09.732310+00:00",
-   "title_ko": "앤스로픽의 암호화폐 관련 행보에 대한 분석",
-   "summary_ko": "최근 앤스로픽의 암호화폐 관련 자산 처분 및 행보의 배경을 짚어보는 기술 블로그 분석입니다.",
-   "category": "참고",
-   "tags": [
-    "Anthropic"
-   ]
-  },
-  {
-   "id": "5b0380ff856b8dc0",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218782",
-   "source": "AI타임스",
-   "title": "인텔, 중국서 AI 칩 200만개 구매 약속 확보...엔비디아 공백 노린다",
-   "published_at": "2026-12-23T12:51:39+00:00",
-   "collected_at": "2026-12-23T07:04:55.172805+00:00",
-   "title_ko": "인텔, 중국 빅테크로부터 AI 칩 200만개 구매 약속 확보",
-   "summary_ko": "엔비디아의 공급 공백을 노린 인텔이 중국 주요 기업들로부터 차세대 AI 칩 대규모 구매 약속을 받아냈다.",
-   "category": "중요",
-   "tags": [
-    "NVIDIA",
-    "반도체"
-   ]
-  },
-  {
-   "id": "c6e6d08a1745d5f1",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218787",
-   "source": "AI타임스",
-   "title": "SKT·싱텔, ‘AI가 운영하는 6G’ 청사진 공개…협력 2029년까지 연장",
-   "published_at": "2026-12-23T12:37:48+00:00",
-   "collected_at": "2026-12-23T07:04:55.172805+00:00",
-   "title_ko": "SKT·싱텔, AI 기반 6G 네트워크 운영 청사진 공개",
-   "summary_ko": "SK텔레콤과 싱텔이 AI가 네트워크를 운영하고 로봇 등을 지원하는 차세대 6G 통신 협력 청사진을 발표했다.",
-   "category": "참고",
-   "tags": [
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "c23c779226ad72f7",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218786",
-   "source": "AI타임스",
-   "title": "모빌테크, AI로 인도네시아 자바 도시지역 지도 구축",
-   "published_at": "2026-12-23T12:14:57+00:00",
-   "collected_at": "2026-12-23T07:04:55.172805+00:00",
-   "title_ko": "모빌테크, AI 지도 제작 SW로 인도네시아 도시 지도 구축",
-   "summary_ko": "모빌테크가 자체 개발한 AI 지도 제작 소프트웨어를 활용해 인도네시아 자바 지역의 대규모 국가 기본도 구축 사업을 수행한다.",
-   "category": "참고",
-   "tags": []
-  },
-  {
-   "id": "fa0038c794ebad7f",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218784",
-   "source": "AI타임스",
-   "title": "현대차그룹, CES 앞두고 아틀라스·로보택시 티저 영상 공개",
-   "published_at": "2026-12-23T11:57:06+00:00",
-   "collected_at": "2026-12-23T07:04:55.172805+00:00",
-   "title_ko": "현대차그룹, CES 앞두고 로봇 '아틀라스' 티저 영상 공개",
-   "summary_ko": "현대차그룹이 휴머노이드 로봇 아틀라스와 무인 로보택시가 등장하는 CES 2027 마케팅 티저 영상을 공개했다.",
-   "category": "참고",
-   "tags": [
-    "로보틱스"
-   ]
-  },
-  {
-   "id": "070a37cc0530b3bc",
-   "url": "https://www.aitimes.com/news/articleView.html?idxno=218777",
-   "source": "AI타임스",
-   "title": "일레븐랩스, 음성 입력·회의 기록 통합 데스크톱 앱 '일레븐AI' 공개",
-   "published_at": "2026-12-23T11:54:55+00:00",
-   "collected_at": "2026-12-23T07:04:55.172805+00:00",
-   "title_ko": "일레븐랩스, 회의 기록 및 음성 입력 통합 데스크톱 앱 '일레븐AI' 출시",
-   "summary_ko": "일레븐랩스가 음성 입력과 회의록 요약, 주요 LLM과의 연동 기능을 갖춘 통합 데스크톱 앱 '일레븐AI'를 공개했다.",
-   "category": "속보",
-   "tags": [
-    "GPT",
-    "Claude",
-    "Gemini"
    ]
   }
  ]
