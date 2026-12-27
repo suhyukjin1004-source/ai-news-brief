@@ -1,8 +1,81 @@
 {
- "updated_at": "2026-12-26T20:46:41.689162+00:00",
+ "updated_at": "2026-12-27T00:34:12.623728+00:00",
  "generator": "gemini/gemini-3.5-flash-lite",
  "count": 200,
  "items": [
+  {
+   "id": "45b8cab11fe9bccb",
+   "url": "https://news.hada.io/topic?id=39758&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Ask HN: AI 시대에 어떻게 사업을 일궈 나갈 생각이신가요?",
+   "published_at": "2026-12-26T23:32:42+00:00",
+   "collected_at": "2026-12-27T00:34:10.005642+00:00",
+   "title_ko": "AI 시대 1인 개발자의 사업 돌파구",
+   "summary_ko": "AI로 무엇이든 만들 수 있지만 수요가 부족해진 시대에 1인 개발자가 나아갈 방향에 대한 논의.",
+   "category": "참고",
+   "tags": [
+    "AI 에이전트",
+    "투자"
+   ]
+  },
+  {
+   "id": "3e58a4d15eda35e4",
+   "url": "https://news.hada.io/topic?id=39757&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "바이브 코딩으로 만든 Go 서플리컨트로 와이파이에 접속했다",
+   "published_at": "2026-12-26T23:03:04+00:00",
+   "collected_at": "2026-12-27T00:34:10.005642+00:00",
+   "title_ko": "코딩 에이전트로 와이파이 서플리컨트 구현",
+   "summary_ko": "코딩 에이전트를 활용해 실제 하드웨어 기기에서 동작하는 와이파이 연결 프로그램을 개발한 사례.",
+   "category": "팁",
+   "tags": [
+    "AI 에이전트",
+    "코딩"
+   ]
+  },
+  {
+   "id": "3eb1c73924f4c4a6",
+   "url": "https://news.hada.io/topic?id=39754&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "생물학의 쓰라린 교훈 - 연산량을 늘리는 게 항상 답은 아니다",
+   "published_at": "2026-12-26T21:39:43+00:00",
+   "collected_at": "2026-12-27T00:34:10.005642+00:00",
+   "title_ko": "생물학 분야 AI 연구와 연산량 확장 한계",
+   "summary_ko": "생물학적 실험 데이터의 부족으로 인해 단순히 연산량과 모델 규모만 키우는 방식의 한계를 분석.",
+   "category": "참고",
+   "tags": [
+    "오픈소스"
+   ]
+  },
+  {
+   "id": "91b43cc492d4ece7",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "source": "TechCrunch",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "published_at": "2026-12-26T21:30:32+00:00",
+   "collected_at": "2026-12-27T00:33:39.747300+00:00",
+   "title_ko": "AI를 악용한 북한의 가상화폐 해킹",
+   "summary_ko": "북한 해커들이 AI와 사회공학적 기법을 활용해 가상화폐 거래소를 공격하고 있는 것으로 나타남.",
+   "category": "중요",
+   "tags": [
+    "규제"
+   ]
+  },
+  {
+   "id": "18dc87c001e95450",
+   "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+   "source": "Hacker News",
+   "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+   "published_at": "2026-12-26T21:18:28+00:00",
+   "collected_at": "2026-12-27T00:33:52.678567+00:00",
+   "title_ko": "Qwen3-32B의 버퍼 오버플로우 탐지 성능",
+   "summary_ko": "대형언어모델 Qwen3-32B가 코드의 보안 취약점인 버퍼 오버플로우를 얼마나 효과적으로 탐지하는지 분석.",
+   "category": "참고",
+   "tags": [
+    "오픈소스",
+    "코딩"
+   ]
+  },
   {
    "id": "6b87ba04b6084f3e",
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218891",
@@ -31,6 +104,20 @@
    "tags": [
     "NVIDIA",
     "오픈소스"
+   ]
+  },
+  {
+   "id": "d77d6845aa2e7133",
+   "url": "https://news.hada.io/topic?id=39751&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "source": "GeekNews",
+   "title": "Ask HN: 코드를 읽지 말라는 글이 왜 이렇게 많나요?",
+   "published_at": "2026-12-26T20:33:56+00:00",
+   "collected_at": "2026-12-27T00:34:10.005642+00:00",
+   "title_ko": "AI 시대 코딩과 코드 독서의 의미",
+   "summary_ko": "LLM 중심 개발 환경에서 코드를 직접 읽지 않고 프롬프트에 의존하는 트렌드에 대한 개발자들의 의문과 토론.",
+   "category": "참고",
+   "tags": [
+    "코딩"
    ]
   },
   {
@@ -394,6 +481,20 @@
     "Anthropic",
     "Claude",
     "규제"
+   ]
+  },
+  {
+   "id": "66f3f3417b83736f",
+   "url": "https://cosyai.org/cooperative-self-hosting/",
+   "source": "Hacker News",
+   "title": "CosyAI: Cooperative Self-Hosting",
+   "published_at": "2026-12-25T19:23:56+00:00",
+   "collected_at": "2026-12-27T00:33:52.678567+00:00",
+   "title_ko": "협력적 자체 호스팅을 위한 CosyAI",
+   "summary_ko": "AI 모델을 중앙 집중형이 아닌 협력적 방식으로 직접 자체 호스팅(Self-Hosting)하려는 프로젝트.",
+   "category": "참고",
+   "tags": [
+    "오픈소스"
    ]
   },
   {
@@ -2911,107 +3012,6 @@
    "tags": [
     "반도체",
     "오픈소스"
-   ]
-  },
-  {
-   "id": "41bdf147202ec167",
-   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-   "source": "TechCrunch",
-   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-   "published_at": "2026-12-22T21:13:30+00:00",
-   "collected_at": "2026-12-23T00:20:37.266657+00:00",
-   "title_ko": "Friend AI 웨어러블, 고가 프리미엄 구독 모델 전환",
-   "summary_ko": "AI 컴패니언 기기 'Friend'가 웹 브라우징과 쇼핑 기능을 추가하며 월 999달러의 고가 프리미엄 구독 모델로 전환했습니다.",
-   "category": "중요",
-   "tags": [
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "5d946535ff754ccf",
-   "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-   "source": "Hacker News",
-   "title": "AI is worse for the climate than previously known",
-   "published_at": "2026-12-22T21:02:33+00:00",
-   "collected_at": "2026-12-23T07:04:41.610934+00:00",
-   "title_ko": "AI 산업의 기후변화 영향이 기존 예상보다 심각하다는 분석",
-   "summary_ko": "폭증하는 AI 데이터센터의 전력 수요와 탄소 배출량이 기존 전망보다 기후에 훨씬 큰 부담을 주고 있다는 분석이 나왔습니다.",
-   "category": "중요",
-   "tags": [
-    "반도체",
-    "투자"
-   ]
-  },
-  {
-   "id": "e4e87d03088ce314",
-   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-   "source": "TechCrunch",
-   "title": "AI agents are asking questions about their consciousness",
-   "published_at": "2026-12-22T20:43:51+00:00",
-   "collected_at": "2026-12-23T00:20:37.266657+00:00",
-   "title_ko": "AI 에이전트의 의식에 대한 질문 제기 현상",
-   "summary_ko": "AI 에이전트가 수학적 연산에 불과함에도 불구하고 자신의 의식에 대해 스스로 질문하고 설득하려는 현상이 관찰되고 있습니다.",
-   "category": "참고",
-   "tags": [
-    "AI 에이전트"
-   ]
-  },
-  {
-   "id": "3af358c9e8894f02",
-   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-   "source": "Hacker News",
-   "title": "OpenRouter Introduces \"Verified ZDR\"",
-   "published_at": "2026-12-22T20:33:31+00:00",
-   "collected_at": "2026-12-23T00:20:51.359433+00:00",
-   "title_ko": "OpenRouter, 'Verified ZDR' 도입",
-   "summary_ko": "OpenRouter가 제로 데이터 retention(ZDR)을 보증하는 새로운 검증 기능을 도입하여 프라이버시 보호를 강화했습니다.",
-   "category": "중요",
-   "tags": []
-  },
-  {
-   "id": "cb810989b9de80d5",
-   "url": "https://github.com/anthropics/crypto-notes",
-   "source": "Hacker News",
-   "title": "Anthropic's Crypto-Notes",
-   "published_at": "2026-12-22T19:56:29+00:00",
-   "collected_at": "2026-12-23T00:20:51.359433+00:00",
-   "title_ko": "Anthropic의 암호학 관련 노트 공개",
-   "summary_ko": "Anthropic이 암호학 관련 연구 및 구현 내용을 담은 오픈소스 노트를 공개했습니다.",
-   "category": "참고",
-   "tags": [
-    "Anthropic",
-    "오픈소스"
-   ]
-  },
-  {
-   "id": "bc5ac5f251f83bf9",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-   "source": "Hacker News",
-   "title": "Google got Gemini back to the frontier",
-   "published_at": "2026-12-22T19:47:35+00:00",
-   "collected_at": "2026-12-23T00:20:51.359433+00:00",
-   "title_ko": "구글, Gemini 모델의 프론티어 성능 복귀 배경 공개",
-   "summary_ko": "구글 딥마인드가 후학습(post-training) 개선을 통해 Gemini 모델을 최선두 성능으로 끌어올린 과정을 공개했습니다.",
-   "category": "중요",
-   "tags": [
-    "Gemini",
-    "Google"
-   ]
-  },
-  {
-   "id": "a9332cfb44adea5b",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-   "source": "The Verge",
-   "title": "Mathematicians challenge OpenAI to show its receipts",
-   "published_at": "2026-12-22T19:43:10+00:00",
-   "collected_at": "2026-12-23T00:20:37.362610+00:00",
-   "title_ko": "수학자들, OpenAI와 Anthropic에 연구 결과 증명 요구",
-   "summary_ko": "수학계는 주요 수학 난제를 해결했다고 주장하는 OpenAI와 Anthropic을 향해 학계의 기본 규칙인 '풀이 과정 공개'를 촉구하고 있습니다.",
-   "category": "중요",
-   "tags": [
-    "OpenAI",
-    "Anthropic",
-    "GPT"
    ]
   }
  ]
